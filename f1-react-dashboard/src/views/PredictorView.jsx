@@ -354,7 +354,7 @@ export function PredictorView({ drivers, circuits, calendar, initialBacktestRoun
                   Predicted Race Classification
                 </h2>
                 <p className="panel-desc">
-                  Model: <strong style={{ color: 'var(--text-primary)' }}>{racePred?.model_used || 'XGBoost'}</strong> ·{' '}
+                  Model: <strong style={{ color: 'var(--text-primary)' }}>{racePred?.model_used || 'Awaiting API'}</strong> ·{' '}
                   Weather: <strong style={{ color: 'var(--text-primary)' }}>{weather}</strong> · Win probabilities normalized to 100%.
                 </p>
               </div>

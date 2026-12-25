@@ -31,11 +31,23 @@ class F1PredictorEngine:
         self.load()
 
     def load(self) -> None:
-        if not MODEL_BUNDLE_PATH.exists():
-            raise FileNotFoundError(
-                f"Trained model bundle not found at {MODEL_BUNDLE_PATH}. Run `python backend/main.py --train`."
-            )
-        self.bundle = joblib.load(MODEL_BUNDLE_PATH)
+        if MODEL_BUNDLE_PATH.exists():
+            try:
+                self.bundle = joblib.load(MODEL_BUNDLE_PATH)
+            except Exception as exc:  # noqa: BLE001
+                import logging
+                from model import train_and_save_bundle
+
+                logging.getLogger("pitwall.predictor").warning(
+                    "Model bundle failed to load (%s); retraining from committed CSV snapshots...", exc
+                )
+                train_and_save_bundle()
+                self.bundle = joblib.load(MODEL_BUNDLE_PATH)
+        else:
+            from model import train_and_save_bundle
+
+            train_and_save_bundle()
+            self.bundle = joblib.load(MODEL_BUNDLE_PATH)
         if RESULTS_CSV.exists():
             self.results_df = pd.read_csv(RESULTS_CSV)
 

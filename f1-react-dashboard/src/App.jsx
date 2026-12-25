@@ -216,8 +216,17 @@ export function App() {
           {apiError && (
             <div className="alert-banner">
               <div>
-                <strong>API Connection Error:</strong> {apiError} Run{' '}
-                <code className="mono">python backend/main.py --serve</code> from the project root.
+                <strong>API Connection Error:</strong> {apiError}{' '}
+                {window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' ? (
+                  <>
+                    Run <code className="mono">python backend/main.py --serve</code> from the project root.
+                  </>
+                ) : (
+                  <>
+                    Set <code className="mono">VITE_API_URL</code> in your Vercel Project Settings to your deployed FastAPI
+                    backend URL (e.g. Render) and redeploy.
+                  </>
+                )}
               </div>
               <button className="btn btn-sm btn-secondary" onClick={bootstrap}>
                 Retry
