@@ -1,0 +1,232 @@
+{
+  "albert_park": {
+    "season": 2026,
+    "round": 1,
+    "total_stops": 32,
+    "avg_stops_per_driver": 1.68,
+    "median_pit_lap_1": 12,
+    "pit_window_start": 11,
+    "pit_window_end": 18,
+    "median_pit_loss_s": 18.93
+  },
+  "shanghai": {
+    "season": 2026,
+    "round": 2,
+    "total_stops": 19,
+    "avg_stops_per_driver": 1.12,
+    "median_pit_lap_1": 10,
+    "pit_window_start": 10,
+    "pit_window_end": 29,
+    "median_pit_loss_s": 23.34
+  },
+  "suzuka": {
+    "season": 2026,
+    "round": 3,
+    "total_stops": 29,
+    "avg_stops_per_driver": 1.32,
+    "median_pit_lap_1": 21,
+    "pit_window_start": 18,
+    "pit_window_end": 22,
+    "median_pit_loss_s": 24.3
+  },
+  "miami": {
+    "season": 2026,
+    "round": 4,
+    "total_stops": 22,
+    "avg_stops_per_driver": 1.16,
+    "median_pit_lap_1": 27,
+    "pit_window_start": 22,
+    "pit_window_end": 28,
+    "median_pit_loss_s": 23.13
+  },
+  "villeneuve": {
+    "season": 2026,
+    "round": 5,
+    "total_stops": 34,
+    "avg_stops_per_driver": 1.79,
+    "median_pit_lap_1": 25,
+    "pit_window_start": 2,
+    "pit_window_end": 30,
+    "median_pit_loss_s": 25.42
+  },
+  "monaco": {
+    "season": 2026,
+    "round": 6,
+    "total_stops": 86,
+    "avg_stops_per_driver": 4.3,
+    "median_pit_lap_1": 35,
+    "pit_window_start": 12,
+    "pit_window_end": 44,
+    "median_pit_loss_s": 23.82
+  },
+  "catalunya": {
+    "season": 2026,
+    "round": 7,
+    "total_stops": 48,
+    "avg_stops_per_driver": 2.29,
+    "median_pit_lap_1": 14,
+    "pit_window_start": 12,
+    "pit_window_end": 15,
+    "median_pit_loss_s": 22.7
+  },
+  "red_bull_ring": {
+    "season": 2026,
+    "round": 8,
+    "total_stops": 41,
+    "avg_stops_per_driver": 2.05,
+    "median_pit_lap_1": 18,
+    "pit_window_start": 17,
+    "pit_window_end": 21,
+    "median_pit_loss_s": 21.56
+  },
+  "silverstone": {
+    "season": 2026,
+    "round": 9,
+    "total_stops": 51,
+    "avg_stops_per_driver": 2.32,
+    "median_pit_lap_1": 23,
+    "pit_window_start": 20,
+    "pit_window_end": 27,
+    "median_pit_loss_s": 29.55
+  },
+  "spa": {
+    "season": 2026,
+    "round": 10,
+    "total_stops": 28,
+    "avg_stops_per_driver": 1.33,
+    "median_pit_lap_1": 18,
+    "pit_window_start": 15,
+    "pit_window_end": 20,
+    "median_pit_loss_s": 24.74
+  },
+  "hungaroring": {
+    "season": 2026,
+    "round": 11,
+    "total_stops": 45,
+    "avg_stops_per_driver": 2.14,
+    "median_pit_lap_1": 19,
+    "pit_window_start": 16,
+    "pit_window_end": 22,
+    "median_pit_loss_s": 22.02
+  },
+  "zandvoort": {
+    "season": 2026,
+    "round": 12,
+    "total_stops": 65,
+    "avg_stops_per_driver": 3.1,
+    "median_pit_lap_1": 2,
+    "pit_window_start": 2,
+    "pit_window_end": 2,
+    "median_pit_loss_s": 18.07
+  },
+  "monza": {
+    "season": 2026,
+    "round": 13,
+    "total_stops": 30,
+    "avg_stops_per_driver": 1.43,
+    "median_pit_lap_1": 3,
+    "pit_window_start": 3,
+    "pit_window_end": 3,
+    "median_pit_loss_s": 26.39
+  },
+  "madring": {
+    "season": 2026,
+    "round": 14,
+    "total_stops": 25,
+    "avg_stops_per_driver": 1.25,
+    "median_pit_lap_1": 14,
+    "pit_window_start": 14,
+    "pit_window_end": 37,
+    "median_pit_loss_s": 31.46
+  },
+  "baku": {
+    "season": 2026,
+    "round": 15,
+    "total_stops": 36,
+    "avg_stops_per_driver": 1.89,
+    "median_pit_lap_1": 30,
+    "pit_window_start": 30,
+    "pit_window_end": 31,
+    "median_pit_loss_s": 20.6
+  },
+  "sepang": {
+    "season": 2026,
+    "round": 16,
+    "total_stops": 73,
+    "avg_stops_per_driver": 3.48,
+    "median_pit_lap_1": 9,
+    "pit_window_start": 7,
+    "pit_window_end": 9,
+    "median_pit_loss_s": 28.22
+  },
+  "marina_bay": {
+    "season": 2026,
+    "round": 17,
+    "total_stops": 25,
+    "avg_stops_per_driver": 1.25,
+    "median_pit_lap_1": 29,
+    "pit_window_start": 25,
+    "pit_window_end": 32,
+    "median_pit_loss_s": 24.37
+  },
+  "americas": {
+    "season": 2026,
+    "round": 18,
+    "total_stops": 32,
+    "avg_stops_per_driver": 1.45,
+    "median_pit_lap_1": 21,
+    "pit_window_start": 15,
+    "pit_window_end": 25,
+    "median_pit_loss_s": 24.23
+  },
+  "rodriguez": {
+    "season": 2026,
+    "round": 19,
+    "total_stops": 58,
+    "avg_stops_per_driver": 2.64,
+    "median_pit_lap_1": 30,
+    "pit_window_start": 20,
+    "pit_window_end": 35,
+    "median_pit_loss_s": 23.16
+  },
+  "interlagos": {
+    "season": 2026,
+    "round": 20,
+    "total_stops": 58,
+    "avg_stops_per_driver": 2.76,
+    "median_pit_lap_1": 16,
+    "pit_window_start": 16,
+    "pit_window_end": 16,
+    "median_pit_loss_s": 24.46
+  },
+  "vegas": {
+    "season": 2026,
+    "round": 21,
+    "total_stops": 23,
+    "avg_stops_per_driver": 1.15,
+    "median_pit_lap_1": 19,
+    "pit_window_start": 19,
+    "pit_window_end": 19,
+    "median_pit_loss_s": 22.6
+  },
+  "losail": {
+    "season": 2026,
+    "round": 22,
+    "total_stops": 41,
+    "avg_stops_per_driver": 1.95,
+    "median_pit_lap_1": 11,
+    "pit_window_start": 11,
+    "pit_window_end": 16,
+    "median_pit_loss_s": 28.64
+  },
+  "yas_marina": {
+    "season": 2026,
+    "round": 23,
+    "total_stops": 36,
+    "avg_stops_per_driver": 1.8,
+    "median_pit_lap_1": 17,
+    "pit_window_start": 15,
+    "pit_window_end": 21,
+    "median_pit_loss_s": 22.01
+  }
+}

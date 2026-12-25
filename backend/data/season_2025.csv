@@ -1,0 +1,480 @@
+season,round,race_name,date,circuit_id,circuit_name,locality,country,driver_id,driver_code,driver_number,driver_name,nationality,constructor_id,team_lineage,team_name,grid,position,position_text,points,laps,status,is_finished,is_dnf,is_winner,is_podium,is_points,fastest_lap_rank,fastest_lap_time
+2025,1,Australian Grand Prix,2025-03-16,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,1,1,1,25.0,57,Finished,1,0,1,1,1,1,1:22.167
+2025,1,Australian Grand Prix,2025-03-16,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,3,2,2,18.0,57,Finished,1,0,0,1,1,3,1:23.081
+2025,1,Australian Grand Prix,2025-03-16,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,4,3,3,15.0,57,Finished,1,0,0,1,1,11,1:25.065
+2025,1,Australian Grand Prix,2025-03-16,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,16,4,4,12.0,57,Finished,1,0,0,0,1,9,1:24.901
+2025,1,Australian Grand Prix,2025-03-16,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,6,5,5,10.0,57,Finished,1,0,0,0,1,8,1:24.597
+2025,1,Australian Grand Prix,2025-03-16,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,13,6,6,8.0,57,Finished,1,0,0,0,1,14,1:25.538
+2025,1,Australian Grand Prix,2025-03-16,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,17,7,7,6.0,57,Finished,1,0,0,0,1,12,1:25.243
+2025,1,Australian Grand Prix,2025-03-16,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,7,8,8,4.0,57,Finished,1,0,0,0,1,13,1:25.271
+2025,1,Australian Grand Prix,2025-03-16,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,2,9,9,2.0,57,Finished,1,0,0,0,1,4,1:23.242
+2025,1,Australian Grand Prix,2025-03-16,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,8,10,10,1.0,57,Finished,1,0,0,0,1,7,1:24.218
+2025,1,Australian Grand Prix,2025-03-16,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,9,11,11,0.0,57,Finished,1,0,0,0,0,10,1:25.020
+2025,1,Australian Grand Prix,2025-03-16,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,5,12,12,0.0,57,Finished,1,0,0,0,0,6,1:24.194
+2025,1,Australian Grand Prix,2025-03-16,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,19,13,13,0.0,57,Finished,1,0,0,0,0,15,1:26.764
+2025,1,Australian Grand Prix,2025-03-16,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,20,14,14,0.0,57,Finished,1,0,0,0,0,16,1:27.603
+2025,1,Australian Grand Prix,2025-03-16,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,lawson,LAW,30,Liam Lawson,New Zealander,red_bull,red_bull,Red Bull Racing,18,15,R,0.0,46,Retired,0,1,0,0,0,2,1:22.970
+2025,1,Australian Grand Prix,2025-03-16,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,15,16,R,0.0,45,Retired,0,1,0,0,0,5,1:24.192
+2025,1,Australian Grand Prix,2025-03-16,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,12,17,R,0.0,32,Retired,0,1,0,0,0,17,1:28.819
+2025,1,Australian Grand Prix,2025-03-16,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,10,18,R,0.0,0,Retired,0,1,0,0,0,99,
+2025,1,Australian Grand Prix,2025-03-16,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,doohan,DOO,7,Jack Doohan,Australian,alpine,alpine,Alpine,14,19,R,0.0,0,Retired,0,1,0,0,0,99,
+2025,1,Australian Grand Prix,2025-03-16,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,11,20,R,0.0,0,Retired,0,1,0,0,0,99,
+2025,2,Chinese Grand Prix,2025-03-23,shanghai,Shanghai International Circuit,Shanghai,China,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,1,1,1,25.0,56,Finished,1,0,1,1,1,3,1:35.520
+2025,2,Chinese Grand Prix,2025-03-23,shanghai,Shanghai International Circuit,Shanghai,China,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,3,2,2,18.0,56,Finished,1,0,0,1,1,1,1:35.454
+2025,2,Chinese Grand Prix,2025-03-23,shanghai,Shanghai International Circuit,Shanghai,China,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,2,3,3,15.0,56,Finished,1,0,0,1,1,5,1:35.816
+2025,2,Chinese Grand Prix,2025-03-23,shanghai,Shanghai International Circuit,Shanghai,China,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,4,4,4,12.0,56,Finished,1,0,0,0,1,2,1:35.488
+2025,2,Chinese Grand Prix,2025-03-23,shanghai,Shanghai International Circuit,Shanghai,China,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,11,5,5,10.0,56,Finished,1,0,0,0,1,4,1:35.740
+2025,2,Chinese Grand Prix,2025-03-23,shanghai,Shanghai International Circuit,Shanghai,China,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,8,6,6,8.0,56,Finished,1,0,0,0,1,11,1:36.046
+2025,2,Chinese Grand Prix,2025-03-23,shanghai,Shanghai International Circuit,Shanghai,China,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,10,7,7,6.0,56,Finished,1,0,0,0,1,12,1:36.254
+2025,2,Chinese Grand Prix,2025-03-23,shanghai,Shanghai International Circuit,Shanghai,China,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,17,8,8,4.0,56,Finished,1,0,0,0,1,13,1:36.363
+2025,2,Chinese Grand Prix,2025-03-23,shanghai,Shanghai International Circuit,Shanghai,China,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,14,9,9,2.0,56,Finished,1,0,0,0,1,10,1:36.044
+2025,2,Chinese Grand Prix,2025-03-23,shanghai,Shanghai International Circuit,Shanghai,China,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,15,10,10,1.0,56,Finished,1,0,0,0,1,15,1:36.779
+2025,2,Chinese Grand Prix,2025-03-23,shanghai,Shanghai International Circuit,Shanghai,China,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,7,11,11,0.0,56,Finished,1,0,0,0,0,6,1:35.868
+2025,2,Chinese Grand Prix,2025-03-23,shanghai,Shanghai International Circuit,Shanghai,China,lawson,LAW,30,Liam Lawson,New Zealander,red_bull,red_bull,Red Bull Racing,20,12,12,0.0,56,Finished,1,0,0,0,0,9,1:35.985
+2025,2,Chinese Grand Prix,2025-03-23,shanghai,Shanghai International Circuit,Shanghai,China,doohan,DOO,7,Jack Doohan,Australian,alpine,alpine,Alpine,18,13,13,0.0,56,Finished,1,0,0,0,0,14,1:36.424
+2025,2,Chinese Grand Prix,2025-03-23,shanghai,Shanghai International Circuit,Shanghai,China,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,19,14,14,0.0,55,Lapped,1,0,0,0,0,8,1:35.874
+2025,2,Chinese Grand Prix,2025-03-23,shanghai,Shanghai International Circuit,Shanghai,China,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,12,15,15,0.0,55,Lapped,1,0,0,0,0,16,1:37.275
+2025,2,Chinese Grand Prix,2025-03-23,shanghai,Shanghai International Circuit,Shanghai,China,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,9,16,16,0.0,55,Lapped,1,0,0,0,0,7,1:35.871
+2025,2,Chinese Grand Prix,2025-03-23,shanghai,Shanghai International Circuit,Shanghai,China,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,13,17,R,0.0,4,Retired,0,1,0,0,0,17,1:39.256
+2025,2,Chinese Grand Prix,2025-03-23,shanghai,Shanghai International Circuit,Shanghai,China,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,6,18,D,0.0,0,Disqualified,0,1,0,0,0,99,
+2025,2,Chinese Grand Prix,2025-03-23,shanghai,Shanghai International Circuit,Shanghai,China,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,5,19,D,0.0,0,Disqualified,0,1,0,0,0,99,
+2025,2,Chinese Grand Prix,2025-03-23,shanghai,Shanghai International Circuit,Shanghai,China,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,16,20,D,0.0,0,Disqualified,0,1,0,0,0,99,
+2025,3,Japanese Grand Prix,2025-04-06,suzuka,Suzuka Circuit,Suzuka,Japan,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,1,1,1,25.0,53,Finished,1,0,1,1,1,3,1:31.041
+2025,3,Japanese Grand Prix,2025-04-06,suzuka,Suzuka Circuit,Suzuka,Japan,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,2,2,2,18.0,53,Finished,1,0,0,1,1,5,1:31.116
+2025,3,Japanese Grand Prix,2025-04-06,suzuka,Suzuka Circuit,Suzuka,Japan,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,3,3,3,15.0,53,Finished,1,0,0,1,1,2,1:31.039
+2025,3,Japanese Grand Prix,2025-04-06,suzuka,Suzuka Circuit,Suzuka,Japan,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,4,4,4,12.0,53,Finished,1,0,0,0,1,10,1:31.469
+2025,3,Japanese Grand Prix,2025-04-06,suzuka,Suzuka Circuit,Suzuka,Japan,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,5,5,5,10.0,53,Finished,1,0,0,0,1,8,1:31.357
+2025,3,Japanese Grand Prix,2025-04-06,suzuka,Suzuka Circuit,Suzuka,Japan,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,6,6,6,8.0,53,Finished,1,0,0,0,1,1,1:30.965
+2025,3,Japanese Grand Prix,2025-04-06,suzuka,Suzuka Circuit,Suzuka,Japan,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,8,7,7,6.0,53,Finished,1,0,0,0,1,9,1:31.406
+2025,3,Japanese Grand Prix,2025-04-06,suzuka,Suzuka Circuit,Suzuka,Japan,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,7,8,8,4.0,53,Finished,1,0,0,0,1,7,1:31.317
+2025,3,Japanese Grand Prix,2025-04-06,suzuka,Suzuka Circuit,Suzuka,Japan,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,9,9,9,2.0,53,Finished,1,0,0,0,1,6,1:31.125
+2025,3,Japanese Grand Prix,2025-04-06,suzuka,Suzuka Circuit,Suzuka,Japan,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,10,10,10,1.0,53,Finished,1,0,0,0,1,15,1:32.006
+2025,3,Japanese Grand Prix,2025-04-06,suzuka,Suzuka Circuit,Suzuka,Japan,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,12,11,11,0.0,53,Finished,1,0,0,0,0,11,1:31.770
+2025,3,Japanese Grand Prix,2025-04-06,suzuka,Suzuka Circuit,Suzuka,Japan,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,14,12,12,0.0,53,Finished,1,0,0,0,0,13,1:31.871
+2025,3,Japanese Grand Prix,2025-04-06,suzuka,Suzuka Circuit,Suzuka,Japan,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,11,13,13,0.0,53,Finished,1,0,0,0,0,12,1:31.820
+2025,3,Japanese Grand Prix,2025-04-06,suzuka,Suzuka Circuit,Suzuka,Japan,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,15,14,14,0.0,53,Finished,1,0,0,0,0,4,1:31.106
+2025,3,Japanese Grand Prix,2025-04-06,suzuka,Suzuka Circuit,Suzuka,Japan,doohan,DOO,7,Jack Doohan,Australian,alpine,alpine,Alpine,19,15,15,0.0,53,Finished,1,0,0,0,0,20,1:32.685
+2025,3,Japanese Grand Prix,2025-04-06,suzuka,Suzuka Circuit,Suzuka,Japan,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,16,16,16,0.0,53,Finished,1,0,0,0,0,19,1:32.572
+2025,3,Japanese Grand Prix,2025-04-06,suzuka,Suzuka Circuit,Suzuka,Japan,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,13,17,17,0.0,53,Finished,1,0,0,0,0,17,1:32.043
+2025,3,Japanese Grand Prix,2025-04-06,suzuka,Suzuka Circuit,Suzuka,Japan,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,18,18,18,0.0,53,Finished,1,0,0,0,0,14,1:31.967
+2025,3,Japanese Grand Prix,2025-04-06,suzuka,Suzuka Circuit,Suzuka,Japan,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,17,19,19,0.0,53,Finished,1,0,0,0,0,16,1:32.034
+2025,3,Japanese Grand Prix,2025-04-06,suzuka,Suzuka Circuit,Suzuka,Japan,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,20,20,20,0.0,52,Lapped,1,0,0,0,0,18,1:32.052
+2025,4,Bahrain Grand Prix,2025-04-13,bahrain,Bahrain International Circuit,Sakhir,Bahrain,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,1,1,1,25.0,57,Finished,1,0,1,1,1,1,1:35.140
+2025,4,Bahrain Grand Prix,2025-04-13,bahrain,Bahrain International Circuit,Sakhir,Bahrain,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,3,2,2,18.0,57,Finished,1,0,0,1,1,2,1:35.518
+2025,4,Bahrain Grand Prix,2025-04-13,bahrain,Bahrain International Circuit,Sakhir,Bahrain,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,6,3,3,15.0,57,Finished,1,0,0,1,1,3,1:35.728
+2025,4,Bahrain Grand Prix,2025-04-13,bahrain,Bahrain International Circuit,Sakhir,Bahrain,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,2,4,4,12.0,57,Finished,1,0,0,0,1,4,1:36.132
+2025,4,Bahrain Grand Prix,2025-04-13,bahrain,Bahrain International Circuit,Sakhir,Bahrain,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,9,5,5,10.0,57,Finished,1,0,0,0,1,6,1:36.235
+2025,4,Bahrain Grand Prix,2025-04-13,bahrain,Bahrain International Circuit,Sakhir,Bahrain,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,7,6,6,8.0,57,Finished,1,0,0,0,1,5,1:36.167
+2025,4,Bahrain Grand Prix,2025-04-13,bahrain,Bahrain International Circuit,Sakhir,Bahrain,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,4,7,7,6.0,57,Finished,1,0,0,0,1,7,1:36.531
+2025,4,Bahrain Grand Prix,2025-04-13,bahrain,Bahrain International Circuit,Sakhir,Bahrain,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,14,8,8,4.0,57,Finished,1,0,0,0,1,12,1:37.098
+2025,4,Bahrain Grand Prix,2025-04-13,bahrain,Bahrain International Circuit,Sakhir,Bahrain,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,10,9,9,2.0,57,Finished,1,0,0,0,1,14,1:37.225
+2025,4,Bahrain Grand Prix,2025-04-13,bahrain,Bahrain International Circuit,Sakhir,Bahrain,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,20,10,10,1.0,57,Finished,1,0,0,0,1,15,1:37.303
+2025,4,Bahrain Grand Prix,2025-04-13,bahrain,Bahrain International Circuit,Sakhir,Bahrain,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,5,11,11,0.0,57,Finished,1,0,0,0,0,9,1:36.690
+2025,4,Bahrain Grand Prix,2025-04-13,bahrain,Bahrain International Circuit,Sakhir,Bahrain,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,15,12,12,0.0,57,Finished,1,0,0,0,0,13,1:37.141
+2025,4,Bahrain Grand Prix,2025-04-13,bahrain,Bahrain International Circuit,Sakhir,Bahrain,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,12,13,13,0.0,57,Finished,1,0,0,0,0,10,1:36.952
+2025,4,Bahrain Grand Prix,2025-04-13,bahrain,Bahrain International Circuit,Sakhir,Bahrain,doohan,DOO,7,Jack Doohan,Australian,alpine,alpine,Alpine,11,14,14,0.0,57,Finished,1,0,0,0,0,8,1:36.682
+2025,4,Bahrain Grand Prix,2025-04-13,bahrain,Bahrain International Circuit,Sakhir,Bahrain,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,13,15,15,0.0,57,Finished,1,0,0,0,0,17,1:37.906
+2025,4,Bahrain Grand Prix,2025-04-13,bahrain,Bahrain International Circuit,Sakhir,Bahrain,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,17,16,16,0.0,57,Finished,1,0,0,0,0,16,1:37.380
+2025,4,Bahrain Grand Prix,2025-04-13,bahrain,Bahrain International Circuit,Sakhir,Bahrain,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,19,17,17,0.0,57,Finished,1,0,0,0,0,19,1:38.064
+2025,4,Bahrain Grand Prix,2025-04-13,bahrain,Bahrain International Circuit,Sakhir,Bahrain,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,18,18,18,0.0,57,Finished,1,0,0,0,0,18,1:38.006
+2025,4,Bahrain Grand Prix,2025-04-13,bahrain,Bahrain International Circuit,Sakhir,Bahrain,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,8,19,R,0.0,45,Retired,0,1,0,0,0,11,1:36.954
+2025,4,Bahrain Grand Prix,2025-04-13,bahrain,Bahrain International Circuit,Sakhir,Bahrain,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,16,20,D,0.0,0,Disqualified,0,1,0,0,0,99,
+2025,5,Saudi Arabian Grand Prix,2025-04-20,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,2,1,1,25.0,50,Finished,1,0,1,1,1,3,1:32.228
+2025,5,Saudi Arabian Grand Prix,2025-04-20,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,1,2,2,18.0,50,Finished,1,0,0,1,1,4,1:32.280
+2025,5,Saudi Arabian Grand Prix,2025-04-20,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,4,3,3,15.0,50,Finished,1,0,0,1,1,2,1:32.192
+2025,5,Saudi Arabian Grand Prix,2025-04-20,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,10,4,4,12.0,50,Finished,1,0,0,0,1,1,1:31.778
+2025,5,Saudi Arabian Grand Prix,2025-04-20,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,3,5,5,10.0,50,Finished,1,0,0,0,1,9,1:32.893
+2025,5,Saudi Arabian Grand Prix,2025-04-20,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,5,6,6,8.0,50,Finished,1,0,0,0,1,5,1:32.396
+2025,5,Saudi Arabian Grand Prix,2025-04-20,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,7,7,7,6.0,50,Finished,1,0,0,0,1,7,1:32.600
+2025,5,Saudi Arabian Grand Prix,2025-04-20,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,6,8,8,4.0,50,Finished,1,0,0,0,1,6,1:32.466
+2025,5,Saudi Arabian Grand Prix,2025-04-20,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,11,9,9,2.0,50,Finished,1,0,0,0,1,16,1:33.477
+2025,5,Saudi Arabian Grand Prix,2025-04-20,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,14,10,10,1.0,50,Finished,1,0,0,0,1,14,1:33.257
+2025,5,Saudi Arabian Grand Prix,2025-04-20,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,13,11,11,0.0,50,Finished,1,0,0,0,0,11,1:33.009
+2025,5,Saudi Arabian Grand Prix,2025-04-20,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,12,12,12,0.0,50,Finished,1,0,0,0,0,10,1:32.998
+2025,5,Saudi Arabian Grand Prix,2025-04-20,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,15,13,13,0.0,50,Finished,1,0,0,0,0,13,1:33.238
+2025,5,Saudi Arabian Grand Prix,2025-04-20,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,19,14,14,0.0,50,Finished,1,0,0,0,0,17,1:34.309
+2025,5,Saudi Arabian Grand Prix,2025-04-20,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,18,15,15,0.0,49,Lapped,1,0,0,0,0,15,1:33.446
+2025,5,Saudi Arabian Grand Prix,2025-04-20,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,16,16,16,0.0,49,Lapped,1,0,0,0,0,8,1:32.745
+2025,5,Saudi Arabian Grand Prix,2025-04-20,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,doohan,DOO,7,Jack Doohan,Australian,alpine,alpine,Alpine,17,17,17,0.0,49,Lapped,1,0,0,0,0,12,1:33.150
+2025,5,Saudi Arabian Grand Prix,2025-04-20,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,20,18,18,0.0,49,Lapped,1,0,0,0,0,18,1:34.447
+2025,5,Saudi Arabian Grand Prix,2025-04-20,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,8,19,R,0.0,1,Retired,0,1,0,0,0,99,
+2025,5,Saudi Arabian Grand Prix,2025-04-20,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,9,20,R,0.0,0,Retired,0,1,0,0,0,99,
+2025,6,Miami Grand Prix,2025-05-04,miami,Miami International Autodrome,Miami,USA,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,4,1,1,25.0,57,Finished,1,0,1,1,1,2,1:29.822
+2025,6,Miami Grand Prix,2025-05-04,miami,Miami International Autodrome,Miami,USA,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,2,2,2,18.0,57,Finished,1,0,0,1,1,1,1:29.746
+2025,6,Miami Grand Prix,2025-05-04,miami,Miami International Autodrome,Miami,USA,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,5,3,3,15.0,57,Finished,1,0,0,1,1,3,1:30.318
+2025,6,Miami Grand Prix,2025-05-04,miami,Miami International Autodrome,Miami,USA,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,1,4,4,12.0,57,Finished,1,0,0,0,1,5,1:30.466
+2025,6,Miami Grand Prix,2025-05-04,miami,Miami International Autodrome,Miami,USA,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,7,5,5,10.0,57,Finished,1,0,0,0,1,6,1:30.482
+2025,6,Miami Grand Prix,2025-05-04,miami,Miami International Autodrome,Miami,USA,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,3,6,6,8.0,57,Finished,1,0,0,0,1,9,1:30.795
+2025,6,Miami Grand Prix,2025-05-04,miami,Miami International Autodrome,Miami,USA,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,8,7,7,6.0,57,Finished,1,0,0,0,1,4,1:30.461
+2025,6,Miami Grand Prix,2025-05-04,miami,Miami International Autodrome,Miami,USA,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,12,8,8,4.0,57,Finished,1,0,0,0,1,7,1:30.562
+2025,6,Miami Grand Prix,2025-05-04,miami,Miami International Autodrome,Miami,USA,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,6,9,9,2.0,57,Finished,1,0,0,0,1,8,1:30.703
+2025,6,Miami Grand Prix,2025-05-04,miami,Miami International Autodrome,Miami,USA,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,10,10,10,1.0,57,Finished,1,0,0,0,1,10,1:30.964
+2025,6,Miami Grand Prix,2025-05-04,miami,Miami International Autodrome,Miami,USA,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,11,11,11,0.0,57,Finished,1,0,0,0,0,11,1:30.971
+2025,6,Miami Grand Prix,2025-05-04,miami,Miami International Autodrome,Miami,USA,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,9,12,12,0.0,57,Finished,1,0,0,0,0,13,1:31.122
+2025,6,Miami Grand Prix,2025-05-04,miami,Miami International Autodrome,Miami,USA,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,20,13,13,0.0,57,Finished,1,0,0,0,0,14,1:31.159
+2025,6,Miami Grand Prix,2025-05-04,miami,Miami International Autodrome,Miami,USA,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,16,14,14,0.0,56,Lapped,1,0,0,0,0,12,1:31.015
+2025,6,Miami Grand Prix,2025-05-04,miami,Miami International Autodrome,Miami,USA,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,17,15,15,0.0,56,Lapped,1,0,0,0,0,15,1:31.287
+2025,6,Miami Grand Prix,2025-05-04,miami,Miami International Autodrome,Miami,USA,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,18,16,16,0.0,56,Lapped,1,0,0,0,0,16,1:31.769
+2025,6,Miami Grand Prix,2025-05-04,miami,Miami International Autodrome,Miami,USA,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,15,17,R,0.0,36,Retired,0,1,0,0,0,17,1:31.770
+2025,6,Miami Grand Prix,2025-05-04,miami,Miami International Autodrome,Miami,USA,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,13,18,R,0.0,30,Retired,0,1,0,0,0,18,1:32.328
+2025,6,Miami Grand Prix,2025-05-04,miami,Miami International Autodrome,Miami,USA,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,19,19,R,0.0,27,Retired,0,1,0,0,0,19,1:32.680
+2025,6,Miami Grand Prix,2025-05-04,miami,Miami International Autodrome,Miami,USA,doohan,DOO,7,Jack Doohan,Australian,alpine,alpine,Alpine,14,20,R,0.0,0,Retired,0,1,0,0,0,99,
+2025,7,Emilia Romagna Grand Prix,2025-05-18,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,2,1,1,25.0,63,Finished,1,0,1,1,1,1,1:17.988
+2025,7,Emilia Romagna Grand Prix,2025-05-18,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,4,2,2,18.0,63,Finished,1,0,0,1,1,4,1:18.311
+2025,7,Emilia Romagna Grand Prix,2025-05-18,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,1,3,3,15.0,63,Finished,1,0,0,1,1,5,1:18.894
+2025,7,Emilia Romagna Grand Prix,2025-05-18,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,12,4,4,12.0,63,Finished,1,0,0,0,1,2,1:18.265
+2025,7,Emilia Romagna Grand Prix,2025-05-18,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,7,5,5,10.0,63,Finished,1,0,0,0,1,3,1:18.289
+2025,7,Emilia Romagna Grand Prix,2025-05-18,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,11,6,6,8.0,63,Finished,1,0,0,0,1,6,1:19.048
+2025,7,Emilia Romagna Grand Prix,2025-05-18,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,3,7,7,6.0,63,Finished,1,0,0,0,1,9,1:19.733
+2025,7,Emilia Romagna Grand Prix,2025-05-18,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,6,8,8,4.0,63,Finished,1,0,0,0,1,10,1:19.836
+2025,7,Emilia Romagna Grand Prix,2025-05-18,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,9,9,9,2.0,63,Finished,1,0,0,0,1,7,1:19.473
+2025,7,Emilia Romagna Grand Prix,2025-05-18,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,20,10,10,1.0,63,Finished,1,0,0,0,1,12,1:20.039
+2025,7,Emilia Romagna Grand Prix,2025-05-18,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,5,11,11,0.0,63,Finished,1,0,0,0,0,11,1:19.894
+2025,7,Emilia Romagna Grand Prix,2025-05-18,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,17,12,12,0.0,63,Finished,1,0,0,0,0,15,1:20.401
+2025,7,Emilia Romagna Grand Prix,2025-05-18,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,10,13,13,0.0,63,Finished,1,0,0,0,0,14,1:20.398
+2025,7,Emilia Romagna Grand Prix,2025-05-18,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,15,14,14,0.0,63,Finished,1,0,0,0,0,16,1:20.473
+2025,7,Emilia Romagna Grand Prix,2025-05-18,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,8,15,15,0.0,63,Finished,1,0,0,0,0,17,1:20.501
+2025,7,Emilia Romagna Grand Prix,2025-05-18,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,colapinto,COL,43,Franco Colapinto,Argentine,alpine,alpine,Alpine,16,16,16,0.0,63,Finished,1,0,0,0,0,13,1:20.345
+2025,7,Emilia Romagna Grand Prix,2025-05-18,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,19,17,17,0.0,63,Finished,1,0,0,0,0,8,1:19.521
+2025,7,Emilia Romagna Grand Prix,2025-05-18,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,14,18,18,0.0,63,Finished,1,0,0,0,0,19,1:20.630
+2025,7,Emilia Romagna Grand Prix,2025-05-18,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,13,19,R,0.0,44,Retired,0,1,0,0,0,18,1:20.620
+2025,7,Emilia Romagna Grand Prix,2025-05-18,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,18,20,R,0.0,27,Retired,0,1,0,0,0,20,1:21.413
+2025,8,Monaco Grand Prix,2025-05-25,monaco,Circuit de Monaco,Monte Carlo,Monaco,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,1,1,1,25.0,78,Finished,1,0,1,1,1,1,1:13.221
+2025,8,Monaco Grand Prix,2025-05-25,monaco,Circuit de Monaco,Monte Carlo,Monaco,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,2,2,2,18.0,78,Finished,1,0,0,1,1,6,1:14.055
+2025,8,Monaco Grand Prix,2025-05-25,monaco,Circuit de Monaco,Monte Carlo,Monaco,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,3,3,3,15.0,78,Finished,1,0,0,1,1,4,1:13.745
+2025,8,Monaco Grand Prix,2025-05-25,monaco,Circuit de Monaco,Monte Carlo,Monaco,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,4,4,4,12.0,78,Finished,1,0,0,0,1,8,1:14.230
+2025,8,Monaco Grand Prix,2025-05-25,monaco,Circuit de Monaco,Monte Carlo,Monaco,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,7,5,5,10.0,78,Finished,1,0,0,0,1,7,1:14.090
+2025,8,Monaco Grand Prix,2025-05-25,monaco,Circuit de Monaco,Monte Carlo,Monaco,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,5,6,6,8.0,77,Lapped,1,0,0,0,1,19,1:15.981
+2025,8,Monaco Grand Prix,2025-05-25,monaco,Circuit de Monaco,Monte Carlo,Monaco,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,8,7,7,6.0,77,Lapped,1,0,0,0,1,14,1:15.157
+2025,8,Monaco Grand Prix,2025-05-25,monaco,Circuit de Monaco,Monte Carlo,Monaco,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,9,8,8,4.0,77,Lapped,1,0,0,0,1,17,1:15.321
+2025,8,Monaco Grand Prix,2025-05-25,monaco,Circuit de Monaco,Monte Carlo,Monaco,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,10,9,9,2.0,76,Lapped,1,0,0,0,1,9,1:14.597
+2025,8,Monaco Grand Prix,2025-05-25,monaco,Circuit de Monaco,Monte Carlo,Monaco,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,11,10,10,1.0,76,Lapped,1,0,0,0,1,5,1:13.988
+2025,8,Monaco Grand Prix,2025-05-25,monaco,Circuit de Monaco,Monte Carlo,Monaco,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,14,11,11,0.0,76,Lapped,1,0,0,0,0,2,1:13.405
+2025,8,Monaco Grand Prix,2025-05-25,monaco,Circuit de Monaco,Monte Carlo,Monaco,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,20,12,12,0.0,76,Lapped,1,0,0,0,0,10,1:14.855
+2025,8,Monaco Grand Prix,2025-05-25,monaco,Circuit de Monaco,Monte Carlo,Monaco,colapinto,COL,43,Franco Colapinto,Argentine,alpine,alpine,Alpine,18,13,13,0.0,76,Lapped,1,0,0,0,0,16,1:15.298
+2025,8,Monaco Grand Prix,2025-05-25,monaco,Circuit de Monaco,Monte Carlo,Monaco,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,16,14,14,0.0,76,Lapped,1,0,0,0,0,12,1:14.884
+2025,8,Monaco Grand Prix,2025-05-25,monaco,Circuit de Monaco,Monte Carlo,Monaco,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,19,15,15,0.0,76,Lapped,1,0,0,0,0,11,1:14.877
+2025,8,Monaco Grand Prix,2025-05-25,monaco,Circuit de Monaco,Monte Carlo,Monaco,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,13,16,16,0.0,76,Lapped,1,0,0,0,0,15,1:15.223
+2025,8,Monaco Grand Prix,2025-05-25,monaco,Circuit de Monaco,Monte Carlo,Monaco,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,12,17,17,0.0,76,Lapped,1,0,0,0,0,13,1:14.913
+2025,8,Monaco Grand Prix,2025-05-25,monaco,Circuit de Monaco,Monte Carlo,Monaco,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,15,18,18,0.0,75,Lapped,1,0,0,0,0,3,1:13.518
+2025,8,Monaco Grand Prix,2025-05-25,monaco,Circuit de Monaco,Monte Carlo,Monaco,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,6,19,R,0.0,36,Retired,0,1,0,0,0,18,1:15.593
+2025,8,Monaco Grand Prix,2025-05-25,monaco,Circuit de Monaco,Monte Carlo,Monaco,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,17,20,R,0.0,7,Retired,0,1,0,0,0,20,1:18.054
+2025,9,Spanish Grand Prix,2025-06-01,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,1,1,1,25.0,66,Finished,1,0,1,1,1,1,1:15.743
+2025,9,Spanish Grand Prix,2025-06-01,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,2,2,2,18.0,66,Finished,1,0,0,1,1,2,1:16.187
+2025,9,Spanish Grand Prix,2025-06-01,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,7,3,3,15.0,66,Finished,1,0,0,1,1,5,1:17.259
+2025,9,Spanish Grand Prix,2025-06-01,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,4,4,4,12.0,66,Finished,1,0,0,0,1,4,1:17.244
+2025,9,Spanish Grand Prix,2025-06-01,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,15,5,5,10.0,66,Finished,1,0,0,0,1,6,1:17.575
+2025,9,Spanish Grand Prix,2025-06-01,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,5,6,6,8.0,66,Finished,1,0,0,0,1,7,1:17.706
+2025,9,Spanish Grand Prix,2025-06-01,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,9,7,7,6.0,66,Finished,1,0,0,0,1,8,1:17.770
+2025,9,Spanish Grand Prix,2025-06-01,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,8,8,8,4.0,66,Finished,1,0,0,0,1,9,1:17.896
+2025,9,Spanish Grand Prix,2025-06-01,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,10,9,9,2.0,66,Finished,1,0,0,0,1,11,1:18.128
+2025,9,Spanish Grand Prix,2025-06-01,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,3,10,10,1.0,66,Finished,1,0,0,0,1,3,1:17.019
+2025,9,Spanish Grand Prix,2025-06-01,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,13,11,11,0.0,66,Finished,1,0,0,0,0,18,1:19.424
+2025,9,Spanish Grand Prix,2025-06-01,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,12,12,12,0.0,66,Finished,1,0,0,0,0,13,1:18.297
+2025,9,Spanish Grand Prix,2025-06-01,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,19,13,13,0.0,66,Finished,1,0,0,0,0,10,1:17.998
+2025,9,Spanish Grand Prix,2025-06-01,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,17,14,14,0.0,66,Finished,1,0,0,0,0,17,1:19.317
+2025,9,Spanish Grand Prix,2025-06-01,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,colapinto,COL,43,Franco Colapinto,Argentine,alpine,alpine,Alpine,18,15,15,0.0,66,Finished,1,0,0,0,0,14,1:18.353
+2025,9,Spanish Grand Prix,2025-06-01,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,16,16,16,0.0,66,Finished,1,0,0,0,0,15,1:18.624
+2025,9,Spanish Grand Prix,2025-06-01,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,14,17,17,0.0,66,Finished,1,0,0,0,0,16,1:18.907
+2025,9,Spanish Grand Prix,2025-06-01,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,6,18,R,0.0,53,Retired,0,1,0,0,0,12,1:18.255
+2025,9,Spanish Grand Prix,2025-06-01,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,11,19,R,0.0,27,Retired,0,1,0,0,0,19,1:20.508
+2025,10,Canadian Grand Prix,2025-06-15,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,1,1,1,25.0,70,Finished,1,0,1,1,1,1,1:14.119
+2025,10,Canadian Grand Prix,2025-06-15,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,2,2,2,18.0,70,Finished,1,0,0,1,1,5,1:14.287
+2025,10,Canadian Grand Prix,2025-06-15,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,4,3,3,15.0,70,Finished,1,0,0,1,1,7,1:14.455
+2025,10,Canadian Grand Prix,2025-06-15,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,3,4,4,12.0,70,Finished,1,0,0,0,1,3,1:14.255
+2025,10,Canadian Grand Prix,2025-06-15,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,8,5,5,10.0,70,Finished,1,0,0,0,1,4,1:14.261
+2025,10,Canadian Grand Prix,2025-06-15,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,5,6,6,8.0,70,Finished,1,0,0,0,1,9,1:14.805
+2025,10,Canadian Grand Prix,2025-06-15,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,6,7,7,6.0,70,Finished,1,0,0,0,1,12,1:15.024
+2025,10,Canadian Grand Prix,2025-06-15,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,11,8,8,4.0,70,Finished,1,0,0,0,1,14,1:15.372
+2025,10,Canadian Grand Prix,2025-06-15,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,14,9,9,2.0,69,Lapped,1,0,0,0,1,8,1:14.593
+2025,10,Canadian Grand Prix,2025-06-15,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,16,10,10,1.0,69,Lapped,1,0,0,0,1,6,1:14.389
+2025,10,Canadian Grand Prix,2025-06-15,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,13,11,11,0.0,69,Lapped,1,0,0,0,0,15,1:15.397
+2025,10,Canadian Grand Prix,2025-06-15,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,18,12,12,0.0,69,Lapped,1,0,0,0,0,13,1:15.358
+2025,10,Canadian Grand Prix,2025-06-15,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,colapinto,COL,43,Franco Colapinto,Argentine,alpine,alpine,Alpine,10,13,13,0.0,69,Lapped,1,0,0,0,0,17,1:16.076
+2025,10,Canadian Grand Prix,2025-06-15,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,15,14,14,0.0,69,Lapped,1,0,0,0,0,16,1:15.414
+2025,10,Canadian Grand Prix,2025-06-15,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,20,15,15,0.0,69,Lapped,1,0,0,0,0,11,1:14.993
+2025,10,Canadian Grand Prix,2025-06-15,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,12,16,16,0.0,69,Lapped,1,0,0,0,0,19,1:16.292
+2025,10,Canadian Grand Prix,2025-06-15,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,17,17,17,0.0,69,Lapped,1,0,0,0,0,10,1:14.902
+2025,10,Canadian Grand Prix,2025-06-15,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,7,18,18,0.0,66,Retired,1,0,0,0,0,2,1:14.229
+2025,10,Canadian Grand Prix,2025-06-15,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,19,19,R,0.0,53,Retired,0,1,0,0,0,20,1:16.320
+2025,10,Canadian Grand Prix,2025-06-15,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,9,20,R,0.0,46,Retired,0,1,0,0,0,18,1:16.197
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,Red Bull Ring,Spielberg,Austria,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,1,1,1,25.0,70,Finished,1,0,1,1,1,2,1:08.272
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,Red Bull Ring,Spielberg,Austria,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,3,2,2,18.0,70,Finished,1,0,0,1,1,1,1:07.924
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,Red Bull Ring,Spielberg,Austria,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,2,3,3,15.0,70,Finished,1,0,0,1,1,4,1:08.765
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,Red Bull Ring,Spielberg,Austria,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,4,4,4,12.0,70,Finished,1,0,0,0,1,3,1:08.628
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,Red Bull Ring,Spielberg,Austria,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,5,5,5,10.0,70,Finished,1,0,0,0,1,7,1:09.372
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,Red Bull Ring,Spielberg,Austria,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,6,6,6,8.0,70,Finished,1,0,0,0,1,14,1:09.977
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,Red Bull Ring,Spielberg,Austria,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,11,7,7,6.0,69,Lapped,1,0,0,0,1,12,1:09.935
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,Red Bull Ring,Spielberg,Austria,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,8,8,8,4.0,69,Lapped,1,0,0,0,1,6,1:09.247
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,Red Bull Ring,Spielberg,Austria,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,20,9,9,2.0,69,Lapped,1,0,0,0,1,8,1:09.459
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,Red Bull Ring,Spielberg,Austria,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,17,10,10,1.0,69,Lapped,1,0,0,0,1,9,1:09.550
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,Red Bull Ring,Spielberg,Austria,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,15,11,11,0.0,69,Lapped,1,0,0,0,0,13,1:09.960
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,Red Bull Ring,Spielberg,Austria,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,13,12,12,0.0,69,Lapped,1,0,0,0,0,16,1:10.204
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,Red Bull Ring,Spielberg,Austria,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,10,13,13,0.0,69,Lapped,1,0,0,0,0,15,1:10.151
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,Red Bull Ring,Spielberg,Austria,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,16,14,14,0.0,69,Lapped,1,0,0,0,0,5,1:09.214
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,Red Bull Ring,Spielberg,Austria,colapinto,COL,43,Franco Colapinto,Argentine,alpine,alpine,Alpine,14,15,15,0.0,69,Lapped,1,0,0,0,0,10,1:09.621
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,Red Bull Ring,Spielberg,Austria,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,18,16,16,0.0,68,Lapped,1,0,0,0,0,11,1:09.802
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,Red Bull Ring,Spielberg,Austria,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,12,17,R,0.0,15,Retired,0,1,0,0,0,17,1:10.641
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,Red Bull Ring,Spielberg,Austria,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,7,18,R,0.0,0,Retired,0,1,0,0,0,99,
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,Red Bull Ring,Spielberg,Austria,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,9,19,R,0.0,0,Retired,0,1,0,0,0,99,
+2025,11,Austrian Grand Prix,2025-06-29,red_bull_ring,Red Bull Ring,Spielberg,Austria,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,19,20,W,0.0,0,Did not start,0,1,0,0,0,99,
+2025,12,British Grand Prix,2025-07-06,silverstone,Silverstone Circuit,Silverstone,UK,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,3,1,1,25.0,52,Finished,1,0,1,1,1,2,1:29.734
+2025,12,British Grand Prix,2025-07-06,silverstone,Silverstone Circuit,Silverstone,UK,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,2,2,2,18.0,52,Finished,1,0,0,1,1,1,1:29.337
+2025,12,British Grand Prix,2025-07-06,silverstone,Silverstone Circuit,Silverstone,UK,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,19,3,3,15.0,52,Finished,1,0,0,1,1,14,1:30.933
+2025,12,British Grand Prix,2025-07-06,silverstone,Silverstone Circuit,Silverstone,UK,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,5,4,4,12.0,52,Finished,1,0,0,0,1,3,1:30.016
+2025,12,British Grand Prix,2025-07-06,silverstone,Silverstone Circuit,Silverstone,UK,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,1,5,5,10.0,52,Finished,1,0,0,0,1,5,1:30.179
+2025,12,British Grand Prix,2025-07-06,silverstone,Silverstone Circuit,Silverstone,UK,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,8,6,6,8.0,52,Finished,1,0,0,0,1,8,1:30.751
+2025,12,British Grand Prix,2025-07-06,silverstone,Silverstone Circuit,Silverstone,UK,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,17,7,7,6.0,52,Finished,1,0,0,0,1,15,1:32.088
+2025,12,British Grand Prix,2025-07-06,silverstone,Silverstone Circuit,Silverstone,UK,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,13,8,8,4.0,52,Finished,1,0,0,0,1,4,1:30.047
+2025,12,British Grand Prix,2025-07-06,silverstone,Silverstone Circuit,Silverstone,UK,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,7,9,9,2.0,52,Finished,1,0,0,0,1,6,1:30.353
+2025,12,British Grand Prix,2025-07-06,silverstone,Silverstone Circuit,Silverstone,UK,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,4,10,10,1.0,52,Finished,1,0,0,0,1,11,1:30.869
+2025,12,British Grand Prix,2025-07-06,silverstone,Silverstone Circuit,Silverstone,UK,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,18,11,11,0.0,52,Finished,1,0,0,0,0,13,1:30.921
+2025,12,British Grand Prix,2025-07-06,silverstone,Silverstone Circuit,Silverstone,UK,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,9,12,12,0.0,52,Finished,1,0,0,0,0,7,1:30.645
+2025,12,British Grand Prix,2025-07-06,silverstone,Silverstone Circuit,Silverstone,UK,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,14,13,13,0.0,52,Finished,1,0,0,0,0,9,1:30.818
+2025,12,British Grand Prix,2025-07-06,silverstone,Silverstone Circuit,Silverstone,UK,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,6,14,14,0.0,52,Finished,1,0,0,0,0,10,1:30.819
+2025,12,British Grand Prix,2025-07-06,silverstone,Silverstone Circuit,Silverstone,UK,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,11,15,15,0.0,51,Lapped,1,0,0,0,0,12,1:30.873
+2025,12,British Grand Prix,2025-07-06,silverstone,Silverstone Circuit,Silverstone,UK,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,10,16,R,0.0,23,Retired,0,1,0,0,0,17,1:45.576
+2025,12,British Grand Prix,2025-07-06,silverstone,Silverstone Circuit,Silverstone,UK,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,12,17,R,0.0,17,Retired,0,1,0,0,0,16,1:41.705
+2025,12,British Grand Prix,2025-07-06,silverstone,Silverstone Circuit,Silverstone,UK,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,16,18,R,0.0,3,Retired,0,1,0,0,0,18,2:16.121
+2025,12,British Grand Prix,2025-07-06,silverstone,Silverstone Circuit,Silverstone,UK,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,15,19,R,0.0,0,Retired,0,1,0,0,0,99,
+2025,12,British Grand Prix,2025-07-06,silverstone,Silverstone Circuit,Silverstone,UK,colapinto,COL,43,Franco Colapinto,Argentine,alpine,alpine,Alpine,20,20,W,0.0,0,Did not start,0,1,0,0,0,99,
+2025,13,Belgian Grand Prix,2025-07-27,spa,Circuit de Spa-Francorchamps,Spa,Belgium,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,2,1,1,25.0,44,Finished,1,0,1,1,1,4,1:45.706
+2025,13,Belgian Grand Prix,2025-07-27,spa,Circuit de Spa-Francorchamps,Spa,Belgium,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,1,2,2,18.0,44,Finished,1,0,0,1,1,3,1:45.257
+2025,13,Belgian Grand Prix,2025-07-27,spa,Circuit de Spa-Francorchamps,Spa,Belgium,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,3,3,3,15.0,44,Finished,1,0,0,1,1,9,1:46.174
+2025,13,Belgian Grand Prix,2025-07-27,spa,Circuit de Spa-Francorchamps,Spa,Belgium,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,4,4,4,12.0,44,Finished,1,0,0,0,1,7,1:46.096
+2025,13,Belgian Grand Prix,2025-07-27,spa,Circuit de Spa-Francorchamps,Spa,Belgium,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,6,5,5,10.0,44,Finished,1,0,0,0,1,11,1:46.566
+2025,13,Belgian Grand Prix,2025-07-27,spa,Circuit de Spa-Francorchamps,Spa,Belgium,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,5,6,6,8.0,44,Finished,1,0,0,0,1,15,1:46.813
+2025,13,Belgian Grand Prix,2025-07-27,spa,Circuit de Spa-Francorchamps,Spa,Belgium,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,18,7,7,6.0,44,Finished,1,0,0,0,1,10,1:46.534
+2025,13,Belgian Grand Prix,2025-07-27,spa,Circuit de Spa-Francorchamps,Spa,Belgium,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,9,8,8,4.0,44,Finished,1,0,0,0,1,12,1:46.649
+2025,13,Belgian Grand Prix,2025-07-27,spa,Circuit de Spa-Francorchamps,Spa,Belgium,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,10,9,9,2.0,44,Finished,1,0,0,0,1,16,1:46.966
+2025,13,Belgian Grand Prix,2025-07-27,spa,Circuit de Spa-Francorchamps,Spa,Belgium,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,13,10,10,1.0,44,Finished,1,0,0,0,1,17,1:47.177
+2025,13,Belgian Grand Prix,2025-07-27,spa,Circuit de Spa-Francorchamps,Spa,Belgium,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,12,11,11,0.0,44,Finished,1,0,0,0,0,13,1:46.709
+2025,13,Belgian Grand Prix,2025-07-27,spa,Circuit de Spa-Francorchamps,Spa,Belgium,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,14,12,12,0.0,44,Finished,1,0,0,0,0,2,1:45.068
+2025,13,Belgian Grand Prix,2025-07-27,spa,Circuit de Spa-Francorchamps,Spa,Belgium,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,7,13,13,0.0,44,Finished,1,0,0,0,0,19,1:47.241
+2025,13,Belgian Grand Prix,2025-07-27,spa,Circuit de Spa-Francorchamps,Spa,Belgium,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,16,14,14,0.0,44,Finished,1,0,0,0,0,18,1:47.212
+2025,13,Belgian Grand Prix,2025-07-27,spa,Circuit de Spa-Francorchamps,Spa,Belgium,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,11,15,15,0.0,44,Finished,1,0,0,0,0,14,1:46.744
+2025,13,Belgian Grand Prix,2025-07-27,spa,Circuit de Spa-Francorchamps,Spa,Belgium,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,19,16,16,0.0,44,Finished,1,0,0,0,0,1,1:44.861
+2025,13,Belgian Grand Prix,2025-07-27,spa,Circuit de Spa-Francorchamps,Spa,Belgium,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,20,17,17,0.0,44,Finished,1,0,0,0,0,5,1:45.849
+2025,13,Belgian Grand Prix,2025-07-27,spa,Circuit de Spa-Francorchamps,Spa,Belgium,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,17,18,18,0.0,44,Finished,1,0,0,0,0,6,1:46.073
+2025,13,Belgian Grand Prix,2025-07-27,spa,Circuit de Spa-Francorchamps,Spa,Belgium,colapinto,COL,43,Franco Colapinto,Argentine,alpine,alpine,Alpine,15,19,19,0.0,44,Finished,1,0,0,0,0,8,1:46.104
+2025,13,Belgian Grand Prix,2025-07-27,spa,Circuit de Spa-Francorchamps,Spa,Belgium,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,8,20,20,0.0,43,Lapped,1,0,0,0,0,20,1:47.667
+2025,14,Hungarian Grand Prix,2025-08-03,hungaroring,Hungaroring,Budapest,Hungary,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,3,1,1,25.0,70,Finished,1,0,1,1,1,5,1:19.918
+2025,14,Hungarian Grand Prix,2025-08-03,hungaroring,Hungaroring,Budapest,Hungary,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,2,2,2,18.0,70,Finished,1,0,0,1,1,2,1:19.412
+2025,14,Hungarian Grand Prix,2025-08-03,hungaroring,Hungaroring,Budapest,Hungary,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,4,3,3,15.0,70,Finished,1,0,0,1,1,1,1:19.409
+2025,14,Hungarian Grand Prix,2025-08-03,hungaroring,Hungaroring,Budapest,Hungary,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,1,4,4,12.0,70,Finished,1,0,0,0,1,9,1:20.440
+2025,14,Hungarian Grand Prix,2025-08-03,hungaroring,Hungaroring,Budapest,Hungary,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,5,5,5,10.0,70,Finished,1,0,0,0,1,8,1:20.113
+2025,14,Hungarian Grand Prix,2025-08-03,hungaroring,Hungaroring,Budapest,Hungary,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,7,6,6,8.0,70,Finished,1,0,0,0,1,11,1:20.705
+2025,14,Hungarian Grand Prix,2025-08-03,hungaroring,Hungaroring,Budapest,Hungary,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,6,7,7,6.0,70,Finished,1,0,0,0,1,12,1:20.708
+2025,14,Hungarian Grand Prix,2025-08-03,hungaroring,Hungaroring,Budapest,Hungary,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,9,8,8,4.0,70,Finished,1,0,0,0,1,10,1:20.457
+2025,14,Hungarian Grand Prix,2025-08-03,hungaroring,Hungaroring,Budapest,Hungary,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,8,9,9,2.0,70,Finished,1,0,0,0,1,3,1:19.576
+2025,14,Hungarian Grand Prix,2025-08-03,hungaroring,Hungaroring,Budapest,Hungary,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,15,10,10,1.0,69,Lapped,1,0,0,0,1,13,1:20.745
+2025,14,Hungarian Grand Prix,2025-08-03,hungaroring,Hungaroring,Budapest,Hungary,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,10,11,11,0.0,69,Lapped,1,0,0,0,0,15,1:20.802
+2025,14,Hungarian Grand Prix,2025-08-03,hungaroring,Hungaroring,Budapest,Hungary,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,12,12,12,0.0,69,Lapped,1,0,0,0,0,7,1:20.022
+2025,14,Hungarian Grand Prix,2025-08-03,hungaroring,Hungaroring,Budapest,Hungary,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,18,13,13,0.0,69,Lapped,1,0,0,0,0,6,1:20.013
+2025,14,Hungarian Grand Prix,2025-08-03,hungaroring,Hungaroring,Budapest,Hungary,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,13,14,14,0.0,69,Lapped,1,0,0,0,0,4,1:19.790
+2025,14,Hungarian Grand Prix,2025-08-03,hungaroring,Hungaroring,Budapest,Hungary,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,19,15,15,0.0,69,Lapped,1,0,0,0,0,14,1:20.779
+2025,14,Hungarian Grand Prix,2025-08-03,hungaroring,Hungaroring,Budapest,Hungary,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,17,16,16,0.0,69,Lapped,1,0,0,0,0,19,1:21.916
+2025,14,Hungarian Grand Prix,2025-08-03,hungaroring,Hungaroring,Budapest,Hungary,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,20,17,17,0.0,69,Lapped,1,0,0,0,0,17,1:21.180
+2025,14,Hungarian Grand Prix,2025-08-03,hungaroring,Hungaroring,Budapest,Hungary,colapinto,COL,43,Franco Colapinto,Argentine,alpine,alpine,Alpine,14,18,18,0.0,69,Lapped,1,0,0,0,0,16,1:20.827
+2025,14,Hungarian Grand Prix,2025-08-03,hungaroring,Hungaroring,Budapest,Hungary,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,16,19,19,0.0,69,Lapped,1,0,0,0,0,18,1:21.433
+2025,14,Hungarian Grand Prix,2025-08-03,hungaroring,Hungaroring,Budapest,Hungary,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,11,20,R,0.0,48,Retired,0,1,0,0,0,20,1:21.989
+2025,15,Dutch Grand Prix,2025-08-31,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,1,1,1,25.0,72,Finished,1,0,1,1,1,1,1:12.271
+2025,15,Dutch Grand Prix,2025-08-31,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,3,2,2,18.0,72,Finished,1,0,0,1,1,3,1:12.921
+2025,15,Dutch Grand Prix,2025-08-31,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,4,3,3,15.0,72,Finished,1,0,0,1,1,5,1:13.327
+2025,15,Dutch Grand Prix,2025-08-31,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,5,4,4,12.0,72,Finished,1,0,0,0,1,9,1:13.728
+2025,15,Dutch Grand Prix,2025-08-31,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,15,5,5,10.0,72,Finished,1,0,0,0,1,7,1:13.687
+2025,15,Dutch Grand Prix,2025-08-31,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,20,6,6,8.0,72,Finished,1,0,0,0,1,13,1:13.950
+2025,15,Dutch Grand Prix,2025-08-31,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,19,7,7,6.0,72,Finished,1,0,0,0,1,11,1:13.822
+2025,15,Dutch Grand Prix,2025-08-31,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,10,8,8,4.0,72,Finished,1,0,0,0,1,8,1:13.719
+2025,15,Dutch Grand Prix,2025-08-31,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,12,9,9,2.0,72,Finished,1,0,0,0,1,16,1:14.354
+2025,15,Dutch Grand Prix,2025-08-31,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,18,10,10,1.0,72,Finished,1,0,0,0,1,14,1:13.986
+2025,15,Dutch Grand Prix,2025-08-31,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,colapinto,COL,43,Franco Colapinto,Argentine,alpine,alpine,Alpine,16,11,11,0.0,72,Finished,1,0,0,0,0,4,1:13.049
+2025,15,Dutch Grand Prix,2025-08-31,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,8,12,12,0.0,72,Finished,1,0,0,0,0,12,1:13.879
+2025,15,Dutch Grand Prix,2025-08-31,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,9,13,13,0.0,72,Finished,1,0,0,0,0,10,1:13.808
+2025,15,Dutch Grand Prix,2025-08-31,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,17,14,14,0.0,72,Finished,1,0,0,0,0,18,1:14.912
+2025,15,Dutch Grand Prix,2025-08-31,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,13,15,15,0.0,72,Finished,1,0,0,0,0,15,1:14.307
+2025,15,Dutch Grand Prix,2025-08-31,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,11,16,16,0.0,72,Finished,1,0,0,0,0,6,1:13.480
+2025,15,Dutch Grand Prix,2025-08-31,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,14,17,17,0.0,72,Finished,1,0,0,0,0,19,1:15.248
+2025,15,Dutch Grand Prix,2025-08-31,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,2,18,18,0.0,64,Retired,1,0,0,0,0,2,1:12.379
+2025,15,Dutch Grand Prix,2025-08-31,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,6,19,R,0.0,52,Retired,0,1,0,0,0,17,1:14.557
+2025,15,Dutch Grand Prix,2025-08-31,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,7,20,R,0.0,22,Retired,0,1,0,0,0,20,1:15.684
+2025,16,Italian Grand Prix,2025-09-07,monza,Autodromo Nazionale di Monza,Monza,Italy,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,1,1,1,25.0,53,Finished,1,0,1,1,1,2,1:21.003
+2025,16,Italian Grand Prix,2025-09-07,monza,Autodromo Nazionale di Monza,Monza,Italy,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,2,2,2,18.0,53,Finished,1,0,0,1,1,1,1:20.901
+2025,16,Italian Grand Prix,2025-09-07,monza,Autodromo Nazionale di Monza,Monza,Italy,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,3,3,3,15.0,53,Finished,1,0,0,1,1,3,1:21.245
+2025,16,Italian Grand Prix,2025-09-07,monza,Autodromo Nazionale di Monza,Monza,Italy,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,4,4,4,12.0,53,Finished,1,0,0,0,1,4,1:21.294
+2025,16,Italian Grand Prix,2025-09-07,monza,Autodromo Nazionale di Monza,Monza,Italy,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,5,5,5,10.0,53,Finished,1,0,0,0,1,8,1:21.800
+2025,16,Italian Grand Prix,2025-09-07,monza,Autodromo Nazionale di Monza,Monza,Italy,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,10,6,6,8.0,53,Finished,1,0,0,0,1,6,1:21.546
+2025,16,Italian Grand Prix,2025-09-07,monza,Autodromo Nazionale di Monza,Monza,Italy,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,14,7,7,6.0,53,Finished,1,0,0,0,1,5,1:21.368
+2025,16,Italian Grand Prix,2025-09-07,monza,Autodromo Nazionale di Monza,Monza,Italy,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,7,8,8,4.0,53,Finished,1,0,0,0,1,12,1:22.139
+2025,16,Italian Grand Prix,2025-09-07,monza,Autodromo Nazionale di Monza,Monza,Italy,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,6,9,9,2.0,53,Finished,1,0,0,0,1,10,1:21.968
+2025,16,Italian Grand Prix,2025-09-07,monza,Autodromo Nazionale di Monza,Monza,Italy,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,19,10,10,1.0,53,Finished,1,0,0,0,1,11,1:22.133
+2025,16,Italian Grand Prix,2025-09-07,monza,Autodromo Nazionale di Monza,Monza,Italy,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,13,11,11,0.0,53,Finished,1,0,0,0,0,7,1:21.740
+2025,16,Italian Grand Prix,2025-09-07,monza,Autodromo Nazionale di Monza,Monza,Italy,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,11,12,12,0.0,53,Finished,1,0,0,0,0,9,1:21.820
+2025,16,Italian Grand Prix,2025-09-07,monza,Autodromo Nazionale di Monza,Monza,Italy,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,9,13,13,0.0,53,Finished,1,0,0,0,0,16,1:22.712
+2025,16,Italian Grand Prix,2025-09-07,monza,Autodromo Nazionale di Monza,Monza,Italy,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,18,14,14,0.0,53,Finished,1,0,0,0,0,17,1:22.777
+2025,16,Italian Grand Prix,2025-09-07,monza,Autodromo Nazionale di Monza,Monza,Italy,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,15,15,15,0.0,52,Lapped,1,0,0,0,0,18,1:22.892
+2025,16,Italian Grand Prix,2025-09-07,monza,Autodromo Nazionale di Monza,Monza,Italy,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,20,16,16,0.0,52,Lapped,1,0,0,0,0,14,1:22.185
+2025,16,Italian Grand Prix,2025-09-07,monza,Autodromo Nazionale di Monza,Monza,Italy,colapinto,COL,43,Franco Colapinto,Argentine,alpine,alpine,Alpine,17,17,17,0.0,52,Lapped,1,0,0,0,0,15,1:22.239
+2025,16,Italian Grand Prix,2025-09-07,monza,Autodromo Nazionale di Monza,Monza,Italy,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,16,18,18,0.0,52,Lapped,1,0,0,0,0,13,1:22.164
+2025,16,Italian Grand Prix,2025-09-07,monza,Autodromo Nazionale di Monza,Monza,Italy,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,8,19,R,0.0,24,Retired,0,1,0,0,0,19,1:23.757
+2025,16,Italian Grand Prix,2025-09-07,monza,Autodromo Nazionale di Monza,Monza,Italy,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,12,20,W,0.0,0,Did not start,0,1,0,0,0,99,
+2025,17,Azerbaijan Grand Prix,2025-09-21,baku,Baku City Circuit,Baku,Azerbaijan,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,1,1,1,25.0,51,Finished,1,0,1,1,1,1,1:43.388
+2025,17,Azerbaijan Grand Prix,2025-09-21,baku,Baku City Circuit,Baku,Azerbaijan,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,5,2,2,18.0,51,Finished,1,0,0,1,1,2,1:43.754
+2025,17,Azerbaijan Grand Prix,2025-09-21,baku,Baku City Circuit,Baku,Azerbaijan,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,2,3,3,15.0,51,Finished,1,0,0,1,1,4,1:43.972
+2025,17,Azerbaijan Grand Prix,2025-09-21,baku,Baku City Circuit,Baku,Azerbaijan,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,4,4,4,12.0,51,Finished,1,0,0,0,1,6,1:44.091
+2025,17,Azerbaijan Grand Prix,2025-09-21,baku,Baku City Circuit,Baku,Azerbaijan,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,3,5,5,10.0,51,Finished,1,0,0,0,1,13,1:44.531
+2025,17,Azerbaijan Grand Prix,2025-09-21,baku,Baku City Circuit,Baku,Azerbaijan,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,6,6,6,8.0,51,Finished,1,0,0,0,1,12,1:44.434
+2025,17,Azerbaijan Grand Prix,2025-09-21,baku,Baku City Circuit,Baku,Azerbaijan,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,7,7,7,6.0,51,Finished,1,0,0,0,1,8,1:44.155
+2025,17,Azerbaijan Grand Prix,2025-09-21,baku,Baku City Circuit,Baku,Azerbaijan,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,12,8,8,4.0,51,Finished,1,0,0,0,1,5,1:43.977
+2025,17,Azerbaijan Grand Prix,2025-09-21,baku,Baku City Circuit,Baku,Azerbaijan,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,10,9,9,2.0,51,Finished,1,0,0,0,1,9,1:44.274
+2025,17,Azerbaijan Grand Prix,2025-09-21,baku,Baku City Circuit,Baku,Azerbaijan,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,8,10,10,1.0,51,Finished,1,0,0,0,1,3,1:43.884
+2025,17,Azerbaijan Grand Prix,2025-09-21,baku,Baku City Circuit,Baku,Azerbaijan,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,13,11,11,0.0,51,Finished,1,0,0,0,0,14,1:44.930
+2025,17,Azerbaijan Grand Prix,2025-09-21,baku,Baku City Circuit,Baku,Azerbaijan,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,15,12,12,0.0,51,Finished,1,0,0,0,0,10,1:44.288
+2025,17,Azerbaijan Grand Prix,2025-09-21,baku,Baku City Circuit,Baku,Azerbaijan,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,19,13,13,0.0,51,Finished,1,0,0,0,0,7,1:44.152
+2025,17,Azerbaijan Grand Prix,2025-09-21,baku,Baku City Circuit,Baku,Azerbaijan,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,20,14,14,0.0,51,Finished,1,0,0,0,0,17,1:45.388
+2025,17,Azerbaijan Grand Prix,2025-09-21,baku,Baku City Circuit,Baku,Azerbaijan,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,11,15,15,0.0,51,Finished,1,0,0,0,0,15,1:45.002
+2025,17,Azerbaijan Grand Prix,2025-09-21,baku,Baku City Circuit,Baku,Azerbaijan,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,17,16,16,0.0,51,Finished,1,0,0,0,0,11,1:44.370
+2025,17,Azerbaijan Grand Prix,2025-09-21,baku,Baku City Circuit,Baku,Azerbaijan,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,14,17,17,0.0,51,Finished,1,0,0,0,0,16,1:45.083
+2025,17,Azerbaijan Grand Prix,2025-09-21,baku,Baku City Circuit,Baku,Azerbaijan,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,18,18,18,0.0,50,Lapped,1,0,0,0,0,18,1:45.492
+2025,17,Azerbaijan Grand Prix,2025-09-21,baku,Baku City Circuit,Baku,Azerbaijan,colapinto,COL,43,Franco Colapinto,Argentine,alpine,alpine,Alpine,16,19,19,0.0,50,Lapped,1,0,0,0,0,19,1:46.055
+2025,17,Azerbaijan Grand Prix,2025-09-21,baku,Baku City Circuit,Baku,Azerbaijan,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,9,20,R,0.0,0,Retired,0,1,0,0,0,99,
+2025,18,Singapore Grand Prix,2025-10-05,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,1,1,1,25.0,62,Finished,1,0,1,1,1,11,1:35.676
+2025,18,Singapore Grand Prix,2025-10-05,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,2,2,2,18.0,62,Finished,1,0,0,1,1,10,1:35.649
+2025,18,Singapore Grand Prix,2025-10-05,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,5,3,3,15.0,62,Finished,1,0,0,1,1,7,1:35.555
+2025,18,Singapore Grand Prix,2025-10-05,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,3,4,4,12.0,62,Finished,1,0,0,0,1,6,1:35.408
+2025,18,Singapore Grand Prix,2025-10-05,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,4,5,5,10.0,62,Finished,1,0,0,0,1,4,1:35.303
+2025,18,Singapore Grand Prix,2025-10-05,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,7,6,6,8.0,62,Finished,1,0,0,0,1,14,1:35.983
+2025,18,Singapore Grand Prix,2025-10-05,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,10,7,7,6.0,62,Finished,1,0,0,0,1,13,1:35.862
+2025,18,Singapore Grand Prix,2025-10-05,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,6,8,8,4.0,62,Finished,1,0,0,0,1,1,1:33.808
+2025,18,Singapore Grand Prix,2025-10-05,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,9,9,9,2.0,62,Finished,1,0,0,0,1,15,1:36.201
+2025,18,Singapore Grand Prix,2025-10-05,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,18,10,10,1.0,61,Lapped,1,0,0,0,1,3,1:34.963
+2025,18,Singapore Grand Prix,2025-10-05,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,8,11,11,0.0,61,Lapped,1,0,0,0,0,18,1:36.938
+2025,18,Singapore Grand Prix,2025-10-05,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,13,12,12,0.0,61,Lapped,1,0,0,0,0,17,1:36.831
+2025,18,Singapore Grand Prix,2025-10-05,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,15,13,13,0.0,61,Lapped,1,0,0,0,0,12,1:35.851
+2025,18,Singapore Grand Prix,2025-10-05,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,20,14,14,0.0,61,Lapped,1,0,0,0,0,9,1:35.648
+2025,18,Singapore Grand Prix,2025-10-05,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,12,15,15,0.0,61,Lapped,1,0,0,0,0,8,1:35.641
+2025,18,Singapore Grand Prix,2025-10-05,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,colapinto,COL,43,Franco Colapinto,Argentine,alpine,alpine,Alpine,16,16,16,0.0,61,Lapped,1,0,0,0,0,20,1:37.182
+2025,18,Singapore Grand Prix,2025-10-05,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,14,17,17,0.0,61,Lapped,1,0,0,0,0,19,1:37.126
+2025,18,Singapore Grand Prix,2025-10-05,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,17,18,18,0.0,61,Lapped,1,0,0,0,0,16,1:36.646
+2025,18,Singapore Grand Prix,2025-10-05,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,19,19,19,0.0,61,Lapped,1,0,0,0,0,2,1:34.573
+2025,18,Singapore Grand Prix,2025-10-05,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,11,20,20,0.0,61,Lapped,1,0,0,0,0,5,1:35.404
+2025,19,United States Grand Prix,2025-10-19,americas,Circuit of the Americas,Austin,USA,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,1,1,1,25.0,56,Finished,1,0,1,1,1,3,1:37.991
+2025,19,United States Grand Prix,2025-10-19,americas,Circuit of the Americas,Austin,USA,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,2,2,2,18.0,56,Finished,1,0,0,1,1,2,1:37.620
+2025,19,United States Grand Prix,2025-10-19,americas,Circuit of the Americas,Austin,USA,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,3,3,3,15.0,56,Finished,1,0,0,1,1,5,1:38.231
+2025,19,United States Grand Prix,2025-10-19,americas,Circuit of the Americas,Austin,USA,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,5,4,4,12.0,56,Finished,1,0,0,0,1,8,1:38.361
+2025,19,United States Grand Prix,2025-10-19,americas,Circuit of the Americas,Austin,USA,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,6,5,5,10.0,56,Finished,1,0,0,0,1,10,1:38.564
+2025,19,United States Grand Prix,2025-10-19,americas,Circuit of the Americas,Austin,USA,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,4,6,6,8.0,56,Finished,1,0,0,0,1,4,1:38.224
+2025,19,United States Grand Prix,2025-10-19,americas,Circuit of the Americas,Austin,USA,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,13,7,7,6.0,56,Finished,1,0,0,0,1,13,1:38.803
+2025,19,United States Grand Prix,2025-10-19,americas,Circuit of the Americas,Austin,USA,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,11,8,8,4.0,56,Finished,1,0,0,0,1,9,1:38.372
+2025,19,United States Grand Prix,2025-10-19,americas,Circuit of the Americas,Austin,USA,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,8,9,9,2.0,56,Finished,1,0,0,0,1,16,1:39.119
+2025,19,United States Grand Prix,2025-10-19,americas,Circuit of the Americas,Austin,USA,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,10,10,10,1.0,56,Finished,1,0,0,0,1,12,1:38.789
+2025,19,United States Grand Prix,2025-10-19,americas,Circuit of the Americas,Austin,USA,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,12,11,11,0.0,56,Finished,1,0,0,0,0,14,1:38.983
+2025,19,United States Grand Prix,2025-10-19,americas,Circuit of the Americas,Austin,USA,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,19,12,12,0.0,56,Finished,1,0,0,0,0,15,1:39.071
+2025,19,United States Grand Prix,2025-10-19,americas,Circuit of the Americas,Austin,USA,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,7,13,13,0.0,56,Finished,1,0,0,0,0,1,1:37.577
+2025,19,United States Grand Prix,2025-10-19,americas,Circuit of the Americas,Austin,USA,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,18,14,14,0.0,56,Finished,1,0,0,0,0,7,1:38.328
+2025,19,United States Grand Prix,2025-10-19,americas,Circuit of the Americas,Austin,USA,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,17,15,15,0.0,56,Finished,1,0,0,0,0,18,1:39.263
+2025,19,United States Grand Prix,2025-10-19,americas,Circuit of the Americas,Austin,USA,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,20,16,16,0.0,56,Finished,1,0,0,0,0,11,1:38.724
+2025,19,United States Grand Prix,2025-10-19,americas,Circuit of the Americas,Austin,USA,colapinto,COL,43,Franco Colapinto,Argentine,alpine,alpine,Alpine,15,17,17,0.0,55,Lapped,1,0,0,0,0,17,1:39.173
+2025,19,United States Grand Prix,2025-10-19,americas,Circuit of the Americas,Austin,USA,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,16,18,18,0.0,55,Lapped,1,0,0,0,0,6,1:38.275
+2025,19,United States Grand Prix,2025-10-19,americas,Circuit of the Americas,Austin,USA,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,14,19,19,0.0,55,Lapped,1,0,0,0,0,19,1:39.270
+2025,19,United States Grand Prix,2025-10-19,americas,Circuit of the Americas,Austin,USA,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,9,20,R,0.0,5,Retired,0,1,0,0,0,20,1:40.327
+2025,20,Mexico City Grand Prix,2025-10-26,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,1,1,1,25.0,71,Finished,1,0,1,1,1,8,1:20.764
+2025,20,Mexico City Grand Prix,2025-10-26,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,2,2,2,18.0,71,Finished,1,0,0,1,1,14,1:21.588
+2025,20,Mexico City Grand Prix,2025-10-26,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,5,3,3,15.0,71,Finished,1,0,0,1,1,10,1:21.108
+2025,20,Mexico City Grand Prix,2025-10-26,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,9,4,4,12.0,71,Finished,1,0,0,0,1,7,1:20.705
+2025,20,Mexico City Grand Prix,2025-10-26,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,7,5,5,10.0,71,Finished,1,0,0,0,1,3,1:20.422
+2025,20,Mexico City Grand Prix,2025-10-26,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,6,6,6,8.0,71,Finished,1,0,0,0,1,9,1:20.826
+2025,20,Mexico City Grand Prix,2025-10-26,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,4,7,7,6.0,71,Finished,1,0,0,0,1,1,1:20.052
+2025,20,Mexico City Grand Prix,2025-10-26,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,3,8,8,4.0,71,Finished,1,0,0,0,1,6,1:20.601
+2025,20,Mexico City Grand Prix,2025-10-26,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,11,9,9,2.0,71,Finished,1,0,0,0,1,17,1:21.869
+2025,20,Mexico City Grand Prix,2025-10-26,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,16,10,10,1.0,71,Finished,1,0,0,0,1,11,1:21.121
+2025,20,Mexico City Grand Prix,2025-10-26,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,10,11,11,0.0,71,Finished,1,0,0,0,0,13,1:21.486
+2025,20,Mexico City Grand Prix,2025-10-26,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,17,12,12,0.0,70,Lapped,1,0,0,0,0,4,1:20.480
+2025,20,Mexico City Grand Prix,2025-10-26,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,8,13,13,0.0,70,Lapped,1,0,0,0,0,16,1:21.714
+2025,20,Mexico City Grand Prix,2025-10-26,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,19,14,14,0.0,70,Lapped,1,0,0,0,0,5,1:20.593
+2025,20,Mexico City Grand Prix,2025-10-26,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,18,15,15,0.0,70,Lapped,1,0,0,0,0,18,1:22.271
+2025,20,Mexico City Grand Prix,2025-10-26,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,colapinto,COL,43,Franco Colapinto,Argentine,alpine,alpine,Alpine,20,16,16,0.0,70,Lapped,1,0,0,0,0,12,1:21.342
+2025,20,Mexico City Grand Prix,2025-10-26,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,12,17,17,0.0,67,Retired,1,0,0,0,0,2,1:20.098
+2025,20,Mexico City Grand Prix,2025-10-26,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,14,18,R,0.0,34,Retired,0,1,0,0,0,15,1:21.708
+2025,20,Mexico City Grand Prix,2025-10-26,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,13,19,R,0.0,25,Retired,0,1,0,0,0,19,1:23.091
+2025,20,Mexico City Grand Prix,2025-10-26,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,15,20,R,0.0,5,Retired,0,1,0,0,0,20,1:25.124
+2025,21,São Paulo Grand Prix,2025-11-09,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,1,1,1,25.0,71,Finished,1,0,1,1,1,6,1:13.040
+2025,21,São Paulo Grand Prix,2025-11-09,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,2,2,2,18.0,71,Finished,1,0,0,1,1,9,1:13.123
+2025,21,São Paulo Grand Prix,2025-11-09,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,19,3,3,15.0,71,Finished,1,0,0,1,1,2,1:12.447
+2025,21,São Paulo Grand Prix,2025-11-09,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,6,4,4,12.0,71,Finished,1,0,0,0,1,8,1:13.097
+2025,21,São Paulo Grand Prix,2025-11-09,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,4,5,5,10.0,71,Finished,1,0,0,0,1,3,1:12.742
+2025,21,São Paulo Grand Prix,2025-11-09,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,8,6,6,8.0,71,Finished,1,0,0,0,1,13,1:13.483
+2025,21,São Paulo Grand Prix,2025-11-09,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,7,7,7,6.0,71,Finished,1,0,0,0,1,18,1:14.029
+2025,21,São Paulo Grand Prix,2025-11-09,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,5,8,8,4.0,71,Finished,1,0,0,0,1,15,1:13.694
+2025,21,São Paulo Grand Prix,2025-11-09,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,10,9,9,2.0,71,Finished,1,0,0,0,1,11,1:13.474
+2025,21,São Paulo Grand Prix,2025-11-09,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,9,10,10,1.0,71,Finished,1,0,0,0,1,16,1:13.736
+2025,21,São Paulo Grand Prix,2025-11-09,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,12,11,11,0.0,71,Finished,1,0,0,0,0,1,1:12.400
+2025,21,São Paulo Grand Prix,2025-11-09,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,20,12,12,0.0,71,Finished,1,0,0,0,0,12,1:13.481
+2025,21,São Paulo Grand Prix,2025-11-09,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,15,13,13,0.0,71,Finished,1,0,0,0,0,14,1:13.683
+2025,21,São Paulo Grand Prix,2025-11-09,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,11,14,14,0.0,71,Finished,1,0,0,0,0,10,1:13.312
+2025,21,São Paulo Grand Prix,2025-11-09,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,colapinto,COL,43,Franco Colapinto,Argentine,alpine,alpine,Alpine,16,15,15,0.0,71,Finished,1,0,0,0,0,5,1:12.816
+2025,21,São Paulo Grand Prix,2025-11-09,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,14,16,16,0.0,71,Finished,1,0,0,0,0,7,1:13.094
+2025,21,São Paulo Grand Prix,2025-11-09,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,17,17,17,0.0,71,Finished,1,0,0,0,0,4,1:12.774
+2025,21,São Paulo Grand Prix,2025-11-09,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,13,18,R,0.0,37,Retired,0,1,0,0,0,17,1:13.844
+2025,21,São Paulo Grand Prix,2025-11-09,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,3,19,R,0.0,5,Retired,0,1,0,0,0,19,1:43.560
+2025,21,São Paulo Grand Prix,2025-11-09,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,18,20,R,0.0,0,Retired,0,1,0,0,0,99,
+2025,22,Las Vegas Grand Prix,2025-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,2,1,1,25.0,50,Finished,1,0,1,1,1,1,1:33.365
+2025,22,Las Vegas Grand Prix,2025-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,4,2,2,18.0,50,Finished,1,0,0,1,1,9,1:34.592
+2025,22,Las Vegas Grand Prix,2025-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,17,3,3,15.0,50,Finished,1,0,0,1,1,2,1:33.998
+2025,22,Las Vegas Grand Prix,2025-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,9,4,4,12.0,50,Finished,1,0,0,0,1,3,1:34.304
+2025,22,Las Vegas Grand Prix,2025-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,3,5,5,10.0,50,Finished,1,0,0,0,1,4,1:34.496
+2025,22,Las Vegas Grand Prix,2025-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,8,6,6,8.0,50,Finished,1,0,0,0,1,10,1:34.620
+2025,22,Las Vegas Grand Prix,2025-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,11,7,7,6.0,50,Finished,1,0,0,0,1,8,1:34.592
+2025,22,Las Vegas Grand Prix,2025-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,19,8,8,4.0,50,Finished,1,0,0,0,1,6,1:34.553
+2025,22,Las Vegas Grand Prix,2025-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,13,9,9,2.0,50,Finished,1,0,0,0,1,7,1:34.557
+2025,22,Las Vegas Grand Prix,2025-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,14,10,10,1.0,50,Finished,1,0,0,0,1,5,1:34.519
+2025,22,Las Vegas Grand Prix,2025-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,7,11,11,0.0,50,Finished,1,0,0,0,0,14,1:35.629
+2025,22,Las Vegas Grand Prix,2025-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,20,12,12,0.0,50,Finished,1,0,0,0,0,12,1:34.967
+2025,22,Las Vegas Grand Prix,2025-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,10,13,13,0.0,50,Finished,1,0,0,0,0,15,1:35.674
+2025,22,Las Vegas Grand Prix,2025-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,6,14,14,0.0,49,Lapped,1,0,0,0,0,11,1:34.837
+2025,22,Las Vegas Grand Prix,2025-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,colapinto,COL,43,Franco Colapinto,Argentine,alpine,alpine,Alpine,15,15,15,0.0,49,Lapped,1,0,0,0,0,16,1:35.780
+2025,22,Las Vegas Grand Prix,2025-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,16,16,R,0.0,35,Retired,0,1,0,0,0,13,1:35.184
+2025,22,Las Vegas Grand Prix,2025-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,18,17,R,0.0,2,Retired,0,1,0,0,0,99,
+2025,22,Las Vegas Grand Prix,2025-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,12,18,R,0.0,0,Retired,0,1,0,0,0,99,
+2025,22,Las Vegas Grand Prix,2025-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,1,19,D,0.0,50,Disqualified,0,1,0,0,0,99,
+2025,22,Las Vegas Grand Prix,2025-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,5,20,D,0.0,50,Disqualified,0,1,0,0,0,99,
+2025,23,Qatar Grand Prix,2025-11-30,losail,Lusail International Circuit,Lusail,Qatar,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,3,1,1,25.0,57,Finished,1,0,1,1,1,5,1:23.498
+2025,23,Qatar Grand Prix,2025-11-30,losail,Lusail International Circuit,Lusail,Qatar,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,1,2,2,18.0,57,Finished,1,0,0,1,1,1,1:22.996
+2025,23,Qatar Grand Prix,2025-11-30,losail,Lusail International Circuit,Lusail,Qatar,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,7,3,3,15.0,57,Finished,1,0,0,1,1,6,1:23.859
+2025,23,Qatar Grand Prix,2025-11-30,losail,Lusail International Circuit,Lusail,Qatar,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,2,4,4,12.0,57,Finished,1,0,0,0,1,2,1:23.197
+2025,23,Qatar Grand Prix,2025-11-30,losail,Lusail International Circuit,Lusail,Qatar,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,5,5,5,10.0,57,Finished,1,0,0,0,1,8,1:23.955
+2025,23,Qatar Grand Prix,2025-11-30,losail,Lusail International Circuit,Lusail,Qatar,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,4,6,6,8.0,57,Finished,1,0,0,0,1,3,1:23.198
+2025,23,Qatar Grand Prix,2025-11-30,losail,Lusail International Circuit,Lusail,Qatar,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,8,7,7,6.0,57,Finished,1,0,0,0,1,7,1:23.940
+2025,23,Qatar Grand Prix,2025-11-30,losail,Lusail International Circuit,Lusail,Qatar,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,10,8,8,4.0,57,Finished,1,0,0,0,1,13,1:24.432
+2025,23,Qatar Grand Prix,2025-11-30,losail,Lusail International Circuit,Lusail,Qatar,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,12,9,9,2.0,57,Finished,1,0,0,0,1,9,1:23.971
+2025,23,Qatar Grand Prix,2025-11-30,losail,Lusail International Circuit,Lusail,Qatar,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,15,10,10,1.0,57,Finished,1,0,0,0,1,10,1:24.139
+2025,23,Qatar Grand Prix,2025-11-30,losail,Lusail International Circuit,Lusail,Qatar,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,14,11,11,0.0,57,Finished,1,0,0,0,0,11,1:24.261
+2025,23,Qatar Grand Prix,2025-11-30,losail,Lusail International Circuit,Lusail,Qatar,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,17,12,12,0.0,57,Finished,1,0,0,0,0,14,1:24.848
+2025,23,Qatar Grand Prix,2025-11-30,losail,Lusail International Circuit,Lusail,Qatar,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,19,13,13,0.0,57,Finished,1,0,0,0,0,17,1:25.233
+2025,23,Qatar Grand Prix,2025-11-30,losail,Lusail International Circuit,Lusail,Qatar,colapinto,COL,43,Franco Colapinto,Argentine,alpine,alpine,Alpine,20,14,14,0.0,56,Lapped,1,0,0,0,0,19,1:25.644
+2025,23,Qatar Grand Prix,2025-11-30,losail,Lusail International Circuit,Lusail,Qatar,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,16,15,15,0.0,56,Lapped,1,0,0,0,0,16,1:25.056
+2025,23,Qatar Grand Prix,2025-11-30,losail,Lusail International Circuit,Lusail,Qatar,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,9,16,16,0.0,56,Lapped,1,0,0,0,0,18,1:25.376
+2025,23,Qatar Grand Prix,2025-11-30,losail,Lusail International Circuit,Lusail,Qatar,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,18,17,17,0.0,55,Retired,1,0,0,0,0,4,1:23.484
+2025,23,Qatar Grand Prix,2025-11-30,losail,Lusail International Circuit,Lusail,Qatar,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,6,18,18,0.0,55,Retired,1,0,0,0,0,12,1:24.317
+2025,23,Qatar Grand Prix,2025-11-30,losail,Lusail International Circuit,Lusail,Qatar,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,13,19,R,0.0,41,Retired,0,1,0,0,0,15,1:24.930
+2025,23,Qatar Grand Prix,2025-11-30,losail,Lusail International Circuit,Lusail,Qatar,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,11,20,R,0.0,6,Retired,0,1,0,0,0,20,1:28.139
+2025,24,Abu Dhabi Grand Prix,2025-12-07,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,1,1,1,25.0,58,Finished,1,0,1,1,1,5,1:27.625
+2025,24,Abu Dhabi Grand Prix,2025-12-07,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,3,2,2,18.0,58,Finished,1,0,0,1,1,2,1:26.765
+2025,24,Abu Dhabi Grand Prix,2025-12-07,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,2,3,3,15.0,58,Finished,1,0,0,1,1,3,1:26.818
+2025,24,Abu Dhabi Grand Prix,2025-12-07,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,5,4,4,12.0,58,Finished,1,0,0,0,1,1,1:26.725
+2025,24,Abu Dhabi Grand Prix,2025-12-07,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,4,5,5,10.0,58,Finished,1,0,0,0,1,14,1:28.599
+2025,24,Abu Dhabi Grand Prix,2025-12-07,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,6,6,6,8.0,58,Finished,1,0,0,0,1,11,1:28.279
+2025,24,Abu Dhabi Grand Prix,2025-12-07,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,ocon,OCO,31,Esteban Ocon,French,haas,haas,Haas,8,7,7,6.0,58,Finished,1,0,0,0,1,15,1:28.655
+2025,24,Abu Dhabi Grand Prix,2025-12-07,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,hamilton,HAM,44,Lewis Hamilton,British,ferrari,ferrari,Ferrari,16,8,8,4.0,58,Finished,1,0,0,0,1,10,1:28.094
+2025,24,Abu Dhabi Grand Prix,2025-12-07,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,hulkenberg,HUL,27,Nico Hülkenberg,German,sauber,audi,Kick Sauber,18,9,9,2.0,58,Finished,1,0,0,0,1,4,1:27.050
+2025,24,Abu Dhabi Grand Prix,2025-12-07,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,15,10,10,1.0,58,Finished,1,0,0,0,1,6,1:27.626
+2025,24,Abu Dhabi Grand Prix,2025-12-07,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,bortoleto,BOR,5,Gabriel Bortoleto,Brazilian,sauber,audi,Kick Sauber,7,11,11,0.0,58,Finished,1,0,0,0,0,19,1:29.114
+2025,24,Abu Dhabi Grand Prix,2025-12-07,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,bearman,BEA,87,Oliver Bearman,British,haas,haas,Haas,11,12,12,0.0,58,Finished,1,0,0,0,0,17,1:28.976
+2025,24,Abu Dhabi Grand Prix,2025-12-07,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,sainz,SAI,55,Carlos Sainz,Spanish,williams,williams,Williams,12,13,13,0.0,58,Finished,1,0,0,0,0,18,1:29.052
+2025,24,Abu Dhabi Grand Prix,2025-12-07,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,tsunoda,TSU,22,Yuki Tsunoda,Japanese,red_bull,red_bull,Red Bull Racing,10,14,14,0.0,58,Finished,1,0,0,0,0,13,1:28.557
+2025,24,Abu Dhabi Grand Prix,2025-12-07,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,antonelli,ANT,12,Andrea Kimi Antonelli,Italian,mercedes,mercedes,Mercedes,14,15,15,0.0,58,Finished,1,0,0,0,0,9,1:28.029
+2025,24,Abu Dhabi Grand Prix,2025-12-07,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,17,16,16,0.0,58,Finished,1,0,0,0,0,12,1:28.367
+2025,24,Abu Dhabi Grand Prix,2025-12-07,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,hadjar,HAD,6,Isack Hadjar,French,rb,rb,Racing Bulls,9,17,17,0.0,57,Lapped,1,0,0,0,0,20,1:29.375
+2025,24,Abu Dhabi Grand Prix,2025-12-07,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,13,18,18,0.0,57,Lapped,1,0,0,0,0,16,1:28.886
+2025,24,Abu Dhabi Grand Prix,2025-12-07,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,19,19,19,0.0,57,Lapped,1,0,0,0,0,8,1:27.767
+2025,24,Abu Dhabi Grand Prix,2025-12-07,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,colapinto,COL,43,Franco Colapinto,Argentine,alpine,alpine,Alpine,20,20,20,0.0,57,Lapped,1,0,0,0,0,7,1:27.710

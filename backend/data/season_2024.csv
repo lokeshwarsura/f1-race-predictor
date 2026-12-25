@@ -1,0 +1,480 @@
+season,round,race_name,date,circuit_id,circuit_name,locality,country,driver_id,driver_code,driver_number,driver_name,nationality,constructor_id,team_lineage,team_name,grid,position,position_text,points,laps,status,is_finished,is_dnf,is_winner,is_podium,is_points,fastest_lap_rank,fastest_lap_time
+2024,1,Bahrain Grand Prix,2024-03-02,bahrain,Bahrain International Circuit,Sakhir,Bahrain,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,1,1,1,26.0,57,Finished,1,0,1,1,1,1,1:32.608
+2024,1,Bahrain Grand Prix,2024-03-02,bahrain,Bahrain International Circuit,Sakhir,Bahrain,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,5,2,2,18.0,57,Finished,1,0,0,1,1,4,1:34.364
+2024,1,Bahrain Grand Prix,2024-03-02,bahrain,Bahrain International Circuit,Sakhir,Bahrain,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,4,3,3,15.0,57,Finished,1,0,0,1,1,6,1:34.507
+2024,1,Bahrain Grand Prix,2024-03-02,bahrain,Bahrain International Circuit,Sakhir,Bahrain,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,2,4,4,12.0,57,Finished,1,0,0,0,1,2,1:34.090
+2024,1,Bahrain Grand Prix,2024-03-02,bahrain,Bahrain International Circuit,Sakhir,Bahrain,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,3,5,5,10.0,57,Finished,1,0,0,0,1,12,1:35.065
+2024,1,Bahrain Grand Prix,2024-03-02,bahrain,Bahrain International Circuit,Sakhir,Bahrain,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,7,6,6,8.0,57,Finished,1,0,0,0,1,5,1:34.476
+2024,1,Bahrain Grand Prix,2024-03-02,bahrain,Bahrain International Circuit,Sakhir,Bahrain,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,9,7,7,6.0,57,Finished,1,0,0,0,1,7,1:34.722
+2024,1,Bahrain Grand Prix,2024-03-02,bahrain,Bahrain International Circuit,Sakhir,Bahrain,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,8,8,8,4.0,57,Finished,1,0,0,0,1,11,1:34.983
+2024,1,Bahrain Grand Prix,2024-03-02,bahrain,Bahrain International Circuit,Sakhir,Bahrain,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,6,9,9,2.0,57,Finished,1,0,0,0,1,3,1:34.199
+2024,1,Bahrain Grand Prix,2024-03-02,bahrain,Bahrain International Circuit,Sakhir,Bahrain,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,12,10,10,1.0,57,Finished,1,0,0,0,1,16,1:35.632
+2024,1,Bahrain Grand Prix,2024-03-02,bahrain,Bahrain International Circuit,Sakhir,Bahrain,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,17,11,11,0.0,56,Lapped,1,0,0,0,0,14,1:35.458
+2024,1,Bahrain Grand Prix,2024-03-02,bahrain,Bahrain International Circuit,Sakhir,Bahrain,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,15,12,12,0.0,56,Lapped,1,0,0,0,0,15,1:35.570
+2024,1,Bahrain Grand Prix,2024-03-02,bahrain,Bahrain International Circuit,Sakhir,Bahrain,ricciardo,RIC,3,Daniel Ricciardo,Australian,rb,rb,Racing Bulls,14,13,13,0.0,56,Lapped,1,0,0,0,0,13,1:35.163
+2024,1,Bahrain Grand Prix,2024-03-02,bahrain,Bahrain International Circuit,Sakhir,Bahrain,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,11,14,14,0.0,56,Lapped,1,0,0,0,0,18,1:35.833
+2024,1,Bahrain Grand Prix,2024-03-02,bahrain,Bahrain International Circuit,Sakhir,Bahrain,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,13,15,15,0.0,56,Lapped,1,0,0,0,0,17,1:35.723
+2024,1,Bahrain Grand Prix,2024-03-02,bahrain,Bahrain International Circuit,Sakhir,Bahrain,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,10,16,16,0.0,56,Lapped,1,0,0,0,0,10,1:34.834
+2024,1,Bahrain Grand Prix,2024-03-02,bahrain,Bahrain International Circuit,Sakhir,Bahrain,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,19,17,17,0.0,56,Lapped,1,0,0,0,0,20,1:36.226
+2024,1,Bahrain Grand Prix,2024-03-02,bahrain,Bahrain International Circuit,Sakhir,Bahrain,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,20,18,18,0.0,56,Lapped,1,0,0,0,0,9,1:34.805
+2024,1,Bahrain Grand Prix,2024-03-02,bahrain,Bahrain International Circuit,Sakhir,Bahrain,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,16,19,19,0.0,56,Lapped,1,0,0,0,0,19,1:36.202
+2024,1,Bahrain Grand Prix,2024-03-02,bahrain,Bahrain International Circuit,Sakhir,Bahrain,sargeant,SAR,2,Logan Sargeant,American,williams,williams,Williams,18,20,20,0.0,55,Lapped,1,0,0,0,0,8,1:34.735
+2024,2,Saudi Arabian Grand Prix,2024-03-09,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,1,1,1,25.0,50,Finished,1,0,1,1,1,3,1:31.773
+2024,2,Saudi Arabian Grand Prix,2024-03-09,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,3,2,2,18.0,50,Finished,1,0,0,1,1,8,1:32.273
+2024,2,Saudi Arabian Grand Prix,2024-03-09,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,2,3,3,16.0,50,Finished,1,0,0,1,1,1,1:31.632
+2024,2,Saudi Arabian Grand Prix,2024-03-09,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,5,4,4,12.0,50,Finished,1,0,0,0,1,10,1:32.310
+2024,2,Saudi Arabian Grand Prix,2024-03-09,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,4,5,5,10.0,50,Finished,1,0,0,0,1,13,1:32.387
+2024,2,Saudi Arabian Grand Prix,2024-03-09,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,7,6,6,8.0,50,Finished,1,0,0,0,1,7,1:32.254
+2024,2,Saudi Arabian Grand Prix,2024-03-09,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,bearman,BEA,38,Oliver Bearman,British,ferrari,ferrari,Ferrari,11,7,7,6.0,50,Finished,1,0,0,0,1,5,1:32.186
+2024,2,Saudi Arabian Grand Prix,2024-03-09,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,6,8,8,4.0,50,Finished,1,0,0,0,1,4,1:31.944
+2024,2,Saudi Arabian Grand Prix,2024-03-09,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,8,9,9,2.0,50,Finished,1,0,0,0,1,2,1:31.746
+2024,2,Saudi Arabian Grand Prix,2024-03-09,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,15,10,10,1.0,50,Finished,1,0,0,0,1,12,1:32.366
+2024,2,Saudi Arabian Grand Prix,2024-03-09,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,12,11,11,0.0,50,Finished,1,0,0,0,0,9,1:32.307
+2024,2,Saudi Arabian Grand Prix,2024-03-09,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,13,12,12,0.0,50,Finished,1,0,0,0,0,11,1:32.338
+2024,2,Saudi Arabian Grand Prix,2024-03-09,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,17,13,13,0.0,49,Lapped,1,0,0,0,0,17,1:33.481
+2024,2,Saudi Arabian Grand Prix,2024-03-09,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,sargeant,SAR,2,Logan Sargeant,American,williams,williams,Williams,19,14,14,0.0,49,Lapped,1,0,0,0,0,15,1:33.026
+2024,2,Saudi Arabian Grand Prix,2024-03-09,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,9,15,15,0.0,49,Lapped,1,0,0,0,0,18,1:33.523
+2024,2,Saudi Arabian Grand Prix,2024-03-09,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,ricciardo,RIC,3,Daniel Ricciardo,Australian,rb,rb,Racing Bulls,14,16,16,0.0,49,Lapped,1,0,0,0,0,16,1:33.323
+2024,2,Saudi Arabian Grand Prix,2024-03-09,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,16,17,17,0.0,49,Lapped,1,0,0,0,0,14,1:32.706
+2024,2,Saudi Arabian Grand Prix,2024-03-09,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,20,18,18,0.0,49,Lapped,1,0,0,0,0,6,1:32.208
+2024,2,Saudi Arabian Grand Prix,2024-03-09,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,10,19,R,0.0,5,Retired,0,1,0,0,0,19,1:35.560
+2024,2,Saudi Arabian Grand Prix,2024-03-09,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,18,20,R,0.0,1,Retired,0,1,0,0,0,99,
+2024,3,Australian Grand Prix,2024-03-24,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,2,1,1,25.0,58,Finished,1,0,1,1,1,3,1:20.031
+2024,3,Australian Grand Prix,2024-03-24,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,4,2,2,19.0,58,Finished,1,0,0,1,1,1,1:19.813
+2024,3,Australian Grand Prix,2024-03-24,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,3,3,3,15.0,58,Finished,1,0,0,1,1,2,1:19.915
+2024,3,Australian Grand Prix,2024-03-24,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,5,4,4,12.0,58,Finished,1,0,0,0,1,4,1:20.199
+2024,3,Australian Grand Prix,2024-03-24,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,6,5,5,10.0,58,Finished,1,0,0,0,1,6,1:20.388
+2024,3,Australian Grand Prix,2024-03-24,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,9,6,6,8.0,58,Finished,1,0,0,0,1,8,1:20.930
+2024,3,Australian Grand Prix,2024-03-24,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,8,7,7,6.0,58,Finished,1,0,0,0,1,11,1:21.134
+2024,3,Australian Grand Prix,2024-03-24,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,10,8,8,4.0,58,Finished,1,0,0,0,1,7,1:20.493
+2024,3,Australian Grand Prix,2024-03-24,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,16,9,9,2.0,58,Finished,1,0,0,0,1,12,1:21.145
+2024,3,Australian Grand Prix,2024-03-24,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,14,10,10,1.0,57,Lapped,1,0,0,0,1,9,1:21.082
+2024,3,Australian Grand Prix,2024-03-24,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,12,11,11,0.0,57,Lapped,1,0,0,0,0,17,1:21.618
+2024,3,Australian Grand Prix,2024-03-24,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,ricciardo,RIC,3,Daniel Ricciardo,Australian,rb,rb,Racing Bulls,18,12,12,0.0,57,Lapped,1,0,0,0,0,13,1:21.239
+2024,3,Australian Grand Prix,2024-03-24,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,17,13,13,0.0,57,Lapped,1,0,0,0,0,10,1:21.090
+2024,3,Australian Grand Prix,2024-03-24,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,13,14,14,0.0,57,Lapped,1,0,0,0,0,16,1:21.422
+2024,3,Australian Grand Prix,2024-03-24,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,19,15,15,0.0,57,Lapped,1,0,0,0,0,14,1:21.327
+2024,3,Australian Grand Prix,2024-03-24,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,15,16,16,0.0,57,Lapped,1,0,0,0,0,15,1:21.354
+2024,3,Australian Grand Prix,2024-03-24,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,7,17,17,0.0,56,Retired,1,0,0,0,0,5,1:20.284
+2024,3,Australian Grand Prix,2024-03-24,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,11,18,R,0.0,15,Retired,0,1,0,0,0,18,1:22.444
+2024,3,Australian Grand Prix,2024-03-24,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,1,19,R,0.0,3,Retired,0,1,0,0,0,19,1:23.115
+2024,4,Japanese Grand Prix,2024-04-07,suzuka,Suzuka Circuit,Suzuka,Japan,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,1,1,1,26.0,53,Finished,1,0,1,1,1,1,1:33.706
+2024,4,Japanese Grand Prix,2024-04-07,suzuka,Suzuka Circuit,Suzuka,Japan,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,2,2,2,18.0,53,Finished,1,0,0,1,1,3,1:33.945
+2024,4,Japanese Grand Prix,2024-04-07,suzuka,Suzuka Circuit,Suzuka,Japan,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,4,3,3,15.0,53,Finished,1,0,0,1,1,2,1:33.841
+2024,4,Japanese Grand Prix,2024-04-07,suzuka,Suzuka Circuit,Suzuka,Japan,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,8,4,4,12.0,53,Finished,1,0,0,0,1,9,1:35.044
+2024,4,Japanese Grand Prix,2024-04-07,suzuka,Suzuka Circuit,Suzuka,Japan,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,3,5,5,10.0,53,Finished,1,0,0,0,1,10,1:35.186
+2024,4,Japanese Grand Prix,2024-04-07,suzuka,Suzuka Circuit,Suzuka,Japan,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,5,6,6,8.0,53,Finished,1,0,0,0,1,6,1:34.726
+2024,4,Japanese Grand Prix,2024-04-07,suzuka,Suzuka Circuit,Suzuka,Japan,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,9,7,7,6.0,53,Finished,1,0,0,0,1,5,1:34.404
+2024,4,Japanese Grand Prix,2024-04-07,suzuka,Suzuka Circuit,Suzuka,Japan,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,6,8,8,4.0,53,Finished,1,0,0,0,1,7,1:34.802
+2024,4,Japanese Grand Prix,2024-04-07,suzuka,Suzuka Circuit,Suzuka,Japan,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,7,9,9,2.0,53,Finished,1,0,0,0,1,4,1:33.952
+2024,4,Japanese Grand Prix,2024-04-07,suzuka,Suzuka Circuit,Suzuka,Japan,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,10,10,10,1.0,52,Lapped,1,0,0,0,1,14,1:36.342
+2024,4,Japanese Grand Prix,2024-04-07,suzuka,Suzuka Circuit,Suzuka,Japan,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,12,11,11,0.0,52,Lapped,1,0,0,0,0,11,1:35.325
+2024,4,Japanese Grand Prix,2024-04-07,suzuka,Suzuka Circuit,Suzuka,Japan,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,16,12,12,0.0,52,Lapped,1,0,0,0,0,12,1:35.798
+2024,4,Japanese Grand Prix,2024-04-07,suzuka,Suzuka Circuit,Suzuka,Japan,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,18,13,13,0.0,52,Lapped,1,0,0,0,0,17,1:36.654
+2024,4,Japanese Grand Prix,2024-04-07,suzuka,Suzuka Circuit,Suzuka,Japan,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,13,14,14,0.0,52,Lapped,1,0,0,0,0,15,1:36.608
+2024,4,Japanese Grand Prix,2024-04-07,suzuka,Suzuka Circuit,Suzuka,Japan,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,15,15,15,0.0,52,Lapped,1,0,0,0,0,13,1:36.232
+2024,4,Japanese Grand Prix,2024-04-07,suzuka,Suzuka Circuit,Suzuka,Japan,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,17,16,16,0.0,52,Lapped,1,0,0,0,0,16,1:36.642
+2024,4,Japanese Grand Prix,2024-04-07,suzuka,Suzuka Circuit,Suzuka,Japan,sargeant,SAR,2,Logan Sargeant,American,williams,williams,Williams,19,17,17,0.0,52,Lapped,1,0,0,0,0,8,1:34.900
+2024,4,Japanese Grand Prix,2024-04-07,suzuka,Suzuka Circuit,Suzuka,Japan,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,20,18,R,0.0,12,Retired,0,1,0,0,0,18,1:37.160
+2024,4,Japanese Grand Prix,2024-04-07,suzuka,Suzuka Circuit,Suzuka,Japan,ricciardo,RIC,3,Daniel Ricciardo,Australian,rb,rb,Racing Bulls,11,19,R,0.0,0,Retired,0,1,0,0,0,99,
+2024,4,Japanese Grand Prix,2024-04-07,suzuka,Suzuka Circuit,Suzuka,Japan,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,14,20,R,0.0,0,Retired,0,1,0,0,0,99,
+2024,5,Chinese Grand Prix,2024-04-21,shanghai,Shanghai International Circuit,Shanghai,China,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,1,1,1,25.0,56,Finished,1,0,1,1,1,2,1:38.406
+2024,5,Chinese Grand Prix,2024-04-21,shanghai,Shanghai International Circuit,Shanghai,China,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,4,2,2,18.0,56,Finished,1,0,0,1,1,4,1:38.751
+2024,5,Chinese Grand Prix,2024-04-21,shanghai,Shanghai International Circuit,Shanghai,China,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,2,3,3,15.0,56,Finished,1,0,0,1,1,7,1:39.388
+2024,5,Chinese Grand Prix,2024-04-21,shanghai,Shanghai International Circuit,Shanghai,China,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,6,4,4,12.0,56,Finished,1,0,0,0,1,6,1:39.384
+2024,5,Chinese Grand Prix,2024-04-21,shanghai,Shanghai International Circuit,Shanghai,China,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,7,5,5,10.0,56,Finished,1,0,0,0,1,10,1:39.764
+2024,5,Chinese Grand Prix,2024-04-21,shanghai,Shanghai International Circuit,Shanghai,China,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,8,6,6,8.0,56,Finished,1,0,0,0,1,11,1:40.112
+2024,5,Chinese Grand Prix,2024-04-21,shanghai,Shanghai International Circuit,Shanghai,China,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,3,7,7,7.0,56,Finished,1,0,0,0,1,1,1:37.810
+2024,5,Chinese Grand Prix,2024-04-21,shanghai,Shanghai International Circuit,Shanghai,China,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,5,8,8,4.0,56,Finished,1,0,0,0,1,9,1:39.739
+2024,5,Chinese Grand Prix,2024-04-21,shanghai,Shanghai International Circuit,Shanghai,China,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,18,9,9,2.0,56,Finished,1,0,0,0,1,14,1:40.835
+2024,5,Chinese Grand Prix,2024-04-21,shanghai,Shanghai International Circuit,Shanghai,China,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,9,10,10,1.0,56,Finished,1,0,0,0,1,13,1:40.815
+2024,5,Chinese Grand Prix,2024-04-21,shanghai,Shanghai International Circuit,Shanghai,China,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,13,11,11,0.0,56,Finished,1,0,0,0,0,15,1:40.937
+2024,5,Chinese Grand Prix,2024-04-21,shanghai,Shanghai International Circuit,Shanghai,China,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,14,12,12,0.0,56,Finished,1,0,0,0,0,12,1:40.790
+2024,5,Chinese Grand Prix,2024-04-21,shanghai,Shanghai International Circuit,Shanghai,China,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,15,13,13,0.0,56,Finished,1,0,0,0,0,5,1:39.198
+2024,5,Chinese Grand Prix,2024-04-21,shanghai,Shanghai International Circuit,Shanghai,China,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,16,14,14,0.0,56,Finished,1,0,0,0,0,3,1:38.633
+2024,5,Chinese Grand Prix,2024-04-21,shanghai,Shanghai International Circuit,Shanghai,China,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,11,15,15,0.0,56,Finished,1,0,0,0,0,8,1:39.444
+2024,5,Chinese Grand Prix,2024-04-21,shanghai,Shanghai International Circuit,Shanghai,China,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,17,16,16,0.0,56,Finished,1,0,0,0,0,18,1:41.077
+2024,5,Chinese Grand Prix,2024-04-21,shanghai,Shanghai International Circuit,Shanghai,China,sargeant,SAR,2,Logan Sargeant,American,williams,williams,Williams,20,17,17,0.0,56,Finished,1,0,0,0,0,17,1:41.000
+2024,5,Chinese Grand Prix,2024-04-21,shanghai,Shanghai International Circuit,Shanghai,China,ricciardo,RIC,3,Daniel Ricciardo,Australian,rb,rb,Racing Bulls,12,18,R,0.0,33,Retired,0,1,0,0,0,16,1:40.994
+2024,5,Chinese Grand Prix,2024-04-21,shanghai,Shanghai International Circuit,Shanghai,China,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,19,19,R,0.0,26,Retired,0,1,0,0,0,20,1:41.593
+2024,5,Chinese Grand Prix,2024-04-21,shanghai,Shanghai International Circuit,Shanghai,China,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,10,20,R,0.0,19,Retired,0,1,0,0,0,19,1:41.276
+2024,6,Miami Grand Prix,2024-05-05,miami,Miami International Autodrome,Miami,USA,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,5,1,1,25.0,57,Finished,1,0,1,1,1,5,1:30.980
+2024,6,Miami Grand Prix,2024-05-05,miami,Miami International Autodrome,Miami,USA,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,1,2,2,18.0,57,Finished,1,0,0,1,1,8,1:31.261
+2024,6,Miami Grand Prix,2024-05-05,miami,Miami International Autodrome,Miami,USA,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,2,3,3,15.0,57,Finished,1,0,0,1,1,6,1:31.084
+2024,6,Miami Grand Prix,2024-05-05,miami,Miami International Autodrome,Miami,USA,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,4,4,4,12.0,57,Finished,1,0,0,0,1,3,1:30.855
+2024,6,Miami Grand Prix,2024-05-05,miami,Miami International Autodrome,Miami,USA,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,3,5,5,10.0,57,Finished,1,0,0,0,1,4,1:30.928
+2024,6,Miami Grand Prix,2024-05-05,miami,Miami International Autodrome,Miami,USA,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,8,6,6,8.0,57,Finished,1,0,0,0,1,7,1:31.233
+2024,6,Miami Grand Prix,2024-05-05,miami,Miami International Autodrome,Miami,USA,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,10,7,7,6.0,57,Finished,1,0,0,0,1,10,1:31.682
+2024,6,Miami Grand Prix,2024-05-05,miami,Miami International Autodrome,Miami,USA,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,7,8,8,4.0,57,Finished,1,0,0,0,1,13,1:31.921
+2024,6,Miami Grand Prix,2024-05-05,miami,Miami International Autodrome,Miami,USA,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,15,9,9,2.0,57,Finished,1,0,0,0,1,11,1:31.727
+2024,6,Miami Grand Prix,2024-05-05,miami,Miami International Autodrome,Miami,USA,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,13,10,10,1.0,57,Finished,1,0,0,0,1,16,1:32.037
+2024,6,Miami Grand Prix,2024-05-05,miami,Miami International Autodrome,Miami,USA,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,9,11,11,0.0,57,Finished,1,0,0,0,0,14,1:31.941
+2024,6,Miami Grand Prix,2024-05-05,miami,Miami International Autodrome,Miami,USA,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,12,12,12,0.0,57,Finished,1,0,0,0,0,17,1:32.055
+2024,6,Miami Grand Prix,2024-05-05,miami,Miami International Autodrome,Miami,USA,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,6,13,13,0.0,57,Finished,1,0,0,0,0,1,1:30.634
+2024,6,Miami Grand Prix,2024-05-05,miami,Miami International Autodrome,Miami,USA,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,19,14,14,0.0,57,Finished,1,0,0,0,0,15,1:31.991
+2024,6,Miami Grand Prix,2024-05-05,miami,Miami International Autodrome,Miami,USA,ricciardo,RIC,3,Daniel Ricciardo,Australian,rb,rb,Racing Bulls,20,15,15,0.0,57,Finished,1,0,0,0,0,19,1:32.122
+2024,6,Miami Grand Prix,2024-05-05,miami,Miami International Autodrome,Miami,USA,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,16,16,16,0.0,57,Finished,1,0,0,0,0,18,1:32.098
+2024,6,Miami Grand Prix,2024-05-05,miami,Miami International Autodrome,Miami,USA,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,11,17,17,0.0,57,Finished,1,0,0,0,0,9,1:31.588
+2024,6,Miami Grand Prix,2024-05-05,miami,Miami International Autodrome,Miami,USA,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,14,18,18,0.0,57,Finished,1,0,0,0,0,2,1:30.849
+2024,6,Miami Grand Prix,2024-05-05,miami,Miami International Autodrome,Miami,USA,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,18,19,19,0.0,57,Finished,1,0,0,0,0,12,1:31.774
+2024,6,Miami Grand Prix,2024-05-05,miami,Miami International Autodrome,Miami,USA,sargeant,SAR,2,Logan Sargeant,American,williams,williams,Williams,17,20,R,0.0,27,Retired,0,1,0,0,0,20,1:33.452
+2024,7,Emilia Romagna Grand Prix,2024-05-19,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,1,1,1,25.0,63,Finished,1,0,1,1,1,9,1:20.366
+2024,7,Emilia Romagna Grand Prix,2024-05-19,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,2,2,2,18.0,63,Finished,1,0,0,1,1,6,1:19.994
+2024,7,Emilia Romagna Grand Prix,2024-05-19,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,3,3,3,15.0,63,Finished,1,0,0,1,1,5,1:19.935
+2024,7,Emilia Romagna Grand Prix,2024-05-19,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,5,4,4,12.0,63,Finished,1,0,0,0,1,4,1:19.907
+2024,7,Emilia Romagna Grand Prix,2024-05-19,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,4,5,5,10.0,63,Finished,1,0,0,0,1,7,1:20.220
+2024,7,Emilia Romagna Grand Prix,2024-05-19,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,8,6,6,8.0,63,Finished,1,0,0,0,1,8,1:20.331
+2024,7,Emilia Romagna Grand Prix,2024-05-19,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,6,7,7,7.0,63,Finished,1,0,0,0,1,1,1:18.589
+2024,7,Emilia Romagna Grand Prix,2024-05-19,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,11,8,8,4.0,63,Finished,1,0,0,0,1,3,1:19.686
+2024,7,Emilia Romagna Grand Prix,2024-05-19,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,13,9,9,2.0,63,Finished,1,0,0,0,1,10,1:20.570
+2024,7,Emilia Romagna Grand Prix,2024-05-19,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,7,10,10,1.0,62,Lapped,1,0,0,0,1,11,1:20.936
+2024,7,Emilia Romagna Grand Prix,2024-05-19,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,10,11,11,0.0,62,Lapped,1,0,0,0,0,20,1:21.700
+2024,7,Emilia Romagna Grand Prix,2024-05-19,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,18,12,12,0.0,62,Lapped,1,0,0,0,0,12,1:21.009
+2024,7,Emilia Romagna Grand Prix,2024-05-19,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,ricciardo,RIC,3,Daniel Ricciardo,Australian,rb,rb,Racing Bulls,9,13,13,0.0,62,Lapped,1,0,0,0,0,19,1:21.569
+2024,7,Emilia Romagna Grand Prix,2024-05-19,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,12,14,14,0.0,62,Lapped,1,0,0,0,0,16,1:21.304
+2024,7,Emilia Romagna Grand Prix,2024-05-19,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,17,15,15,0.0,62,Lapped,1,0,0,0,0,13,1:21.016
+2024,7,Emilia Romagna Grand Prix,2024-05-19,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,15,16,16,0.0,62,Lapped,1,0,0,0,0,17,1:21.371
+2024,7,Emilia Romagna Grand Prix,2024-05-19,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,sargeant,SAR,2,Logan Sargeant,American,williams,williams,Williams,19,17,17,0.0,62,Lapped,1,0,0,0,0,14,1:21.229
+2024,7,Emilia Romagna Grand Prix,2024-05-19,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,16,18,18,0.0,62,Lapped,1,0,0,0,0,18,1:21.455
+2024,7,Emilia Romagna Grand Prix,2024-05-19,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,20,19,19,0.0,62,Lapped,1,0,0,0,0,2,1:19.004
+2024,7,Emilia Romagna Grand Prix,2024-05-19,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,14,20,R,0.0,51,Retired,0,1,0,0,0,15,1:21.274
+2024,8,Monaco Grand Prix,2024-05-26,monaco,Circuit de Monaco,Monte Carlo,Monaco,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,1,1,1,25.0,78,Finished,1,0,1,1,1,6,1:15.162
+2024,8,Monaco Grand Prix,2024-05-26,monaco,Circuit de Monaco,Monte Carlo,Monaco,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,2,2,2,18.0,78,Finished,1,0,0,1,1,11,1:16.281
+2024,8,Monaco Grand Prix,2024-05-26,monaco,Circuit de Monaco,Monte Carlo,Monaco,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,3,3,3,15.0,78,Finished,1,0,0,1,1,5,1:14.726
+2024,8,Monaco Grand Prix,2024-05-26,monaco,Circuit de Monaco,Monte Carlo,Monaco,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,4,4,4,12.0,78,Finished,1,0,0,0,1,10,1:15.742
+2024,8,Monaco Grand Prix,2024-05-26,monaco,Circuit de Monaco,Monte Carlo,Monaco,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,5,5,5,10.0,78,Finished,1,0,0,0,1,7,1:15.228
+2024,8,Monaco Grand Prix,2024-05-26,monaco,Circuit de Monaco,Monte Carlo,Monaco,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,6,6,6,8.0,78,Finished,1,0,0,0,1,2,1:14.569
+2024,8,Monaco Grand Prix,2024-05-26,monaco,Circuit de Monaco,Monte Carlo,Monaco,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,7,7,7,7.0,78,Finished,1,0,0,0,1,1,1:14.165
+2024,8,Monaco Grand Prix,2024-05-26,monaco,Circuit de Monaco,Monte Carlo,Monaco,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,8,8,8,4.0,77,Lapped,1,0,0,0,1,4,1:14.720
+2024,8,Monaco Grand Prix,2024-05-26,monaco,Circuit de Monaco,Monte Carlo,Monaco,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,9,9,9,2.0,77,Lapped,1,0,0,0,1,14,1:17.060
+2024,8,Monaco Grand Prix,2024-05-26,monaco,Circuit de Monaco,Monte Carlo,Monaco,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,10,10,10,1.0,77,Lapped,1,0,0,0,1,9,1:15.625
+2024,8,Monaco Grand Prix,2024-05-26,monaco,Circuit de Monaco,Monte Carlo,Monaco,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,14,11,11,0.0,76,Lapped,1,0,0,0,0,16,1:17.939
+2024,8,Monaco Grand Prix,2024-05-26,monaco,Circuit de Monaco,Monte Carlo,Monaco,ricciardo,RIC,3,Daniel Ricciardo,Australian,rb,rb,Racing Bulls,12,12,12,0.0,76,Lapped,1,0,0,0,0,15,1:17.172
+2024,8,Monaco Grand Prix,2024-05-26,monaco,Circuit de Monaco,Monte Carlo,Monaco,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,17,13,13,0.0,76,Lapped,1,0,0,0,0,12,1:16.561
+2024,8,Monaco Grand Prix,2024-05-26,monaco,Circuit de Monaco,Monte Carlo,Monaco,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,13,14,14,0.0,76,Lapped,1,0,0,0,0,13,1:16.710
+2024,8,Monaco Grand Prix,2024-05-26,monaco,Circuit de Monaco,Monte Carlo,Monaco,sargeant,SAR,2,Logan Sargeant,American,williams,williams,Williams,15,15,15,0.0,76,Lapped,1,0,0,0,0,8,1:15.525
+2024,8,Monaco Grand Prix,2024-05-26,monaco,Circuit de Monaco,Monte Carlo,Monaco,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,18,16,16,0.0,76,Lapped,1,0,0,0,0,3,1:14.718
+2024,8,Monaco Grand Prix,2024-05-26,monaco,Circuit de Monaco,Monte Carlo,Monaco,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,11,17,R,0.0,0,Retired,0,1,0,0,0,99,
+2024,8,Monaco Grand Prix,2024-05-26,monaco,Circuit de Monaco,Monte Carlo,Monaco,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,16,18,R,0.0,0,Retired,0,1,0,0,0,99,
+2024,8,Monaco Grand Prix,2024-05-26,monaco,Circuit de Monaco,Monte Carlo,Monaco,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,19,19,R,0.0,0,Retired,0,1,0,0,0,99,
+2024,8,Monaco Grand Prix,2024-05-26,monaco,Circuit de Monaco,Monte Carlo,Monaco,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,20,20,R,0.0,0,Retired,0,1,0,0,0,99,
+2024,9,Canadian Grand Prix,2024-06-09,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,2,1,1,25.0,70,Finished,1,0,1,1,1,4,1:15.569
+2024,9,Canadian Grand Prix,2024-06-09,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,3,2,2,18.0,70,Finished,1,0,0,1,1,3,1:15.558
+2024,9,Canadian Grand Prix,2024-06-09,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,1,3,3,15.0,70,Finished,1,0,0,1,1,2,1:14.895
+2024,9,Canadian Grand Prix,2024-06-09,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,7,4,4,13.0,70,Finished,1,0,0,0,1,1,1:14.856
+2024,9,Canadian Grand Prix,2024-06-09,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,4,5,5,10.0,70,Finished,1,0,0,0,1,5,1:16.247
+2024,9,Canadian Grand Prix,2024-06-09,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,6,6,6,8.0,70,Finished,1,0,0,0,1,6,1:16.303
+2024,9,Canadian Grand Prix,2024-06-09,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,9,7,7,6.0,70,Finished,1,0,0,0,1,9,1:16.762
+2024,9,Canadian Grand Prix,2024-06-09,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,ricciardo,RIC,3,Daniel Ricciardo,Australian,rb,rb,Racing Bulls,5,8,8,4.0,70,Finished,1,0,0,0,1,12,1:17.076
+2024,9,Canadian Grand Prix,2024-06-09,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,15,9,9,2.0,70,Finished,1,0,0,0,1,11,1:17.013
+2024,9,Canadian Grand Prix,2024-06-09,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,18,10,10,1.0,70,Finished,1,0,0,0,1,10,1:17.012
+2024,9,Canadian Grand Prix,2024-06-09,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,17,11,11,0.0,70,Finished,1,0,0,0,0,8,1:16.683
+2024,9,Canadian Grand Prix,2024-06-09,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,14,12,12,0.0,70,Finished,1,0,0,0,0,7,1:16.499
+2024,9,Canadian Grand Prix,2024-06-09,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,19,13,13,0.0,70,Finished,1,0,0,0,0,13,1:17.250
+2024,9,Canadian Grand Prix,2024-06-09,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,8,14,14,0.0,70,Finished,1,0,0,0,0,14,1:17.309
+2024,9,Canadian Grand Prix,2024-06-09,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,20,15,15,0.0,69,Lapped,1,0,0,0,0,15,1:17.325
+2024,9,Canadian Grand Prix,2024-06-09,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,12,16,R,0.0,52,Retired,0,1,0,0,0,17,1:18.957
+2024,9,Canadian Grand Prix,2024-06-09,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,10,17,R,0.0,52,Retired,0,1,0,0,0,18,1:19.359
+2024,9,Canadian Grand Prix,2024-06-09,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,16,18,R,0.0,51,Retired,0,1,0,0,0,16,1:18.819
+2024,9,Canadian Grand Prix,2024-06-09,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,11,19,R,0.0,40,Retired,0,1,0,0,0,19,1:26.012
+2024,9,Canadian Grand Prix,2024-06-09,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,sargeant,SAR,2,Logan Sargeant,American,williams,williams,Williams,13,20,R,0.0,23,Retired,0,1,0,0,0,20,1:26.484
+2024,10,Spanish Grand Prix,2024-06-23,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,2,1,1,25.0,66,Finished,1,0,1,1,1,2,1:17.776
+2024,10,Spanish Grand Prix,2024-06-23,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,1,2,2,19.0,66,Finished,1,0,0,1,1,1,1:17.115
+2024,10,Spanish Grand Prix,2024-06-23,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,3,3,3,15.0,66,Finished,1,0,0,1,1,4,1:17.809
+2024,10,Spanish Grand Prix,2024-06-23,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,4,4,4,12.0,66,Finished,1,0,0,0,1,7,1:18.290
+2024,10,Spanish Grand Prix,2024-06-23,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,5,5,5,10.0,66,Finished,1,0,0,0,1,6,1:17.897
+2024,10,Spanish Grand Prix,2024-06-23,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,6,6,6,8.0,66,Finished,1,0,0,0,1,9,1:18.539
+2024,10,Spanish Grand Prix,2024-06-23,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,9,7,7,6.0,66,Finished,1,0,0,0,1,5,1:17.874
+2024,10,Spanish Grand Prix,2024-06-23,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,11,8,8,4.0,66,Finished,1,0,0,0,1,3,1:17.785
+2024,10,Spanish Grand Prix,2024-06-23,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,7,9,9,2.0,66,Finished,1,0,0,0,1,13,1:19.045
+2024,10,Spanish Grand Prix,2024-06-23,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,8,10,10,1.0,66,Finished,1,0,0,0,1,12,1:18.982
+2024,10,Spanish Grand Prix,2024-06-23,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,13,11,11,0.0,66,Finished,1,0,0,0,0,10,1:18.609
+2024,10,Spanish Grand Prix,2024-06-23,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,10,12,12,0.0,65,Lapped,1,0,0,0,0,8,1:18.334
+2024,10,Spanish Grand Prix,2024-06-23,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,15,13,13,0.0,65,Lapped,1,0,0,0,0,11,1:18.771
+2024,10,Spanish Grand Prix,2024-06-23,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,14,14,14,0.0,65,Lapped,1,0,0,0,0,15,1:19.318
+2024,10,Spanish Grand Prix,2024-06-23,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,ricciardo,RIC,3,Daniel Ricciardo,Australian,rb,rb,Racing Bulls,18,15,15,0.0,65,Lapped,1,0,0,0,0,17,1:19.450
+2024,10,Spanish Grand Prix,2024-06-23,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,12,16,16,0.0,65,Lapped,1,0,0,0,0,18,1:19.608
+2024,10,Spanish Grand Prix,2024-06-23,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,16,17,17,0.0,65,Lapped,1,0,0,0,0,19,1:19.805
+2024,10,Spanish Grand Prix,2024-06-23,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,20,18,18,0.0,65,Lapped,1,0,0,0,0,14,1:19.132
+2024,10,Spanish Grand Prix,2024-06-23,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,17,19,19,0.0,65,Lapped,1,0,0,0,0,16,1:19.447
+2024,10,Spanish Grand Prix,2024-06-23,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,sargeant,SAR,2,Logan Sargeant,American,williams,williams,Williams,19,20,20,0.0,64,Lapped,1,0,0,0,0,20,1:20.172
+2024,11,Austrian Grand Prix,2024-06-30,red_bull_ring,Red Bull Ring,Spielberg,Austria,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,3,1,1,25.0,71,Finished,1,0,1,1,1,5,1:09.164
+2024,11,Austrian Grand Prix,2024-06-30,red_bull_ring,Red Bull Ring,Spielberg,Austria,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,7,2,2,18.0,71,Finished,1,0,0,1,1,4,1:08.697
+2024,11,Austrian Grand Prix,2024-06-30,red_bull_ring,Red Bull Ring,Spielberg,Austria,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,4,3,3,15.0,71,Finished,1,0,0,1,1,6,1:09.282
+2024,11,Austrian Grand Prix,2024-06-30,red_bull_ring,Red Bull Ring,Spielberg,Austria,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,5,4,4,12.0,71,Finished,1,0,0,0,1,7,1:09.562
+2024,11,Austrian Grand Prix,2024-06-30,red_bull_ring,Red Bull Ring,Spielberg,Austria,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,1,5,5,10.0,71,Finished,1,0,0,0,1,2,1:07.719
+2024,11,Austrian Grand Prix,2024-06-30,red_bull_ring,Red Bull Ring,Spielberg,Austria,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,9,6,6,8.0,71,Finished,1,0,0,0,1,14,1:10.215
+2024,11,Austrian Grand Prix,2024-06-30,red_bull_ring,Red Bull Ring,Spielberg,Austria,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,8,7,7,6.0,71,Finished,1,0,0,0,1,11,1:09.694
+2024,11,Austrian Grand Prix,2024-06-30,red_bull_ring,Red Bull Ring,Spielberg,Austria,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,12,8,8,4.0,71,Finished,1,0,0,0,1,12,1:10.125
+2024,11,Austrian Grand Prix,2024-06-30,red_bull_ring,Red Bull Ring,Spielberg,Austria,ricciardo,RIC,3,Daniel Ricciardo,Australian,rb,rb,Racing Bulls,11,9,9,2.0,71,Finished,1,0,0,0,1,18,1:10.426
+2024,11,Austrian Grand Prix,2024-06-30,red_bull_ring,Red Bull Ring,Spielberg,Austria,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,13,10,10,1.0,71,Finished,1,0,0,0,1,9,1:09.609
+2024,11,Austrian Grand Prix,2024-06-30,red_bull_ring,Red Bull Ring,Spielberg,Austria,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,6,11,11,0.0,71,Finished,1,0,0,0,0,8,1:09.584
+2024,11,Austrian Grand Prix,2024-06-30,red_bull_ring,Red Bull Ring,Spielberg,Austria,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,10,12,12,0.0,71,Finished,1,0,0,0,0,10,1:09.649
+2024,11,Austrian Grand Prix,2024-06-30,red_bull_ring,Red Bull Ring,Spielberg,Austria,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,17,13,13,0.0,70,Lapped,1,0,0,0,0,13,1:10.143
+2024,11,Austrian Grand Prix,2024-06-30,red_bull_ring,Red Bull Ring,Spielberg,Austria,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,14,14,14,0.0,70,Lapped,1,0,0,0,0,15,1:10.318
+2024,11,Austrian Grand Prix,2024-06-30,red_bull_ring,Red Bull Ring,Spielberg,Austria,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,16,15,15,0.0,70,Lapped,1,0,0,0,0,16,1:10.364
+2024,11,Austrian Grand Prix,2024-06-30,red_bull_ring,Red Bull Ring,Spielberg,Austria,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,18,16,16,0.0,70,Lapped,1,0,0,0,0,19,1:10.449
+2024,11,Austrian Grand Prix,2024-06-30,red_bull_ring,Red Bull Ring,Spielberg,Austria,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,20,17,17,0.0,70,Lapped,1,0,0,0,0,20,1:10.470
+2024,11,Austrian Grand Prix,2024-06-30,red_bull_ring,Red Bull Ring,Spielberg,Austria,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,15,18,18,0.0,70,Lapped,1,0,0,0,0,1,1:07.694
+2024,11,Austrian Grand Prix,2024-06-30,red_bull_ring,Red Bull Ring,Spielberg,Austria,sargeant,SAR,2,Logan Sargeant,American,williams,williams,Williams,19,19,19,0.0,69,Lapped,1,0,0,0,0,17,1:10.406
+2024,11,Austrian Grand Prix,2024-06-30,red_bull_ring,Red Bull Ring,Spielberg,Austria,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,2,20,20,0.0,64,Lapped,1,0,0,0,0,3,1:08.016
+2024,12,British Grand Prix,2024-07-07,silverstone,Silverstone Circuit,Silverstone,UK,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,2,1,1,25.0,52,Finished,1,0,1,1,1,5,1:29.438
+2024,12,British Grand Prix,2024-07-07,silverstone,Silverstone Circuit,Silverstone,UK,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,4,2,2,18.0,52,Finished,1,0,0,1,1,3,1:28.952
+2024,12,British Grand Prix,2024-07-07,silverstone,Silverstone Circuit,Silverstone,UK,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,3,3,3,15.0,52,Finished,1,0,0,1,1,4,1:29.262
+2024,12,British Grand Prix,2024-07-07,silverstone,Silverstone Circuit,Silverstone,UK,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,5,4,4,12.0,52,Finished,1,0,0,0,1,2,1:28.748
+2024,12,British Grand Prix,2024-07-07,silverstone,Silverstone Circuit,Silverstone,UK,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,7,5,5,11.0,52,Finished,1,0,0,0,1,1,1:28.293
+2024,12,British Grand Prix,2024-07-07,silverstone,Silverstone Circuit,Silverstone,UK,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,6,6,6,8.0,52,Finished,1,0,0,0,1,10,1:29.836
+2024,12,British Grand Prix,2024-07-07,silverstone,Silverstone Circuit,Silverstone,UK,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,8,7,7,6.0,52,Finished,1,0,0,0,1,11,1:29.897
+2024,12,British Grand Prix,2024-07-07,silverstone,Silverstone Circuit,Silverstone,UK,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,10,8,8,4.0,52,Finished,1,0,0,0,1,7,1:29.710
+2024,12,British Grand Prix,2024-07-07,silverstone,Silverstone Circuit,Silverstone,UK,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,9,9,9,2.0,52,Finished,1,0,0,0,1,8,1:29.718
+2024,12,British Grand Prix,2024-07-07,silverstone,Silverstone Circuit,Silverstone,UK,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,13,10,10,1.0,52,Finished,1,0,0,0,1,14,1:30.229
+2024,12,British Grand Prix,2024-07-07,silverstone,Silverstone Circuit,Silverstone,UK,sargeant,SAR,2,Logan Sargeant,American,williams,williams,Williams,12,11,11,0.0,52,Finished,1,0,0,0,0,12,1:29.972
+2024,12,British Grand Prix,2024-07-07,silverstone,Silverstone Circuit,Silverstone,UK,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,17,12,12,0.0,52,Finished,1,0,0,0,0,13,1:30.093
+2024,12,British Grand Prix,2024-07-07,silverstone,Silverstone Circuit,Silverstone,UK,ricciardo,RIC,3,Daniel Ricciardo,Australian,rb,rb,Racing Bulls,15,13,13,0.0,51,Lapped,1,0,0,0,0,15,1:30.735
+2024,12,British Grand Prix,2024-07-07,silverstone,Silverstone Circuit,Silverstone,UK,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,11,14,14,0.0,51,Lapped,1,0,0,0,0,9,1:29.748
+2024,12,British Grand Prix,2024-07-07,silverstone,Silverstone Circuit,Silverstone,UK,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,16,15,15,0.0,51,Lapped,1,0,0,0,0,18,1:31.277
+2024,12,British Grand Prix,2024-07-07,silverstone,Silverstone Circuit,Silverstone,UK,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,18,16,16,0.0,50,Lapped,1,0,0,0,0,16,1:30.875
+2024,12,British Grand Prix,2024-07-07,silverstone,Silverstone Circuit,Silverstone,UK,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,20,17,17,0.0,50,Lapped,1,0,0,0,0,6,1:29.707
+2024,12,British Grand Prix,2024-07-07,silverstone,Silverstone Circuit,Silverstone,UK,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,14,18,18,0.0,50,Lapped,1,0,0,0,0,17,1:31.014
+2024,12,British Grand Prix,2024-07-07,silverstone,Silverstone Circuit,Silverstone,UK,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,1,19,R,0.0,33,Retired,0,1,0,0,0,19,1:31.298
+2024,12,British Grand Prix,2024-07-07,silverstone,Silverstone Circuit,Silverstone,UK,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,19,20,W,0.0,0,Did not start,0,1,0,0,0,99,
+2024,13,Hungarian Grand Prix,2024-07-21,hungaroring,Hungaroring,Budapest,Hungary,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,2,1,1,25.0,70,Finished,1,0,1,1,1,8,1:21.716
+2024,13,Hungarian Grand Prix,2024-07-21,hungaroring,Hungaroring,Budapest,Hungary,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,1,2,2,18.0,70,Finished,1,0,0,1,1,7,1:21.712
+2024,13,Hungarian Grand Prix,2024-07-21,hungaroring,Hungaroring,Budapest,Hungary,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,5,3,3,15.0,70,Finished,1,0,0,1,1,9,1:22.153
+2024,13,Hungarian Grand Prix,2024-07-21,hungaroring,Hungaroring,Budapest,Hungary,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,6,4,4,12.0,70,Finished,1,0,0,0,1,10,1:22.182
+2024,13,Hungarian Grand Prix,2024-07-21,hungaroring,Hungaroring,Budapest,Hungary,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,3,5,5,10.0,70,Finished,1,0,0,0,1,3,1:20.908
+2024,13,Hungarian Grand Prix,2024-07-21,hungaroring,Hungaroring,Budapest,Hungary,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,4,6,6,8.0,70,Finished,1,0,0,0,1,5,1:21.441
+2024,13,Hungarian Grand Prix,2024-07-21,hungaroring,Hungaroring,Budapest,Hungary,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,16,7,7,6.0,70,Finished,1,0,0,0,1,4,1:21.096
+2024,13,Hungarian Grand Prix,2024-07-21,hungaroring,Hungaroring,Budapest,Hungary,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,17,8,8,5.0,70,Finished,1,0,0,0,1,1,1:20.305
+2024,13,Hungarian Grand Prix,2024-07-21,hungaroring,Hungaroring,Budapest,Hungary,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,10,9,9,2.0,70,Finished,1,0,0,0,1,18,1:23.533
+2024,13,Hungarian Grand Prix,2024-07-21,hungaroring,Hungaroring,Budapest,Hungary,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,8,10,10,1.0,70,Finished,1,0,0,0,1,11,1:22.338
+2024,13,Hungarian Grand Prix,2024-07-21,hungaroring,Hungaroring,Budapest,Hungary,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,7,11,11,0.0,70,Finished,1,0,0,0,0,14,1:23.063
+2024,13,Hungarian Grand Prix,2024-07-21,hungaroring,Hungaroring,Budapest,Hungary,ricciardo,RIC,3,Daniel Ricciardo,Australian,rb,rb,Racing Bulls,9,12,12,0.0,69,Lapped,1,0,0,0,0,12,1:22.640
+2024,13,Hungarian Grand Prix,2024-07-21,hungaroring,Hungaroring,Budapest,Hungary,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,11,13,13,0.0,69,Lapped,1,0,0,0,0,16,1:23.461
+2024,13,Hungarian Grand Prix,2024-07-21,hungaroring,Hungaroring,Budapest,Hungary,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,13,14,14,0.0,69,Lapped,1,0,0,0,0,20,1:23.930
+2024,13,Hungarian Grand Prix,2024-07-21,hungaroring,Hungaroring,Budapest,Hungary,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,15,15,15,0.0,69,Lapped,1,0,0,0,0,19,1:23.553
+2024,13,Hungarian Grand Prix,2024-07-21,hungaroring,Hungaroring,Budapest,Hungary,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,12,16,16,0.0,69,Lapped,1,0,0,0,0,13,1:22.792
+2024,13,Hungarian Grand Prix,2024-07-21,hungaroring,Hungaroring,Budapest,Hungary,sargeant,SAR,2,Logan Sargeant,American,williams,williams,Williams,14,17,17,0.0,69,Lapped,1,0,0,0,0,2,1:20.561
+2024,13,Hungarian Grand Prix,2024-07-21,hungaroring,Hungaroring,Budapest,Hungary,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,19,18,18,0.0,69,Lapped,1,0,0,0,0,6,1:21.610
+2024,13,Hungarian Grand Prix,2024-07-21,hungaroring,Hungaroring,Budapest,Hungary,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,18,19,19,0.0,69,Lapped,1,0,0,0,0,17,1:23.487
+2024,13,Hungarian Grand Prix,2024-07-21,hungaroring,Hungaroring,Budapest,Hungary,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,20,20,R,0.0,33,Retired,0,1,0,0,0,15,1:23.340
+2024,14,Belgian Grand Prix,2024-07-28,spa,Circuit de Spa-Francorchamps,Spa,Belgium,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,3,1,1,25.0,44,Finished,1,0,1,1,1,6,1:46.653
+2024,14,Belgian Grand Prix,2024-07-28,spa,Circuit de Spa-Francorchamps,Spa,Belgium,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,5,2,2,18.0,44,Finished,1,0,0,1,1,3,1:45.840
+2024,14,Belgian Grand Prix,2024-07-28,spa,Circuit de Spa-Francorchamps,Spa,Belgium,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,1,3,3,15.0,44,Finished,1,0,0,1,1,8,1:47.013
+2024,14,Belgian Grand Prix,2024-07-28,spa,Circuit de Spa-Francorchamps,Spa,Belgium,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,11,4,4,12.0,44,Finished,1,0,0,0,1,4,1:46.128
+2024,14,Belgian Grand Prix,2024-07-28,spa,Circuit de Spa-Francorchamps,Spa,Belgium,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,4,5,5,10.0,44,Finished,1,0,0,0,1,2,1:45.563
+2024,14,Belgian Grand Prix,2024-07-28,spa,Circuit de Spa-Francorchamps,Spa,Belgium,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,7,6,6,8.0,44,Finished,1,0,0,0,1,5,1:46.364
+2024,14,Belgian Grand Prix,2024-07-28,spa,Circuit de Spa-Francorchamps,Spa,Belgium,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,2,7,7,7.0,44,Finished,1,0,0,0,1,1,1:44.701
+2024,14,Belgian Grand Prix,2024-07-28,spa,Circuit de Spa-Francorchamps,Spa,Belgium,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,8,8,8,4.0,44,Finished,1,0,0,0,1,17,1:48.051
+2024,14,Belgian Grand Prix,2024-07-28,spa,Circuit de Spa-Francorchamps,Spa,Belgium,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,9,9,9,2.0,44,Finished,1,0,0,0,1,7,1:46.957
+2024,14,Belgian Grand Prix,2024-07-28,spa,Circuit de Spa-Francorchamps,Spa,Belgium,ricciardo,RIC,3,Daniel Ricciardo,Australian,rb,rb,Racing Bulls,13,10,10,1.0,44,Finished,1,0,0,0,1,12,1:47.435
+2024,14,Belgian Grand Prix,2024-07-28,spa,Circuit de Spa-Francorchamps,Spa,Belgium,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,15,11,11,0.0,44,Finished,1,0,0,0,0,18,1:48.105
+2024,14,Belgian Grand Prix,2024-07-28,spa,Circuit de Spa-Francorchamps,Spa,Belgium,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,10,12,12,0.0,44,Finished,1,0,0,0,0,16,1:47.996
+2024,14,Belgian Grand Prix,2024-07-28,spa,Circuit de Spa-Francorchamps,Spa,Belgium,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,12,13,13,0.0,44,Finished,1,0,0,0,0,11,1:47.418
+2024,14,Belgian Grand Prix,2024-07-28,spa,Circuit de Spa-Francorchamps,Spa,Belgium,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,17,14,14,0.0,44,Finished,1,0,0,0,0,14,1:47.848
+2024,14,Belgian Grand Prix,2024-07-28,spa,Circuit de Spa-Francorchamps,Spa,Belgium,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,14,15,15,0.0,44,Finished,1,0,0,0,0,9,1:47.019
+2024,14,Belgian Grand Prix,2024-07-28,spa,Circuit de Spa-Francorchamps,Spa,Belgium,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,20,16,16,0.0,44,Finished,1,0,0,0,0,15,1:47.969
+2024,14,Belgian Grand Prix,2024-07-28,spa,Circuit de Spa-Francorchamps,Spa,Belgium,sargeant,SAR,2,Logan Sargeant,American,williams,williams,Williams,18,17,17,0.0,44,Finished,1,0,0,0,0,13,1:47.490
+2024,14,Belgian Grand Prix,2024-07-28,spa,Circuit de Spa-Francorchamps,Spa,Belgium,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,16,18,18,0.0,44,Finished,1,0,0,0,0,19,1:48.954
+2024,14,Belgian Grand Prix,2024-07-28,spa,Circuit de Spa-Francorchamps,Spa,Belgium,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,19,19,R,0.0,5,Retired,0,1,0,0,0,20,1:52.099
+2024,14,Belgian Grand Prix,2024-07-28,spa,Circuit de Spa-Francorchamps,Spa,Belgium,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,6,20,20,0.0,44,Disqualified,1,0,0,0,0,10,1:47.113
+2024,15,Dutch Grand Prix,2024-08-25,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,1,1,1,26.0,72,Finished,1,0,1,1,1,1,1:13.817
+2024,15,Dutch Grand Prix,2024-08-25,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,2,2,2,18.0,72,Finished,1,0,0,1,1,9,1:14.752
+2024,15,Dutch Grand Prix,2024-08-25,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,6,3,3,15.0,72,Finished,1,0,0,1,1,7,1:14.585
+2024,15,Dutch Grand Prix,2024-08-25,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,3,4,4,12.0,72,Finished,1,0,0,0,1,5,1:14.237
+2024,15,Dutch Grand Prix,2024-08-25,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,10,5,5,10.0,72,Finished,1,0,0,0,1,4,1:14.117
+2024,15,Dutch Grand Prix,2024-08-25,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,5,6,6,8.0,72,Finished,1,0,0,0,1,8,1:14.587
+2024,15,Dutch Grand Prix,2024-08-25,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,4,7,7,6.0,72,Finished,1,0,0,0,1,3,1:13.927
+2024,15,Dutch Grand Prix,2024-08-25,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,14,8,8,4.0,72,Finished,1,0,0,0,1,2,1:13.878
+2024,15,Dutch Grand Prix,2024-08-25,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,9,9,9,2.0,71,Lapped,1,0,0,0,1,11,1:14.855
+2024,15,Dutch Grand Prix,2024-08-25,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,7,10,10,1.0,71,Lapped,1,0,0,0,1,10,1:14.758
+2024,15,Dutch Grand Prix,2024-08-25,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,12,11,11,0.0,71,Lapped,1,0,0,0,0,18,1:15.657
+2024,15,Dutch Grand Prix,2024-08-25,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,ricciardo,RIC,3,Daniel Ricciardo,Australian,rb,rb,Racing Bulls,13,12,12,0.0,71,Lapped,1,0,0,0,0,13,1:15.222
+2024,15,Dutch Grand Prix,2024-08-25,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,8,13,13,0.0,71,Lapped,1,0,0,0,0,14,1:15.255
+2024,15,Dutch Grand Prix,2024-08-25,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,19,14,14,0.0,71,Lapped,1,0,0,0,0,6,1:14.434
+2024,15,Dutch Grand Prix,2024-08-25,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,15,15,15,0.0,71,Lapped,1,0,0,0,0,15,1:15.390
+2024,15,Dutch Grand Prix,2024-08-25,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,sargeant,SAR,2,Logan Sargeant,American,williams,williams,Williams,18,16,16,0.0,71,Lapped,1,0,0,0,0,16,1:15.539
+2024,15,Dutch Grand Prix,2024-08-25,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,11,17,17,0.0,71,Lapped,1,0,0,0,0,17,1:15.552
+2024,15,Dutch Grand Prix,2024-08-25,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,20,18,18,0.0,71,Lapped,1,0,0,0,0,12,1:14.954
+2024,15,Dutch Grand Prix,2024-08-25,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,16,19,19,0.0,70,Lapped,1,0,0,0,0,20,1:15.822
+2024,15,Dutch Grand Prix,2024-08-25,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,17,20,20,0.0,70,Lapped,1,0,0,0,0,19,1:15.724
+2024,16,Italian Grand Prix,2024-09-01,monza,Autodromo Nazionale di Monza,Monza,Italy,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,4,1,1,25.0,53,Finished,1,0,1,1,1,10,1:23.226
+2024,16,Italian Grand Prix,2024-09-01,monza,Autodromo Nazionale di Monza,Monza,Italy,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,2,2,2,18.0,53,Finished,1,0,0,1,1,4,1:21.943
+2024,16,Italian Grand Prix,2024-09-01,monza,Autodromo Nazionale di Monza,Monza,Italy,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,1,3,3,16.0,53,Finished,1,0,0,1,1,1,1:21.432
+2024,16,Italian Grand Prix,2024-09-01,monza,Autodromo Nazionale di Monza,Monza,Italy,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,5,4,4,12.0,53,Finished,1,0,0,0,1,9,1:23.219
+2024,16,Italian Grand Prix,2024-09-01,monza,Autodromo Nazionale di Monza,Monza,Italy,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,6,5,5,10.0,53,Finished,1,0,0,0,1,2,1:21.512
+2024,16,Italian Grand Prix,2024-09-01,monza,Autodromo Nazionale di Monza,Monza,Italy,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,7,6,6,8.0,53,Finished,1,0,0,0,1,3,1:21.745
+2024,16,Italian Grand Prix,2024-09-01,monza,Autodromo Nazionale di Monza,Monza,Italy,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,3,7,7,6.0,53,Finished,1,0,0,0,1,5,1:22.036
+2024,16,Italian Grand Prix,2024-09-01,monza,Autodromo Nazionale di Monza,Monza,Italy,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,8,8,8,4.0,53,Finished,1,0,0,0,1,8,1:22.971
+2024,16,Italian Grand Prix,2024-09-01,monza,Autodromo Nazionale di Monza,Monza,Italy,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,9,9,9,2.0,53,Finished,1,0,0,0,1,16,1:23.918
+2024,16,Italian Grand Prix,2024-09-01,monza,Autodromo Nazionale di Monza,Monza,Italy,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,13,10,10,1.0,53,Finished,1,0,0,0,1,12,1:23.437
+2024,16,Italian Grand Prix,2024-09-01,monza,Autodromo Nazionale di Monza,Monza,Italy,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,11,11,11,0.0,53,Finished,1,0,0,0,0,7,1:22.944
+2024,16,Italian Grand Prix,2024-09-01,monza,Autodromo Nazionale di Monza,Monza,Italy,colapinto,COL,43,Franco Colapinto,Argentine,williams,williams,Williams,18,12,12,0.0,53,Finished,1,0,0,0,0,14,1:23.728
+2024,16,Italian Grand Prix,2024-09-01,monza,Autodromo Nazionale di Monza,Monza,Italy,ricciardo,RIC,3,Daniel Ricciardo,Australian,rb,rb,Racing Bulls,12,13,13,0.0,53,Finished,1,0,0,0,0,17,1:24.219
+2024,16,Italian Grand Prix,2024-09-01,monza,Autodromo Nazionale di Monza,Monza,Italy,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,15,14,14,0.0,52,Lapped,1,0,0,0,0,18,1:24.343
+2024,16,Italian Grand Prix,2024-09-01,monza,Autodromo Nazionale di Monza,Monza,Italy,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,14,15,15,0.0,52,Lapped,1,0,0,0,0,15,1:23.755
+2024,16,Italian Grand Prix,2024-09-01,monza,Autodromo Nazionale di Monza,Monza,Italy,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,19,16,16,0.0,52,Lapped,1,0,0,0,0,13,1:23.609
+2024,16,Italian Grand Prix,2024-09-01,monza,Autodromo Nazionale di Monza,Monza,Italy,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,10,17,17,0.0,52,Lapped,1,0,0,0,0,11,1:23.275
+2024,16,Italian Grand Prix,2024-09-01,monza,Autodromo Nazionale di Monza,Monza,Italy,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,20,18,18,0.0,52,Lapped,1,0,0,0,0,19,1:25.092
+2024,16,Italian Grand Prix,2024-09-01,monza,Autodromo Nazionale di Monza,Monza,Italy,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,17,19,19,0.0,52,Lapped,1,0,0,0,0,6,1:22.232
+2024,16,Italian Grand Prix,2024-09-01,monza,Autodromo Nazionale di Monza,Monza,Italy,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,16,20,R,0.0,7,Retired,0,1,0,0,0,20,1:26.198
+2024,17,Azerbaijan Grand Prix,2024-09-15,baku,Baku City Circuit,Baku,Azerbaijan,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,2,1,1,25.0,51,Finished,1,0,1,1,1,9,1:47.060
+2024,17,Azerbaijan Grand Prix,2024-09-15,baku,Baku City Circuit,Baku,Azerbaijan,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,1,2,2,18.0,51,Finished,1,0,0,1,1,10,1:47.067
+2024,17,Azerbaijan Grand Prix,2024-09-15,baku,Baku City Circuit,Baku,Azerbaijan,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,5,3,3,15.0,51,Finished,1,0,0,1,1,2,1:46.628
+2024,17,Azerbaijan Grand Prix,2024-09-15,baku,Baku City Circuit,Baku,Azerbaijan,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,15,4,4,13.0,51,Finished,1,0,0,0,1,1,1:45.255
+2024,17,Azerbaijan Grand Prix,2024-09-15,baku,Baku City Circuit,Baku,Azerbaijan,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,6,5,5,10.0,51,Finished,1,0,0,0,1,3,1:46.798
+2024,17,Azerbaijan Grand Prix,2024-09-15,baku,Baku City Circuit,Baku,Azerbaijan,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,7,6,6,8.0,51,Finished,1,0,0,0,1,8,1:47.057
+2024,17,Azerbaijan Grand Prix,2024-09-15,baku,Baku City Circuit,Baku,Azerbaijan,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,9,7,7,6.0,51,Finished,1,0,0,0,1,5,1:46.947
+2024,17,Azerbaijan Grand Prix,2024-09-15,baku,Baku City Circuit,Baku,Azerbaijan,colapinto,COL,43,Franco Colapinto,Argentine,williams,williams,Williams,8,8,8,4.0,51,Finished,1,0,0,0,1,12,1:47.274
+2024,17,Azerbaijan Grand Prix,2024-09-15,baku,Baku City Circuit,Baku,Azerbaijan,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,19,9,9,2.0,51,Finished,1,0,0,0,1,11,1:47.236
+2024,17,Azerbaijan Grand Prix,2024-09-15,baku,Baku City Circuit,Baku,Azerbaijan,bearman,BEA,50,Oliver Bearman,British,haas,haas,Haas,10,10,10,1.0,51,Finished,1,0,0,0,1,7,1:47.048
+2024,17,Azerbaijan Grand Prix,2024-09-15,baku,Baku City Circuit,Baku,Azerbaijan,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,12,11,11,0.0,51,Finished,1,0,0,0,0,14,1:47.691
+2024,17,Azerbaijan Grand Prix,2024-09-15,baku,Baku City Circuit,Baku,Azerbaijan,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,18,12,12,0.0,51,Finished,1,0,0,0,0,15,1:48.018
+2024,17,Azerbaijan Grand Prix,2024-09-15,baku,Baku City Circuit,Baku,Azerbaijan,ricciardo,RIC,3,Daniel Ricciardo,Australian,rb,rb,Racing Bulls,14,13,13,0.0,51,Finished,1,0,0,0,0,17,1:48.380
+2024,17,Azerbaijan Grand Prix,2024-09-15,baku,Baku City Circuit,Baku,Azerbaijan,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,17,14,14,0.0,51,Finished,1,0,0,0,0,13,1:47.644
+2024,17,Azerbaijan Grand Prix,2024-09-15,baku,Baku City Circuit,Baku,Azerbaijan,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,20,15,15,0.0,50,Lapped,1,0,0,0,0,19,1:48.831
+2024,17,Azerbaijan Grand Prix,2024-09-15,baku,Baku City Circuit,Baku,Azerbaijan,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,16,16,16,0.0,50,Lapped,1,0,0,0,0,18,1:48.418
+2024,17,Azerbaijan Grand Prix,2024-09-15,baku,Baku City Circuit,Baku,Azerbaijan,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,4,17,17,0.0,49,Retired,1,0,0,0,0,6,1:47.013
+2024,17,Azerbaijan Grand Prix,2024-09-15,baku,Baku City Circuit,Baku,Azerbaijan,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,3,18,18,0.0,49,Retired,1,0,0,0,0,4,1:46.866
+2024,17,Azerbaijan Grand Prix,2024-09-15,baku,Baku City Circuit,Baku,Azerbaijan,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,13,19,19,0.0,45,Retired,1,0,0,0,0,16,1:48.148
+2024,17,Azerbaijan Grand Prix,2024-09-15,baku,Baku City Circuit,Baku,Azerbaijan,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,11,20,R,0.0,14,Retired,0,1,0,0,0,20,1:50.887
+2024,18,Singapore Grand Prix,2024-09-22,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,1,1,1,25.0,62,Finished,1,0,1,1,1,2,1:34.925
+2024,18,Singapore Grand Prix,2024-09-22,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,2,2,2,18.0,62,Finished,1,0,0,1,1,5,1:35.967
+2024,18,Singapore Grand Prix,2024-09-22,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,5,3,3,15.0,62,Finished,1,0,0,1,1,4,1:35.745
+2024,18,Singapore Grand Prix,2024-09-22,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,4,4,4,12.0,62,Finished,1,0,0,0,1,10,1:37.047
+2024,18,Singapore Grand Prix,2024-09-22,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,9,5,5,10.0,62,Finished,1,0,0,0,1,3,1:35.371
+2024,18,Singapore Grand Prix,2024-09-22,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,3,6,6,8.0,62,Finished,1,0,0,0,1,12,1:37.393
+2024,18,Singapore Grand Prix,2024-09-22,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,10,7,7,6.0,62,Finished,1,0,0,0,1,7,1:36.561
+2024,18,Singapore Grand Prix,2024-09-22,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,7,8,8,4.0,61,Lapped,1,0,0,0,1,18,1:37.741
+2024,18,Singapore Grand Prix,2024-09-22,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,6,9,9,2.0,61,Lapped,1,0,0,0,1,15,1:37.470
+2024,18,Singapore Grand Prix,2024-09-22,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,13,10,10,1.0,61,Lapped,1,0,0,0,1,16,1:37.477
+2024,18,Singapore Grand Prix,2024-09-22,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,colapinto,COL,43,Franco Colapinto,Argentine,williams,williams,Williams,12,11,11,0.0,61,Lapped,1,0,0,0,0,11,1:37.262
+2024,18,Singapore Grand Prix,2024-09-22,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,8,12,12,0.0,61,Lapped,1,0,0,0,0,6,1:36.393
+2024,18,Singapore Grand Prix,2024-09-22,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,15,13,13,0.0,61,Lapped,1,0,0,0,0,20,1:37.964
+2024,18,Singapore Grand Prix,2024-09-22,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,17,14,14,0.0,61,Lapped,1,0,0,0,0,19,1:37.851
+2024,18,Singapore Grand Prix,2024-09-22,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,20,15,15,0.0,61,Lapped,1,0,0,0,0,14,1:37.461
+2024,18,Singapore Grand Prix,2024-09-22,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,19,16,16,0.0,61,Lapped,1,0,0,0,0,17,1:37.524
+2024,18,Singapore Grand Prix,2024-09-22,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,18,17,17,0.0,61,Lapped,1,0,0,0,0,9,1:36.927
+2024,18,Singapore Grand Prix,2024-09-22,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,ricciardo,RIC,3,Daniel Ricciardo,Australian,rb,rb,Racing Bulls,16,18,18,0.0,61,Lapped,1,0,0,0,0,1,1:34.486
+2024,18,Singapore Grand Prix,2024-09-22,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,14,19,19,0.0,57,Retired,1,0,0,0,0,13,1:37.425
+2024,18,Singapore Grand Prix,2024-09-22,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,11,20,R,0.0,15,Retired,0,1,0,0,0,8,1:36.888
+2024,19,United States Grand Prix,2024-10-20,americas,Circuit of the Americas,Austin,USA,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,4,1,1,25.0,56,Finished,1,0,1,1,1,6,1:37.834
+2024,19,United States Grand Prix,2024-10-20,americas,Circuit of the Americas,Austin,USA,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,3,2,2,18.0,56,Finished,1,0,0,1,1,5,1:37.763
+2024,19,United States Grand Prix,2024-10-20,americas,Circuit of the Americas,Austin,USA,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,2,3,3,15.0,56,Finished,1,0,0,1,1,9,1:38.117
+2024,19,United States Grand Prix,2024-10-20,americas,Circuit of the Americas,Austin,USA,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,1,4,4,12.0,56,Finished,1,0,0,0,1,4,1:37.679
+2024,19,United States Grand Prix,2024-10-20,americas,Circuit of the Americas,Austin,USA,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,5,5,5,10.0,56,Finished,1,0,0,0,1,7,1:37.883
+2024,19,United States Grand Prix,2024-10-20,americas,Circuit of the Americas,Austin,USA,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,20,6,6,8.0,56,Finished,1,0,0,0,1,3,1:37.656
+2024,19,United States Grand Prix,2024-10-20,americas,Circuit of the Americas,Austin,USA,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,9,7,7,6.0,56,Finished,1,0,0,0,1,13,1:38.514
+2024,19,United States Grand Prix,2024-10-20,americas,Circuit of the Americas,Austin,USA,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,11,8,8,4.0,56,Finished,1,0,0,0,1,12,1:38.404
+2024,19,United States Grand Prix,2024-10-20,americas,Circuit of the Americas,Austin,USA,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,19,9,9,2.0,56,Finished,1,0,0,0,1,8,1:38.091
+2024,19,United States Grand Prix,2024-10-20,americas,Circuit of the Americas,Austin,USA,colapinto,COL,43,Franco Colapinto,Argentine,williams,williams,Williams,15,10,10,1.0,56,Finished,1,0,0,0,1,2,1:37.611
+2024,19,United States Grand Prix,2024-10-20,americas,Circuit of the Americas,Austin,USA,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,8,11,11,0.0,56,Finished,1,0,0,0,0,10,1:38.210
+2024,19,United States Grand Prix,2024-10-20,americas,Circuit of the Americas,Austin,USA,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,6,12,12,0.0,56,Finished,1,0,0,0,0,11,1:38.311
+2024,19,United States Grand Prix,2024-10-20,americas,Circuit of the Americas,Austin,USA,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,7,13,13,0.0,55,Lapped,1,0,0,0,0,17,1:39.261
+2024,19,United States Grand Prix,2024-10-20,americas,Circuit of the Americas,Austin,USA,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,10,14,14,0.0,55,Lapped,1,0,0,0,0,15,1:39.193
+2024,19,United States Grand Prix,2024-10-20,americas,Circuit of the Americas,Austin,USA,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,13,15,15,0.0,55,Lapped,1,0,0,0,0,16,1:39.214
+2024,19,United States Grand Prix,2024-10-20,americas,Circuit of the Americas,Austin,USA,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,14,16,16,0.0,55,Lapped,1,0,0,0,0,14,1:39.084
+2024,19,United States Grand Prix,2024-10-20,americas,Circuit of the Americas,Austin,USA,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,16,17,17,0.0,55,Lapped,1,0,0,0,0,19,1:40.575
+2024,19,United States Grand Prix,2024-10-20,americas,Circuit of the Americas,Austin,USA,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,12,18,18,0.0,55,Lapped,1,0,0,0,0,1,1:37.330
+2024,19,United States Grand Prix,2024-10-20,americas,Circuit of the Americas,Austin,USA,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,18,19,19,0.0,55,Lapped,1,0,0,0,0,18,1:39.272
+2024,19,United States Grand Prix,2024-10-20,americas,Circuit of the Americas,Austin,USA,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,17,20,R,0.0,1,Retired,0,1,0,0,0,99,
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,1,1,1,25.0,71,Finished,1,0,1,1,1,7,1:20.137
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,3,2,2,18.0,71,Finished,1,0,0,1,1,4,1:19.691
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,4,3,3,16.0,71,Finished,1,0,0,1,1,1,1:18.336
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,6,4,4,12.0,71,Finished,1,0,0,0,1,8,1:20.371
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,5,5,5,10.0,71,Finished,1,0,0,0,1,11,1:20.731
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,2,6,6,8.0,71,Finished,1,0,0,0,1,13,1:20.872
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,7,7,7,6.0,71,Finished,1,0,0,0,1,9,1:20.637
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,17,8,8,4.0,71,Finished,1,0,0,0,1,5,1:20.064
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,10,9,9,2.0,70,Lapped,1,0,0,0,1,12,1:20.748
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,8,10,10,1.0,70,Lapped,1,0,0,0,1,15,1:21.274
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,14,11,11,0.0,70,Lapped,1,0,0,0,0,16,1:21.311
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,colapinto,COL,43,Franco Colapinto,Argentine,williams,williams,Williams,16,12,12,0.0,70,Lapped,1,0,0,0,0,6,1:20.090
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,0,13,13,0.0,70,Lapped,1,0,0,0,0,10,1:20.659
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,15,14,14,0.0,70,Lapped,1,0,0,0,0,14,1:21.085
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,19,15,15,0.0,70,Lapped,1,0,0,0,0,17,1:21.553
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,12,16,16,0.0,70,Lapped,1,0,0,0,0,3,1:19.502
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,18,17,17,0.0,70,Lapped,1,0,0,0,0,2,1:19.209
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,13,18,R,0.0,15,Retired,0,1,0,0,0,18,1:22.722
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,9,19,R,0.0,0,Retired,0,1,0,0,0,99,
+2024,20,Mexico City Grand Prix,2024-10-27,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,11,20,R,0.0,0,Retired,0,1,0,0,0,99,
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,17,1,1,26.0,69,Finished,1,0,1,1,1,1,1:20.472
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,4,2,2,18.0,69,Finished,1,0,0,1,1,7,1:21.771
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,13,3,3,15.0,69,Finished,1,0,0,1,1,5,1:21.645
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,2,4,4,12.0,69,Finished,1,0,0,0,1,6,1:21.645
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,6,5,5,10.0,69,Finished,1,0,0,0,1,4,1:21.631
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,1,6,6,8.0,69,Finished,1,0,0,0,1,2,1:21.517
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,3,7,7,6.0,69,Finished,1,0,0,0,1,8,1:21.828
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,8,8,8,4.0,69,Finished,1,0,0,0,1,3,1:21.532
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,5,9,9,2.0,69,Finished,1,0,0,0,1,10,1:22.123
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,14,10,10,1.0,69,Finished,1,0,0,0,1,9,1:22.041
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,12,11,11,0.0,69,Finished,1,0,0,0,0,11,1:22.143
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,bearman,BEA,50,Oliver Bearman,British,haas,haas,Haas,15,12,12,0.0,69,Finished,1,0,0,0,0,13,1:22.494
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,11,13,13,0.0,69,Finished,1,0,0,0,0,14,1:22.877
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,9,14,14,0.0,69,Finished,1,0,0,0,0,12,1:22.293
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,19,15,15,0.0,69,Finished,1,0,0,0,0,15,1:23.058
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,20,16,R,0.0,38,Retired,0,1,0,0,0,16,1:24.201
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,colapinto,COL,43,Franco Colapinto,Argentine,williams,williams,Williams,16,17,R,0.0,30,Retired,0,1,0,0,0,17,1:24.296
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,7,18,W,0.0,0,Did not start,0,1,0,0,0,99,
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,10,19,W,0.0,0,Did not start,0,1,0,0,0,99,
+2024,21,São Paulo Grand Prix,2024-11-03,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,18,20,D,0.0,0,Disqualified,0,1,0,0,0,99,
+2024,22,Las Vegas Grand Prix,2024-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,1,1,1,25.0,50,Finished,1,0,1,1,1,4,1:35.717
+2024,22,Las Vegas Grand Prix,2024-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,10,2,2,18.0,50,Finished,1,0,0,1,1,2,1:35.480
+2024,22,Las Vegas Grand Prix,2024-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,2,3,3,15.0,50,Finished,1,0,0,1,1,5,1:35.875
+2024,22,Las Vegas Grand Prix,2024-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,4,4,4,12.0,50,Finished,1,0,0,0,1,3,1:35.674
+2024,22,Las Vegas Grand Prix,2024-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,5,5,5,10.0,50,Finished,1,0,0,0,1,6,1:36.248
+2024,22,Las Vegas Grand Prix,2024-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,6,6,6,9.0,50,Finished,1,0,0,0,1,1,1:34.876
+2024,22,Las Vegas Grand Prix,2024-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,8,7,7,6.0,50,Finished,1,0,0,0,1,13,1:36.598
+2024,22,Las Vegas Grand Prix,2024-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,9,8,8,4.0,50,Finished,1,0,0,0,1,12,1:36.585
+2024,22,Las Vegas Grand Prix,2024-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,7,9,9,2.0,50,Finished,1,0,0,0,1,16,1:36.957
+2024,22,Las Vegas Grand Prix,2024-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,15,10,10,1.0,50,Finished,1,0,0,0,1,8,1:36.326
+2024,22,Las Vegas Grand Prix,2024-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,16,11,11,0.0,50,Finished,1,0,0,0,0,10,1:36.553
+2024,22,Las Vegas Grand Prix,2024-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,12,12,12,0.0,50,Finished,1,0,0,0,0,11,1:36.557
+2024,22,Las Vegas Grand Prix,2024-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,13,13,13,0.0,50,Finished,1,0,0,0,0,7,1:36.324
+2024,22,Las Vegas Grand Prix,2024-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,colapinto,COL,43,Franco Colapinto,Argentine,williams,williams,Williams,20,14,14,0.0,50,Finished,1,0,0,0,0,15,1:36.867
+2024,22,Las Vegas Grand Prix,2024-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,18,15,15,0.0,50,Finished,1,0,0,0,0,18,1:37.179
+2024,22,Las Vegas Grand Prix,2024-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,14,16,16,0.0,50,Finished,1,0,0,0,0,17,1:36.980
+2024,22,Las Vegas Grand Prix,2024-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,11,17,17,0.0,49,Lapped,1,0,0,0,0,9,1:36.511
+2024,22,Las Vegas Grand Prix,2024-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,19,18,18,0.0,49,Lapped,1,0,0,0,0,14,1:36.601
+2024,22,Las Vegas Grand Prix,2024-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,17,19,R,0.0,25,Retired,0,1,0,0,0,19,1:38.008
+2024,22,Las Vegas Grand Prix,2024-11-23,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,3,20,R,0.0,15,Retired,0,1,0,0,0,20,1:38.314
+2024,23,Qatar Grand Prix,2024-12-01,losail,Lusail International Circuit,Lusail,Qatar,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,2,1,1,25.0,57,Finished,1,0,1,1,1,2,1:22.905
+2024,23,Qatar Grand Prix,2024-12-01,losail,Lusail International Circuit,Lusail,Qatar,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,5,2,2,18.0,57,Finished,1,0,0,1,1,4,1:23.242
+2024,23,Qatar Grand Prix,2024-12-01,losail,Lusail International Circuit,Lusail,Qatar,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,4,3,3,15.0,57,Finished,1,0,0,1,1,3,1:23.218
+2024,23,Qatar Grand Prix,2024-12-01,losail,Lusail International Circuit,Lusail,Qatar,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,1,4,4,12.0,57,Finished,1,0,0,0,1,5,1:23.355
+2024,23,Qatar Grand Prix,2024-12-01,losail,Lusail International Circuit,Lusail,Qatar,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,11,5,5,10.0,57,Finished,1,0,0,0,1,8,1:23.705
+2024,23,Qatar Grand Prix,2024-12-01,losail,Lusail International Circuit,Lusail,Qatar,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,7,6,6,8.0,57,Finished,1,0,0,0,1,6,1:23.465
+2024,23,Qatar Grand Prix,2024-12-01,losail,Lusail International Circuit,Lusail,Qatar,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,8,7,7,6.0,57,Finished,1,0,0,0,1,7,1:23.667
+2024,23,Qatar Grand Prix,2024-12-01,losail,Lusail International Circuit,Lusail,Qatar,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,12,8,8,4.0,57,Finished,1,0,0,0,1,10,1:23.889
+2024,23,Qatar Grand Prix,2024-12-01,losail,Lusail International Circuit,Lusail,Qatar,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,10,9,9,2.0,57,Finished,1,0,0,0,1,11,1:24.259
+2024,23,Qatar Grand Prix,2024-12-01,losail,Lusail International Circuit,Lusail,Qatar,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,3,10,10,2.0,57,Finished,1,0,0,0,1,1,1:22.384
+2024,23,Qatar Grand Prix,2024-12-01,losail,Lusail International Circuit,Lusail,Qatar,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,13,11,11,0.0,57,Finished,1,0,0,0,0,13,1:25.533
+2024,23,Qatar Grand Prix,2024-12-01,losail,Lusail International Circuit,Lusail,Qatar,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,6,12,12,0.0,57,Finished,1,0,0,0,0,9,1:23.865
+2024,23,Qatar Grand Prix,2024-12-01,losail,Lusail International Circuit,Lusail,Qatar,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,14,13,13,0.0,57,Finished,1,0,0,0,0,17,1:26.144
+2024,23,Qatar Grand Prix,2024-12-01,losail,Lusail International Circuit,Lusail,Qatar,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,17,14,14,0.0,57,Finished,1,0,0,0,0,16,1:26.076
+2024,23,Qatar Grand Prix,2024-12-01,losail,Lusail International Circuit,Lusail,Qatar,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,16,15,15,0.0,56,Lapped,1,0,0,0,0,14,1:25.559
+2024,23,Qatar Grand Prix,2024-12-01,losail,Lusail International Circuit,Lusail,Qatar,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,18,16,R,0.0,39,Retired,0,1,0,0,0,15,1:25.767
+2024,23,Qatar Grand Prix,2024-12-01,losail,Lusail International Circuit,Lusail,Qatar,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,9,17,R,0.0,38,Retired,0,1,0,0,0,12,1:25.288
+2024,23,Qatar Grand Prix,2024-12-01,losail,Lusail International Circuit,Lusail,Qatar,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,15,18,R,0.0,8,Retired,0,1,0,0,0,18,1:30.935
+2024,23,Qatar Grand Prix,2024-12-01,losail,Lusail International Circuit,Lusail,Qatar,colapinto,COL,43,Franco Colapinto,Argentine,williams,williams,Williams,19,19,R,0.0,0,Retired,0,1,0,0,0,99,
+2024,23,Qatar Grand Prix,2024-12-01,losail,Lusail International Circuit,Lusail,Qatar,ocon,OCO,31,Esteban Ocon,French,alpine,alpine,Alpine,20,20,R,0.0,0,Retired,0,1,0,0,0,99,
+2024,24,Abu Dhabi Grand Prix,2024-12-08,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,norris,NOR,4,Lando Norris,British,mclaren,mclaren,McLaren,1,1,1,25.0,58,Finished,1,0,1,1,1,3,1:27.438
+2024,24,Abu Dhabi Grand Prix,2024-12-08,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,sainz,SAI,55,Carlos Sainz,Spanish,ferrari,ferrari,Ferrari,3,2,2,18.0,58,Finished,1,0,0,1,1,5,1:27.765
+2024,24,Abu Dhabi Grand Prix,2024-12-08,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,leclerc,LEC,16,Charles Leclerc,Monegasque,ferrari,ferrari,Ferrari,19,3,3,15.0,58,Finished,1,0,0,1,1,9,1:28.018
+2024,24,Abu Dhabi Grand Prix,2024-12-08,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,hamilton,HAM,44,Lewis Hamilton,British,mercedes,mercedes,Mercedes,16,4,4,12.0,58,Finished,1,0,0,0,1,2,1:27.278
+2024,24,Abu Dhabi Grand Prix,2024-12-08,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,russell,RUS,63,George Russell,British,mercedes,mercedes,Mercedes,6,5,5,10.0,58,Finished,1,0,0,0,1,10,1:28.195
+2024,24,Abu Dhabi Grand Prix,2024-12-08,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,max_verstappen,VER,1,Max Verstappen,Dutch,red_bull,red_bull,Red Bull Racing,4,6,6,8.0,58,Finished,1,0,0,0,1,6,1:27.765
+2024,24,Abu Dhabi Grand Prix,2024-12-08,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,gasly,GAS,10,Pierre Gasly,French,alpine,alpine,Alpine,5,7,7,6.0,58,Finished,1,0,0,0,1,16,1:29.251
+2024,24,Abu Dhabi Grand Prix,2024-12-08,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,hulkenberg,HUL,27,Nico Hülkenberg,German,haas,haas,Haas,7,8,8,4.0,58,Finished,1,0,0,0,1,14,1:29.152
+2024,24,Abu Dhabi Grand Prix,2024-12-08,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,alonso,ALO,14,Fernando Alonso,Spanish,aston_martin,aston_martin,Aston Martin,8,9,9,2.0,58,Finished,1,0,0,0,1,7,1:27.948
+2024,24,Abu Dhabi Grand Prix,2024-12-08,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,piastri,PIA,81,Oscar Piastri,Australian,mclaren,mclaren,McLaren,2,10,10,1.0,58,Finished,1,0,0,0,1,4,1:27.690
+2024,24,Abu Dhabi Grand Prix,2024-12-08,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,albon,ALB,23,Alexander Albon,Thai,williams,williams,Williams,18,11,11,0.0,57,Lapped,1,0,0,0,0,18,1:29.438
+2024,24,Abu Dhabi Grand Prix,2024-12-08,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,tsunoda,TSU,22,Yuki Tsunoda,Japanese,rb,rb,Racing Bulls,11,12,12,0.0,57,Lapped,1,0,0,0,0,15,1:29.200
+2024,24,Abu Dhabi Grand Prix,2024-12-08,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,zhou,ZHO,24,Guanyu Zhou,Chinese,sauber,audi,Kick Sauber,15,13,13,0.0,57,Lapped,1,0,0,0,0,8,1:27.982
+2024,24,Abu Dhabi Grand Prix,2024-12-08,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,stroll,STR,18,Lance Stroll,Canadian,aston_martin,aston_martin,Aston Martin,13,14,14,0.0,57,Lapped,1,0,0,0,0,11,1:28.604
+2024,24,Abu Dhabi Grand Prix,2024-12-08,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,doohan,DOO,61,Jack Doohan,Australian,alpine,alpine,Alpine,17,15,15,0.0,57,Lapped,1,0,0,0,0,13,1:29.121
+2024,24,Abu Dhabi Grand Prix,2024-12-08,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,kevin_magnussen,MAG,20,Kevin Magnussen,Danish,haas,haas,Haas,14,16,16,0.0,57,Lapped,1,0,0,0,0,1,1:25.637
+2024,24,Abu Dhabi Grand Prix,2024-12-08,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,lawson,LAW,30,Liam Lawson,New Zealander,rb,rb,Racing Bulls,12,17,17,0.0,55,Retired,1,0,0,0,0,12,1:28.751
+2024,24,Abu Dhabi Grand Prix,2024-12-08,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,bottas,BOT,77,Valtteri Bottas,Finnish,sauber,audi,Kick Sauber,9,18,R,0.0,30,Retired,0,1,0,0,0,19,1:29.482
+2024,24,Abu Dhabi Grand Prix,2024-12-08,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,colapinto,COL,43,Franco Colapinto,Argentine,williams,williams,Williams,20,19,R,0.0,26,Retired,0,1,0,0,0,17,1:29.411
+2024,24,Abu Dhabi Grand Prix,2024-12-08,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,perez,PER,11,Sergio Pérez,Mexican,red_bull,red_bull,Red Bull Racing,10,20,R,0.0,0,Retired,0,1,0,0,0,99,

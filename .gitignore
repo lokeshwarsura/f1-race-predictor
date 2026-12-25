@@ -1,6 +1,9 @@
 node_modules/
 dist/
-backend/cache/
+backend/cache/*
+!backend/cache/openf1/
+backend/cache/openf1/*
+!backend/cache/openf1/2026_*.json
 backend/__pycache__/
 __pycache__/
 *.sqlite

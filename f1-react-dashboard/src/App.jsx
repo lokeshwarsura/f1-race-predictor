@@ -1,312 +1,265 @@
-import { useState } from 'react'
-
+import { lazy, Suspense, useCallback, useEffect, useState } from 'react'
+import {
+  Activity,
+  Building2,
+  CloudRain,
+  Disc3,
+  FlaskConical,
+  Flag,
+  GitCompareArrows,
+  LayoutDashboard,
+  Map,
+  Menu,
+  Play,
+  Radio,
+  RefreshCw,
+  Target,
+  UserCheck,
+  X,
+} from 'lucide-react'
 import './App.css'
+import { ErrorBoundary } from './components/ErrorBoundary'
+import { api } from './services/api'
 
-import DriverCard from './components/DriverCard'
-import ProbabilityBar from './components/ProbabilityBar'
-import StatsPanel from './components/StatsPanel'
-import Leaderboard from './components/Leaderboard'
-import WeatherCenter from './components/WeatherCenter'
-import LiveTelemetry from './components/LiveTelemetry'
-import RaceStatus from './components/RaceStatus'
-import PredictionInsights from './components/PredictionInsights'
-import StrategyPanel from './components/StrategyPanel'
-import DriverComparison from './components/DriverComparison'
-import PredictionChart from './components/PredictionChart'
-import LiveRaceMap from './components/LiveRaceMap'
-import RaceControlCenter from './components/RaceControlCenter'
-import TireAnalytics from './components/TireAnalytics'
-import SectorAnalysis from './components/SectorAnalysis'
+const OverviewView = lazy(() => import('./views/OverviewView').then((m) => ({ default: m.OverviewView })))
+const PredictorView = lazy(() => import('./views/PredictorView').then((m) => ({ default: m.PredictorView })))
+const DriverAnalyticsView = lazy(() => import('./views/DriverAnalyticsView').then((m) => ({ default: m.DriverAnalyticsView })))
+const ConstructorAnalyticsView = lazy(() => import('./views/ConstructorAnalyticsView').then((m) => ({ default: m.ConstructorAnalyticsView })))
+const RaceStrategyView = lazy(() => import('./views/RaceStrategyView').then((m) => ({ default: m.RaceStrategyView })))
+const TireAnalysisView = lazy(() => import('./views/TireAnalysisView').then((m) => ({ default: m.TireAnalysisView })))
+const CircuitIntelligenceView = lazy(() => import('./views/CircuitIntelligenceView').then((m) => ({ default: m.CircuitIntelligenceView })))
+const WeatherIntelligenceView = lazy(() => import('./views/WeatherIntelligenceView').then((m) => ({ default: m.WeatherIntelligenceView })))
+const LiveTimingView = lazy(() => import('./views/LiveTimingView').then((m) => ({ default: m.LiveTimingView })))
+const SimulatorView = lazy(() => import('./views/SimulatorView').then((m) => ({ default: m.SimulatorView })))
+const TelemetryView = lazy(() => import('./views/TelemetryView').then((m) => ({ default: m.TelemetryView })))
+const ModelLabView = lazy(() => import('./views/ModelLabView').then((m) => ({ default: m.ModelLabView })))
 
-function App() {
+const NAV_ITEMS = [
+  { id: 'overview', label: 'Overview', subtitle: 'Season snapshot & race probability forecast', icon: LayoutDashboard },
+  { id: 'predictor', label: 'Race Predictor', subtitle: 'Pre-race grid studio, factors & 2026 backtests', icon: Target },
+  { id: 'drivers', label: 'Driver Analytics', subtitle: 'Season-accurate profiles, poles & consistency', icon: UserCheck },
+  { id: 'constructors', label: 'Constructor Analytics', subtitle: 'Team pace, reliability & verified lineups', icon: Building2 },
+  { id: 'strategy', label: 'Race Strategy', subtitle: '1-stop vs 2-stop, undercut & SC estimates', icon: GitCompareArrows },
+  { id: 'tires', label: 'Tire Analysis', subtitle: 'Degradation curves & actual 2026 stints', icon: Disc3 },
+  { id: 'circuits', label: 'Circuit Intelligence', subtitle: 'Real GPS layouts & historical race records', icon: Map },
+  { id: 'weather', label: 'Weather Intelligence', subtitle: 'Recorded OpenF1 weather & impact notes', icon: CloudRain },
+  { id: 'timing', label: 'Live Timing', subtitle: 'Session timing tower (historical when offline)', icon: Radio },
+  { id: 'simulator', label: 'Race Simulation', subtitle: 'Monte Carlo outcomes & interactive pit-wall', icon: Play },
+  { id: 'models', label: 'Model Performance', subtitle: 'Precision, recall, F1, ROC, calibration & audit', icon: FlaskConical },
+  { id: 'telemetry', label: 'Car Telemetry HUD', subtitle: 'Pit-wall chassis HUD, OpenF1 traces & track dominance', icon: Activity },
+]
 
-  const [probability, setProbability] =
-    useState(0)
+function getHashView() {
+  const raw = window.location.hash.replace('#', '').trim().toLowerCase()
+  return NAV_ITEMS.some((n) => n.id === raw) ? raw : 'overview'
+}
 
-  const [loading, setLoading] =
-    useState(false)
+export function App() {
+  const [activeView, setActiveView] = useState(getHashView)
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
+  const [pendingBacktestRound, setPendingBacktestRound] = useState(null)
 
-  const [currentLap, setCurrentLap] =
-    useState(1)
+  const [overview, setOverview] = useState(null)
+  const [drivers, setDrivers] = useState([])
+  const [circuits, setCircuits] = useState([])
+  const [calendar, setCalendar] = useState([])
+  const [loadingInit, setLoadingInit] = useState(true)
+  const [apiError, setApiError] = useState(null)
 
-  const [driver, setDriver] =
-    useState('Max Verstappen')
+  const bootstrap = useCallback(async () => {
+    setLoadingInit(true)
+    setApiError(null)
+    try {
+      const [ov, drvs, circs, cal] = await Promise.all([
+        api.overview(),
+        api.drivers(),
+        api.circuits(),
+        api.calendar(2026),
+      ])
+      setOverview(ov)
+      setDrivers(drvs)
+      setCircuits(circs)
+      setCalendar(cal)
+    } catch (err) {
+      setApiError(err.message || 'Unable to connect to Pitwall Analytics backend.')
+    } finally {
+      setLoadingInit(false)
+    }
+  }, [])
 
-  const [team, setTeam] =
-    useState('Red Bull')
+  useEffect(() => {
+    let active = true
+    Promise.all([api.overview(), api.drivers(), api.circuits(), api.calendar(2026)])
+      .then(([ov, drvs, circs, cal]) => {
+        if (!active) return
+        setOverview(ov)
+        setDrivers(drvs)
+        setCircuits(circs)
+        setCalendar(cal)
+        setApiError(null)
+      })
+      .catch((err) => active && setApiError(err.message || 'Unable to connect to Pitwall Analytics backend.'))
+      .finally(() => active && setLoadingInit(false))
+    return () => {
+      active = false
+    }
+  }, [])
 
-  const [image, setImage] =
-    useState('/images/max.png')
+  useEffect(() => {
+    const onHash = () => setActiveView(getHashView())
+    window.addEventListener('hashchange', onHash)
+    return () => window.removeEventListener('hashchange', onHash)
+  }, [])
 
-  const [logo, setLogo] =
-    useState('/images/redbull.png')
+  useEffect(() => {
+    if (window.location.hash.replace('#', '') !== activeView) {
+      window.history.replaceState(null, '', `#${activeView}`)
+    }
+  }, [activeView])
 
-  const driverImages = {
-
-    'Max Verstappen':
-      '/images/max.png',
-
-    'Lewis Hamilton':
-      '/images/hamilton.png',
-
-    'Fernando Alonso':
-      '/images/alonso.png',
-
-    'Carlos Sainz':
-      '/images/sainz.png',
-
-    'Sergio Perez':
-      '/images/perez.png'
-
+  const handleNavigate = (viewId) => {
+    const map = { standings: 'drivers', 'model-lab': 'models' }
+    const normalized = map[viewId] || viewId
+    setActiveView(normalized)
+    setMobileMenuOpen(false)
+    window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 
-  const teamLogos = {
-
-    'Red Bull':
-      '/images/redbull.png',
-
-    Ferrari:
-      '/images/ferrari.png',
-
-    Mercedes:
-      '/images/mercedes.png',
-
-    'Aston Martin':
-      '/images/astonmartin.png'
-
+  const handleInspectRace = (_season, round) => {
+    setPendingBacktestRound(round)
+    handleNavigate('predictor')
   }
 
-  const driverTeams = {
-
-    'Max Verstappen':
-      'Red Bull',
-
-    'Lewis Hamilton':
-      'Ferrari',
-
-    'Fernando Alonso':
-      'Aston Martin',
-
-    'Carlos Sainz':
-      'Ferrari',
-
-    'Sergio Perez':
-      'Red Bull'
-
-  }
-
-  function predictWinner() {
-
-    setLoading(true)
-
-    setTimeout(() => {
-
-      const randomProbability =
-
-        Math.floor(
-          Math.random() * 41
-        ) + 60
-
-      setProbability(randomProbability)
-
-      setImage(
-        driverImages[driver]
-      )
-
-      setLogo(
-        teamLogos[team]
-      )
-
-      setLoading(false)
-
-    }, 1500)
-
-  }
+  const currentNav = NAV_ITEMS.find((n) => n.id === activeView) || NAV_ITEMS[0]
+  const isOnline = Boolean(overview && !apiError)
 
   return (
+    <div className="app-shell">
+      <div className={`sidebar-backdrop ${mobileMenuOpen ? 'open' : ''}`} onClick={() => setMobileMenuOpen(false)} />
 
-    <div className="app">
+      <aside className={`sidebar ${mobileMenuOpen ? 'open' : ''}`}>
+        <div className="brand">
+          <div className="brand-mark">
+            <Flag size={18} color="#fff" strokeWidth={2.4} />
+          </div>
+          <div>
+            <div className="brand-title">PITWALL</div>
+            <div className="brand-sub">Race Intelligence</div>
+          </div>
+        </div>
 
-      <h1 className="title">
-        🏎️ F1 React Dashboard
-      </h1>
-
-      <div>
-
-        <select
-          className="dropdown"
-          value={driver}
-          onChange={(e) => {
-
-            const selectedDriver =
-              e.target.value
-
-            setDriver(selectedDriver)
-
-            setTeam(
-              driverTeams[selectedDriver]
+        <div className="nav-group-label">Modules</div>
+        <nav className="nav-list" style={{ overflowY: 'auto' }}>
+          {NAV_ITEMS.map((item) => {
+            const Icon = item.icon
+            return (
+              <button
+                key={item.id}
+                className={`nav-item ${activeView === item.id ? 'active' : ''}`}
+                style={{ padding: '8px 11px', fontSize: 13 }}
+                onClick={() => handleNavigate(item.id)}
+              >
+                <Icon size={16} />
+                <span>{item.label}</span>
+              </button>
             )
+          })}
+        </nav>
 
-            setLogo(
+        <div className="sidebar-footer">
+          <div className="model-pill">
+            <div className="model-pill-head">
+              <span>Model Engine</span>
+              <span className={`status-dot ${isOnline ? 'online' : 'offline'}`} />
+            </div>
+            <div className="model-pill-name">
+              {isOnline ? `${overview.model_summary?.selected_model} · ${overview.model_summary?.model_version || 'v2.2'}` : 'Disconnected'}
+            </div>
+            <div className="model-pill-meta">
+              {isOnline
+                ? `${overview.model_summary?.dataset_races} GPs · ${overview.model_summary?.feature_count} features`
+                : 'Start uvicorn on :8000'}
+            </div>
+          </div>
+        </div>
+      </aside>
 
-              teamLogos[
-                driverTeams[
-                  selectedDriver
-                ]
-              ]
+      <div className="main-area">
+        <header className="topbar">
+          <div className="topbar-left">
+            <button
+              className="mobile-menu-btn"
+              onClick={() => setMobileMenuOpen((v) => !v)}
+              aria-label="Toggle navigation menu"
+            >
+              {mobileMenuOpen ? <X size={18} /> : <Menu size={18} />}
+            </button>
+            <div style={{ minWidth: 0 }}>
+              <div className="page-title">{currentNav.label}</div>
+              <div className="page-subtitle">{currentNav.subtitle}</div>
+            </div>
+          </div>
 
-            )
+          <div className="topbar-right">
+            <span className="badge badge-neutral hide-sm">2022–2026 SQLite</span>
+            <span className={`badge ${isOnline ? 'badge-green' : 'badge-red'}`}>
+              <span className={`status-dot ${isOnline ? 'online' : 'offline'}`} />
+              {isOnline ? 'API Connected' : 'Offline'}
+            </span>
+            <button className="btn btn-sm btn-ghost" onClick={bootstrap} title="Refresh API Data">
+              <RefreshCw size={13} className={loadingInit ? 'spinner' : ''} />
+            </button>
+          </div>
+        </header>
 
-            setImage(
+        <main className="content">
+          {apiError && (
+            <div className="alert-banner">
+              <div>
+                <strong>API Connection Error:</strong> {apiError} Run{' '}
+                <code className="mono">python backend/main.py --serve</code> from the project root.
+              </div>
+              <button className="btn btn-sm btn-secondary" onClick={bootstrap}>
+                Retry
+              </button>
+            </div>
+          )}
 
-              driverImages[
-                selectedDriver
-              ]
-
-            )
-
-          }}
-        >
-
-          <option>
-            Max Verstappen
-          </option>
-
-          <option>
-            Lewis Hamilton
-          </option>
-
-          <option>
-            Fernando Alonso
-          </option>
-
-          <option>
-            Carlos Sainz
-          </option>
-
-          <option>
-            Sergio Perez
-          </option>
-
-        </select>
-
-        <h3
-          style={{
-
-            color: 'white',
-
-            marginTop: '15px',
-
-            fontSize: '24px'
-
-          }}
-        >
-          Team: {team}
-        </h3>
-
+          <ErrorBoundary key={activeView}>
+            <Suspense fallback={<div className="skeleton" style={{ height: 420 }} />}>
+              {activeView === 'overview' && (
+                <OverviewView
+                  overview={overview}
+                  loading={loadingInit}
+                  onNavigate={handleNavigate}
+                  onInspectRace={handleInspectRace}
+                />
+              )}
+              {activeView === 'predictor' && (
+                <PredictorView
+                  drivers={drivers}
+                  circuits={circuits}
+                  calendar={calendar}
+                  initialBacktestRound={pendingBacktestRound}
+                  onClearBacktestRound={() => setPendingBacktestRound(null)}
+                />
+              )}
+              {activeView === 'drivers' && <DriverAnalyticsView />}
+              {activeView === 'constructors' && <ConstructorAnalyticsView />}
+              {activeView === 'strategy' && <RaceStrategyView circuits={circuits} />}
+              {activeView === 'tires' && <TireAnalysisView circuits={circuits} />}
+              {activeView === 'circuits' && <CircuitIntelligenceView circuits={circuits} />}
+              {activeView === 'weather' && <WeatherIntelligenceView />}
+              {activeView === 'timing' && <LiveTimingView />}
+              {activeView === 'simulator' && <SimulatorView circuits={circuits} />}
+              {activeView === 'models' && <ModelLabView />}
+              {activeView === 'telemetry' && <TelemetryView drivers={drivers} circuits={circuits} />}
+            </Suspense>
+          </ErrorBoundary>
+        </main>
       </div>
-
-      <button
-        className="predict-btn"
-        onClick={predictWinner}
-      >
-
-        {
-
-          loading
-
-            ? 'Analyzing Race Data...'
-
-            : 'Predict Winner'
-
-        }
-
-      </button>
-
-      <h2 className="probability">
-
-        Win Probability:
-        {' '}
-        {probability}%
-
-      </h2>
-
-      <ProbabilityBar
-        probability={probability}
-      />
-
-      <div className="cards-container">
-
-        <DriverCard
-          driver={driver}
-          team={team}
-          image={image}
-          logo={logo}
-        />
-
-        <StatsPanel
-          probability={probability}
-        />
-
-        <Leaderboard
-          probability={probability}
-        />
-
-        <WeatherCenter />
-
-        <LiveTelemetry
-          currentLap={currentLap}
-        />
-
-        <RaceStatus
-
-          currentLap={currentLap}
-
-          setCurrentLap={setCurrentLap}
-
-        />
-
-        <PredictionInsights
-          probability={probability}
-          driver={driver}
-        />
-
-        <StrategyPanel
-          probability={probability}
-        />
-
-        <DriverComparison
-          probability={probability}
-          driver={driver}
-        />
-
-        <PredictionChart
-          probability={probability}
-        />
-
-        <LiveRaceMap
-          currentLap={currentLap}
-        />
-
-        <RaceControlCenter
-          probability={probability}
-        />
-
-        <TireAnalytics
-          probability={probability}
-          currentLap={currentLap}
-        />
-
-        <SectorAnalysis
-          currentLap={currentLap}
-        />
-
-      </div>
-
     </div>
-
   )
-
 }
 
 export default App
