@@ -1,5 +1,5 @@
 import { api } from '../api.js'
-import { Panel, Stat, Status } from '../components/ui.jsx'
+import { PageHead, Panel, Stat, Status } from '../components/ui.jsx'
 import { percent, raceName } from '../format.js'
 import { useLoad } from '../hooks.js'
 
@@ -7,10 +7,9 @@ export default function Model() {
   const model = useLoad('model', api.model)
   return (
     <>
-      <div className="page-head">
-        <h1>How good are the forecasts?</h1>
+      <PageHead eyebrow="Model report" title="How good are the forecasts?">
         <p className="note">Every score below comes from predicting a race using only what happened before it.</p>
-      </div>
+      </PageHead>
       <Status {...model} hasData={Boolean(model.data)} />
       {model.data && <Report data={model.data} />}
     </>

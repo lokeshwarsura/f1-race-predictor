@@ -36,8 +36,8 @@ export default function App() {
     <>
       <header className="masthead">
         <a className="brand" href="#forecast">
-          <img src="/favicon.svg" alt="" width="28" height="28" />
-          Pitwall
+          <img src="/favicon.svg" alt="" width="30" height="30" />
+          <span>Pitwall</span>
         </a>
         <nav aria-label="Main">
           {IDS.map((id) => (

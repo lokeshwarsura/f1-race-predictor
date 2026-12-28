@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { api } from '../api.js'
 import LineChart from '../components/LineChart.jsx'
 import TrackMap from '../components/TrackMap.jsx'
-import { Driver, Field, Panel, Stat, Status } from '../components/ui.jsx'
+import { Driver, Field, PageHead, Panel, Stat, Status } from '../components/ui.jsx'
 import { date, lapTime, percent } from '../format.js'
 import { useLoad } from '../hooks.js'
 
@@ -67,10 +67,9 @@ function Compare({ sessions }) {
         )}
       </div>
 
-      <div className="page-head">
-        <h1>Fastest qualifying laps</h1>
+      <PageHead eyebrow={`Telemetry · ${session.race_name}`} title="Fastest qualifying laps">
         <p className="note">Recorded car data from OpenF1. Nothing here is modelled; if a lap is missing, it is not shown.</p>
-      </div>
+      </PageHead>
 
       {pair[0] === pair[1] && <p className="alert">Pick two different drivers.</p>}
       {wanted && <Status {...lap} hasData={false} />}

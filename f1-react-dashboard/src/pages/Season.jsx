@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { api } from '../api.js'
 import LineChart from '../components/LineChart.jsx'
-import { Driver, Field, Panel, Segmented, Status } from '../components/ui.jsx'
+import { Driver, Field, PageHead, Panel, Segmented, Status } from '../components/ui.jsx'
 import { date, raceName } from '../format.js'
 import { useLoad } from '../hooks.js'
 
@@ -21,15 +21,39 @@ export default function Season({ boot }) {
           <Segmented label="Show" value={view} onChange={setView} options={[['drivers', 'Drivers'], ['teams', 'Teams'], ['races', 'Races']]} />
         </Field>
       </div>
-      <div className="page-head">
-        <h1>{year} season</h1>
+      <PageHead eyebrow="Championship" title={`${year} season`}>
         {data?.sprint_points_excluded && <p className="note">Table totals are official. The progression charts count Grand Prix points only, so sprint points are missing from them.</p>}
-      </div>
+      </PageHead>
       <Status {...season} hasData={Boolean(data)} />
+      {data && <Champions data={data} />}
       {data && view === 'drivers' && <Standings key={`d${year}`} rows={data.drivers} races={data.races} kind="driver" />}
       {data && view === 'teams' && <Standings key={`t${year}`} rows={data.teams} races={data.races} kind="team" />}
       {data && view === 'races' && <Races key={`r${year}`} year={year} races={data.races} />}
     </>
+  )
+}
+
+function Champions({ data }) {
+  const [driver] = data.drivers
+  const [team] = data.teams
+  return (
+    <div className="champions">
+      {[
+        ['Drivers’ champion', driver.name, driver.team, driver],
+        ['Constructors’ champion', team.name, team.lineup.join(' · '), team],
+      ].map(([title, name, detail, row]) => (
+        <div key={title} className="champion" style={{ '--team': row.color }}>
+          <span className="eyebrow">{title}</span>
+          <strong>{name}</strong>
+          <span className="note">{detail}</span>
+          <span className="champion-figures">
+            <span><b>{row.points}</b> points</span>
+            <span><b>{row.wins}</b> wins</span>
+            <span><b>{row.poles}</b> poles</span>
+          </span>
+        </div>
+      ))}
+    </div>
   )
 }
 

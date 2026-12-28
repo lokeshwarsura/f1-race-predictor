@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import { api } from '../api.js'
+import RaceRail from '../components/RaceRail.jsx'
 import TrackMap from '../components/TrackMap.jsx'
-import { Distribution, Driver, Field, Meter, Panel, Segmented, Stat, Status } from '../components/ui.jsx'
+import { Distribution, Driver, Field, Meter, Panel, Ring, Segmented, Stat, Status } from '../components/ui.jsx'
 import { date, percent, raceName } from '../format.js'
 import { useLoad } from '../hooks.js'
 
@@ -30,29 +31,25 @@ export default function Forecast({ boot }) {
   const focus = data && (data.drivers.find((d) => d.driver_id === selected) || data.drivers[0])
   const finished = data?.drivers.some((d) => d.actual_finish !== null)
 
+  const favourite = data?.drivers[0]
+
   return (
     <>
+      <RaceRail races={boot.races} selected={kind === 'round' ? Number(value) : null} onSelect={(round) => choose(`round:${round}`)} />
+
       <div className="toolbar">
-        <Field label="Race">
-          <select value={target} onChange={(e) => choose(e.target.value)}>
-            <optgroup label={`${boot.season} races, forecast as before the start`}>
-              {boot.races.map((r) => (
-                <option key={r.round} value={`round:${r.round}`}>
-                  R{r.round} · {r.race_name}
-                </option>
-              ))}
-            </optgroup>
-            <optgroup label="What if: today's form at any circuit">
-              {boot.circuits.map((c) => (
-                <option key={c.circuit_id} value={`circuit:${c.circuit_id}`}>
-                  {c.country} · {c.name}
-                </option>
-              ))}
-            </optgroup>
-          </select>
-        </Field>
         <Field label="Conditions">
           <Segmented label="Conditions" value={conditions} onChange={setConditions} options={[['dry', 'Dry'], ['mixed', 'Mixed'], ['wet', 'Wet']]} />
+        </Field>
+        <Field label="What if: today’s form at any circuit">
+          <select value={kind === 'circuit' ? target : ''} onChange={(e) => choose(e.target.value || `round:${boot.races.at(-1).round}`)}>
+            <option value="">Choose a circuit…</option>
+            {boot.circuits.map((c) => (
+              <option key={c.circuit_id} value={`circuit:${c.circuit_id}`}>
+                {c.country} · {c.name}
+              </option>
+            ))}
+          </select>
         </Field>
         {grid && (
           <button type="button" className="button" onClick={() => setGrid(null)}>
@@ -65,29 +62,52 @@ export default function Forecast({ boot }) {
 
       {data && (
         <div className={forecast.loading ? 'stale' : ''}>
-          <div className="page-head">
-            <h1>{data.race_name || `What if: ${data.circuit.name}`}</h1>
-            <p className="note">
-              {data.date ? `Round ${data.round} · ${date(data.date)} · ${data.circuit.name}` : 'Grid ordered by recent qualifying form'}
-              {data.grid_changed && ' · custom grid'}
-              {data.conditions !== 'dry' && ' · wet and mixed forecasts are flattened by a hand-set factor, not learned from data'}
-            </p>
-          </div>
+          <section className="hero" style={{ '--team': favourite.color }}>
+            <div className="hero-copy">
+              <span className="eyebrow">{data.date ? `Round ${data.round} · ${date(data.date)}` : 'What-if forecast'}</span>
+              <h1>{data.race_name ? data.race_name.replace(' Grand Prix', '') : data.circuit.locality}</h1>
+              <span className="hero-sub">{data.race_name ? 'Grand Prix' : 'Today’s form'} · {data.circuit.name}</span>
+              <dl className="hero-facts">
+                <div><dt>Lap</dt><dd>{data.circuit.length_km.toFixed(3)} <small>km</small></dd></div>
+                <div><dt>Distance</dt><dd>{data.circuit.laps} <small>laps</small></dd></div>
+                <div><dt>Corners</dt><dd>{data.circuit.corners}</dd></div>
+              </dl>
+              {(data.grid_changed || data.conditions !== 'dry' || !data.date) && (
+                <p className="note">
+                  {!data.date && 'Grid ordered by recent qualifying form. '}
+                  {data.grid_changed && 'Custom grid. '}
+                  {data.conditions !== 'dry' && 'Wet and mixed forecasts are flattened by a hand-set factor, not learned from data.'}
+                </p>
+              )}
+            </div>
+
+            <div className="hero-track">
+              <TrackMap circuit={data.circuit} animate />
+            </div>
+
+            <div className="hero-pick">
+              <span className="eyebrow">Model favourite</span>
+              <Ring value={favourite.win} color={favourite.color} label="to win" />
+              <strong>{favourite.name}</strong>
+              <span className="note">{favourite.team} · starts P{favourite.grid}</span>
+              {favourite.actual_finish !== null && <span className="chip">Finished P{favourite.actual_finish}</span>}
+            </div>
+          </section>
 
           <ol className="podium">
             {data.drivers.slice(0, 3).map((d, i) => (
-              <li key={d.driver_id} style={{ '--team': d.color }}>
-                <span className="podium-rank">{i + 1}</span>
-                <span className="podium-code">{d.code}</span>
-                <span>
-                  {d.name}
-                  <span className="note">{d.team} · starts P{d.grid}</span>
-                </span>
-                <span className="podium-chance">
-                  <strong>{percent(d.win)}</strong>
-                  <span className="note">to win</span>
-                </span>
-                {d.actual_finish !== null && <span className="result">Finished P{d.actual_finish}</span>}
+              <li key={d.driver_id} className={`place-${i + 1}`} style={{ '--team': d.color }}>
+                <button type="button" onClick={() => setSelected(d.driver_id)}>
+                  <span className="podium-code">{d.code}</span>
+                  <span className="podium-name">{d.name}</span>
+                  <span className="note">{d.team} · grid P{d.grid}</span>
+                  <span className="podium-numbers">
+                    <span><b>{percent(d.win)}</b> win</span>
+                    <span><b>{percent(d.podium)}</b> podium</span>
+                    {d.actual_finish !== null && <span><b>P{d.actual_finish}</b> actual</span>}
+                  </span>
+                </button>
+                <span className="podium-step" aria-hidden="true">{i + 1}</span>
               </li>
             ))}
           </ol>

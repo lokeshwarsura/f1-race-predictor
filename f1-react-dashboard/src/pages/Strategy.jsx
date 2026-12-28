@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { api } from '../api.js'
 import LineChart from '../components/LineChart.jsx'
 import TrackMap from '../components/TrackMap.jsx'
-import { Distribution, Driver, Field, Panel, Segmented, Stat, Stints, Status, Tyre } from '../components/ui.jsx'
+import { Distribution, Driver, Field, PageHead, Panel, Segmented, Stat, Stints, Status, Tyre } from '../components/ui.jsx'
 import { percent } from '../format.js'
 import { useLoad, usePlayback } from '../hooks.js'
 
@@ -27,10 +27,9 @@ export default function Strategy({ boot }) {
           </select>
         </Field>
       </div>
-      <div className="page-head">
-        <h1>{race.race_name}: tyre strategy</h1>
+      <PageHead eyebrow={`Tyre strategy · Round ${round}`} title={race.race_name}>
         <p className="note">Pick a driver and a plan, then run the race 300 times. Tyre wear and overtaking are estimates, not measurements.</p>
-      </div>
+      </PageHead>
       <Status {...plans} hasData={ready} />
       <Status {...field} hasData={ready} />
       {ready && <PitWall key={round} plans={plans.data} field={field.data} />}

@@ -123,3 +123,29 @@ export function Distribution({ values, color }) {
     </div>
   )
 }
+
+export function PageHead({ eyebrow, title, children }) {
+  return (
+    <div className="page-head">
+      {eyebrow && <span className="eyebrow">{eyebrow}</span>}
+      <h1>{title}</h1>
+      {children}
+    </div>
+  )
+}
+
+/** Circular gauge for one headline probability. */
+export function Ring({ value, color, label }) {
+  return (
+    <div className="ring" style={{ '--team': color }} role="img" aria-label={`${percent(value)} ${label}`}>
+      <svg viewBox="0 0 120 120">
+        <circle cx="60" cy="60" r="52" />
+        <circle className="ring-value" cx="60" cy="60" r="52" pathLength="1" style={{ strokeDasharray: `${value} 1` }} />
+      </svg>
+      <div>
+        <strong>{percent(value)}</strong>
+        <span>{label}</span>
+      </div>
+    </div>
+  )
+}
