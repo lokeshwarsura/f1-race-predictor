@@ -9,4 +9,6 @@ __pycache__/
 *.sqlite
 *.pyc
 .env
-.vscode/
+.vscode/.pytest_cache/
+.ruff_cache/
+.venv/

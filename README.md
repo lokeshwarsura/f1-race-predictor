@@ -1,60 +1,90 @@
-# Pitwall Analytics — F1 Race Predictor & Telemetry Platform
+# Pitwall
 
-A production-grade Formula 1 race prediction, Monte Carlo strategy simulation, official telemetry, and championship analytics platform powered by **real 2022–2026 motorsport data**.
+Formula 1 race forecasts, tyre strategy, qualifying telemetry and season tables, built on 2022–2026 results. FastAPI backend, React frontend.
 
-## Data Sources & Realism
-- **Race Results, Standings, Qualifying & Pit Stops (2022–2026)**: Jolpica-Ergast API (`115 Grands Prix`, `2,344 race entries`, `Q1/Q2/Q3` qualifying gaps to pole, and 2026 empirical pit-stop windows / lane time loss).
-- **Official Car Telemetry & Session Weather**: OpenF1 API (`speed`, `throttle`, `brake`, `n_gear`, `rpm`, sector splits, track/air temperature, humidity, wind, pressure) with local disk caching (`backend/cache/openf1/`) and a clearly labeled calibrated fallback for uncached sessions.
-- **Authentic GPS Circuit Geometry**: Real-world track outlines, sector splits, start/finish markers, and 12-segment track dominance maps projected from `bacinger/f1-circuits` GeoJSON (including Madrid `es-2026`, Sepang, Yas Marina, Monaco, Monza, Silverstone, Spa, Suzuka, Las Vegas, etc.).
+| Page | What it does |
+|---|---|
+| **Forecast** | Win, podium, top-10 and finishing position for any 2026 race as it looked before the start. Move drivers on the grid, or forecast today's form at any circuit. |
+| **Strategy** | Quickest one- and two-stop plans, then your plan simulated 300 times with a lap-by-lap replay. |
+| **Telemetry** | Two drivers' fastest qualifying laps: speed, gap, throttle, gear, brake and who was quicker where. Recorded OpenF1 data only. |
+| **Season** | Drivers, teams and race results for 2022–2026. |
+| **Model** | How accurate the forecasts have been, against the previous model and a grid-only baseline. |
 
-## Architecture & Engineering Highlights
+## Run it
 
-### ML Pipeline & Backend (`backend/`)
-- **Zero data leakage (`model.py` v2.1)**: Strictly pre-race feature engineering (**32 features**): grid position, teammate grid delta, **qualifying gap to pole (s)**, **qualifying delta vs teammate (s)**, Q3 indicator, Bayesian-smoothed driver/team rates, rolling last-5 form, pre-race standings rank, momentum, circuit history, and overtaking index.
-- **Rigor & Benchmarks**: Compares `Logistic Regression`, `Random Forest`, `HistGradientBoosting`, and `XGBoost` against a **Grid-Only Logistic Regression baseline**, reporting **ROC-AUC**, **Log Loss**, **Brier Score**, **Brier Skill Score**, **Top-1 / Top-3 Winner Hit Rate**, **ROC curves**, **Reliability / Calibration curve**, and **2026 Expected vs Actual Points** residual analysis.
-- **Interactive Strategy Engine (`predictor.py`)**: Vectorized Monte Carlo simulation (500–5,000 runs) paired with a synchronized lap-by-lap replay using empirical circuit pit loss and pit windows. Issuing `PUSH`, `CONSERVE`, `BALANCED`, or `BOX` commands with compound choice dynamically recomputes the remaining race laps live.
-- **DevOps Ready**: Multi-stage Dockerfiles (`backend/Dockerfile`, `f1-react-dashboard/Dockerfile`), `nginx.conf`, `docker-compose.yml`, `.env.example`, and GitHub Actions CI (`.github/workflows/ci.yml`).
+Backend (Python 3.12 or newer):
 
-### Frontend Dashboard (`f1-react-dashboard/`)
-- **6 Code-Split Views (`React.lazy` + `Suspense`)** with hash routing (`#overview`, `#predictor`, `#simulator`, `#telemetry`, `#standings`, `#models`), `ErrorBoundary`, CSV export buttons, and responsive dark telemetry design:
-  1. **Overview**: 2026 champion summary, KPI metrics, normalized win forecast, constructor breakdown, and clickable 2026 backtest chips.
-  2. **Race Predictor**: Interactive grid reordering with real GPS circuit + Sector 1/2/3 map, pole win rate, DNF rate, recent circuit winners (2022–2026), explainable factor impact bars, and out-of-sample 2026 backtests.
-  3. **Strategy Simulator**: Monte Carlo outcomes, finish distribution histogram, real-time pit-wall strategy overrides (`PUSH` / `CONSERVE` / `BOX`), gap-to-leader evolution trace, tire stint timeline, animated track map, and CSV export.
-  4. **Telemetry & Sectors**: Official OpenF1 speed, throttle/brake, delta, gear, sector splits, real session weather strip, and 12-segment **Mini-Sector Track Dominance Map**.
-  5. **Standings & H2H**: 2022–2026 Drivers' & Constructors' tables, cumulative points progression, Head-to-Head radar, and CSV export.
-  6. **Model Lab**: Benchmark table vs naive baseline, ROC curves, probability calibration curve, feature importances, 2026 Expected vs Actual points table, grid conversion curve, and leakage audit.
-
-## Quick Start
-
-### Local Development
 ```bash
-# Backend
 cd backend
-pip install -r requirements.txt
-python main.py --serve
+python -m venv .venv
+.venv\Scripts\activate          # macOS / Linux: source .venv/bin/activate
+pip install -r requirements-dev.txt
+python -m pitwall serve --reload
+```
 
-# Frontend (new terminal)
+Frontend (Node 22), in a second terminal:
+
+```bash
 cd f1-react-dashboard
 npm install
 npm run dev
 ```
-Open `http://127.0.0.1:5173` (API docs at `http://127.0.0.1:8000/docs`).
 
-### Refreshing Data & Retraining Models
-```bash
-python backend/main.py --refresh-data
-python backend/scripts/fetch_real_assets.py   # Real GPS paths, qualifying gaps, pit stats & OpenF1 cache
-python backend/main.py --train
+Open http://127.0.0.1:5173. API docs are at http://127.0.0.1:8000/docs.
+
+Or with Docker: `docker compose up --build`, then open http://localhost:8080.
+
+## The model
+
+Each driver gets one strength score from grid slot, qualifying gap to pole, recent driver and team form, results against teammates and circuit record. A Plackett-Luce ranking model turns those scores into finishing orders, so every probability on screen comes from the same simulation and they cannot contradict each other.
+
+All scores are walk-forward: each race is predicted by a model fitted only on earlier races. Settings were tuned on 2024–25.
+
+| 2024–2026, 71 races | Log loss (lower is better) | Winner picked | Winner in top 3 |
+|---|---|---|---|
+| This model | 1.280 | 42 | 64 |
+| Previous model (v2.2) | 1.264 | 38 | 67 |
+| Grid position only | 1.402 | 42 | 63 |
+
+On 2026 alone, the one season not used for tuning, the previous model was better (log loss 0.975 against 1.186, winner picked 17 times against 15). This model is preferred for consistency and simplicity, not because it is more accurate.
+
+Tyre wear, overtaking difficulty and the wet-weather adjustment are hand-set estimates and are labelled as such in the app.
+
+## Code layout
+
+```
+backend/
+  pitwall/
+    app.py          routes
+    forecast.py     race forecasts
+    strategy.py     tyre plans and race simulation
+    telemetry.py    OpenF1 qualifying laps
+    season.py       championship tables
+    store.py        loads the data files
+    catalog.py      teams and circuits
+    model/          features, ranking model, training
+    ingest/         downloads results, qualifying, pit stops
+  data/             committed CSV and JSON
+  tests/
+f1-react-dashboard/src/
+  pages/            one file per page
+  components/       charts, track map, shared pieces
+models/ranking_model.json   the trained model, readable JSON
 ```
 
-### Docker Compose
-```bash
-docker compose up --build
-```
-Serves the dashboard on `http://localhost:8080` and FastAPI backend on `http://localhost:8000`.
+## Common tasks
 
-### Tests & Linting
+Run from `backend/`:
+
 ```bash
-python backend/tests/test_api.py
-cd f1-react-dashboard && npm run lint && npm run build
+python -m pitwall refresh   # download the latest results
+python -m pitwall train     # retrain and rescore
+python -m pytest            # tests, including a data-leakage check
+python -m ruff check .
 ```
+
+Frontend checks: `npm run lint && npm run build`.
+
+## Data
+
+Results, qualifying and standings from [Jolpica-Ergast](https://api.jolpi.ca), telemetry from [OpenF1](https://openf1.org), circuit outlines from [bacinger/f1-circuits](https://github.com/bacinger/f1-circuits). This is an unofficial project, not affiliated with Formula 1.
